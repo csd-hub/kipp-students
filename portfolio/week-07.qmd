@@ -1,7 +1,7 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
+status: "Siap dimulai"
 self_score: "—"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
@@ -10,16 +10,72 @@ categories: [TAIDA, Interest]
 
 ## Kompetensi target
 
-Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
+Mengubah attention menjadi interest dengan menghubungkan solution hypothesis pada value dan concern target, lalu mengadaptasi pendekatan berdasarkan respons.
 
 ## Evidence wajib
 
-- Attention evidence dan problem–solution link.
-- Interest pitch dengan evidence atau demonstration.
-- Response, state assessment, hidden concern, dan adaptation.
+### 1. Titik awal: apa yang sudah diakui target
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Setelah Minggu 6, pengelola Kantin Barat mengizinkan pencatatan agregat selama dua minggu biasa. Hasilnya:
 
-{{< include ../includes/evidence-template.md >}}
+- Puncak antrean terjadi pada pukul 12.05–12.25, dengan waktu tunggu rata-rata 16 menit.
+- Tiga menu menyumbang sekitar 60% pesanan.
+- 7 dari 10 mahasiswa yang ditanya pernah terlambat kuliah atau melewatkan makan siang karena antrean (sampel kecil, bukan representasi seluruh pengunjung).
+
+Pengelola sudah menyatakan bahwa pola pesanan layak dilihat lebih jauh. Ia belum membahas solusi apa pun.
+
+### 2. Hipotesis solusi
+
+**Hipotesis:** jika sebagian kecil pembeli tiga menu terlaris memesan lewat form QR dan mengambil di jalur khusus pada slot waktu tertentu, puncak antrean pukul 12.05–12.25 dapat menurun tanpa menambah tenaga kasir.
+
+| Yang dirasakan target | Mekanisme | Hasil yang diharapkan |
+|---|---|---|
+| Kasir kewalahan di jam puncak | Sebagian pesanan diambil di jalur terpisah | Beban kasir terbagi |
+| Masakan sering habis atau terlambat | Jumlah pesanan diketahui sebelum memasak | Persiapan lebih sesuai kebutuhan |
+| Takut perubahan mengganggu pelanggan biasa | Jalur khusus hanya untuk satu menu dan kuota terbatas | Pembeli langsung tetap dilayani |
+
+### 3. Pitch dan demo
+
+> "Dari catatan dua minggu kemarin, tiga menu yang sama menyumbang sekitar 60% pesanan. Saya ingin menunjukkan cara kecil untuk memisahkan sebagian pembeli menu itu dari kasir utama. Boleh saya tunjukkan dalam dua menit, lalu Ibu/Bapak yang menilai apakah masuk akal?"
+
+Saya menunjukkan prototype berupa form QR sederhana. Pengelola mencoba memindainya, lalu bertanya:
+
+> "Kalau yang pesan lewat QR ini mendapat jalur sendiri, pembeli yang antre langsung tidak akan merasa dinomorduakan?"
+
+Demo saya berjalan sedikit lebih dari dua menit karena saya menjelaskan satu fitur form yang tidak ditanyakan.
+
+### 4. Concern yang tersembunyi dan penyesuaian
+
+Perkiraan awal saya, kekhawatiran pengelola ada pada pembayaran atau biaya. Ternyata concern utamanya adalah **keadilan bagi pembeli langsung dan reputasi kantin di mata pelanggan lama**.
+
+Penyesuaian yang saya tawarkan:
+
+1. Pre-order dibatasi untuk satu menu dan maksimal sekitar sepertiga porsi harian, sisanya tetap untuk pembeli langsung.
+2. Pembayaran tetap di tempat saat pengambilan, tidak ada transaksi baru di form.
+3. Ada papan kecil yang menjelaskan jalur pengambilan agar pembeli lain tidak bingung.
+4. Tujuan uji coba saya ubah dari "mengurangi antrean" menjadi "melihat apakah jalur terpisah menurunkan waktu tunggu tanpa memicu keluhan pembeli langsung".
+
+**Sinyal Interest:** pengelola meminta rencana uji coba satu halaman dan menanyakan siapa yang akan menjaga jalur pengambilan. Ia belum memberi izin pelaksanaan. Saya sengaja tidak meminta izin pilot pada pertemuan ini, karena sinyal yang muncul baru menunjukkan Interest, belum keputusan.
+
+### 5. Bukti dan catatan proses
+
+- Rekaman demo dan dua versi form (sebelum dan sesudah pembatasan kuota).
+- Catatan observer: saya terlalu cepat masuk ke fitur sebelum menanyakan apa yang paling dikhawatirkan target. Namun observer juga mencatat bahwa saya menahan diri untuk tidak meminta izin pilot dan membaca pertanyaan tentang penjaga jalur sebagai tanda Interest.
+- AI dipakai untuk menyusun daftar keberatan umum terhadap sistem pre-order, lalu saya periksa mana yang relevan dengan kantin ini lewat percakapan langsung. AI tidak dipakai untuk menentukan kuota atau aturan kantin.
+- Langkah latihan berikutnya: membuka demo dengan satu pertanyaan tentang kekhawatiran target dan menjaga durasi sesuai janji.
+
+**Refleksi singkat:** keraguan pengelola bukan penolakan, tetapi petunjuk tentang hal yang ia lindungi, yaitu hubungan dengan pelanggan. Saya belajar bahwa menunjukkan fitur lebih sedikit sering membuat target lebih mudah menyatakan concern-nya.
+
+### 6. Penilaian diri
+
+**Skala:** 1 = Belum tampak, 2 = Mulai berkembang, 3 = Cakap, 4 = Unggul. Skor maksimal 20.
+
+| Dimensi | Skor | Level | Bukti yang mendukung | Agar naik level / dipertahankan |
+|---|:-:|---|---|---|
+| Person & Character | 3/4 | Cakap | Beban kerja dan hubungan pelanggan pengelola dipertimbangkan dalam rancangan solusi (kuota, pembayaran tetap di tempat) | Menanyakan kekhawatiran target sebelum merancang, bukan menebaknya |
+| Objective & State | 4/4 | Unggul | Objective pertemuan jelas (menguji Interest, bukan meminta izin); permintaan rencana satu halaman dan pertanyaan tentang penjaga jalur dibaca sebagai Interest, bukan persetujuan; state target dicatat sebelum dan sesudah demo | Dipertahankan dengan memeriksa state target di tengah percakapan, bukan hanya di akhir |
+| Repertoire, Language & AI | 3/4 | Cakap | Pembuka pitch jelas dan memakai data target sendiri; AI dipakai terbatas dan diverifikasi langsung; kelemahan: demo sedikit melewati waktu dan satu fitur dijelaskan sebelum ditanya | Membatasi demo pada satu fitur dan membuka dengan satu pertanyaan |
+| Response & Adaptation | 3/4 | Cakap | Pertanyaan tentang keadilan mengubah kuota, pembayaran, dan tujuan uji coba | Mengonfirmasi pemahaman concern ("Apakah maksud Ibu/Bapak...?") sebelum mengubah rancangan |
+| Agreement, Action & Relationship | 3/4 | Cakap | Disepakati rencana satu halaman berikutnya; hubungan baik terjaga | Menetapkan tanggal dan penanggung jawab untuk langkah berikutnya |
+
+**Total: 16/20 - Kompeten**
