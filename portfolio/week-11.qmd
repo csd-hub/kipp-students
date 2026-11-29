@@ -1,25 +1,90 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
-## Kompetensi target
+## Stakeholder dan multi-state map
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Dalam sebuah proyek kelompok perkuliahan, terdapat perbedaan pendapat mengenai pembagian pekerjaan, jadwal pengerjaan, dan standar hasil akhir. Setiap anggota memiliki kepentingan dan batasan yang berbeda sehingga keputusan tidak dapat dibuat hanya berdasarkan keinginan satu pihak.
 
-## Evidence wajib
+| Person | Position | Interest/constraint | Authority | State |
+|---|---|---|---|---|
+| Ketua kelompok | “Semua bagian harus selesai lebih awal” | Menjaga koordinasi dan menghindari keterlambatan | Mengatur pembagian tugas | Desire |
+| Anggota A | “Deadline internal terlalu cepat” | Memiliki jadwal kuliah dan kegiatan lain | Menyelesaikan bagian materi | Interest |
+| Anggota B | “Semua hasil harus diperiksa sebelum digabungkan” | Menjaga kualitas dan konsistensi tugas | Memeriksa hasil pekerjaan | Attention |
+| Anggota C | “Pembagian tugas harus lebih merata” | Menghindari beban kerja yang tidak seimbang | Menyelesaikan bagian materi | Desire |
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+Common ground: seluruh anggota ingin menyelesaikan tugas tepat waktu dengan hasil yang baik, pembagian pekerjaan yang adil, dan beban kerja yang dapat diterima setiap anggota.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Negotiation evidence
 
-{{< include ../includes/evidence-template.md >}}
+Dalam diskusi kelompok, muncul beberapa perbedaan pendapat mengenai rencana pengerjaan tugas.
+
+> **Ketua kelompok:** “Menurut saya, semua bagian harus selesai tiga hari sebelum deadline supaya masih ada waktu untuk revisi.”
+>
+> **Anggota A:** “Kalau terlalu cepat, saya kesulitan karena ada tugas dari mata kuliah lain yang juga harus diselesaikan.”
+>
+> **Anggota B:** “Saya setuju perlu waktu revisi, tetapi hasil setiap anggota juga harus diperiksa sebelum digabungkan.”
+>
+> **Anggota C:** “Pembagian tugas sekarang belum terlalu seimbang. Ada bagian yang pekerjaannya lebih banyak dibandingkan bagian lain.”
+>
+> **Ketua kelompok:** “Berarti masalahnya bukan hanya deadline, tetapi juga pembagian beban dan waktu pemeriksaan. Bagaimana jika kita membagi ulang pekerjaan berdasarkan tingkat kesulitannya?”
+>
+> **Anggota A:** “Saya bisa menyelesaikan bagian saya lebih awal jika pembagiannya disesuaikan.”
+>
+> **Anggota B:** “Saya bersedia membantu pemeriksaan, tetapi perlu ada batas waktu agar proses revisi tidak terlalu lama.”
+
+Dari percakapan tersebut, terlihat bahwa setiap anggota memiliki posisi awal yang berbeda. Ketua kelompok berfokus pada ketepatan waktu, sementara anggota lainnya lebih memperhatikan beban kerja, kualitas hasil, dan ketersediaan waktu.
+
+Negosiasi kemudian diarahkan untuk menemukan solusi yang dapat mengakomodasi kepentingan masing-masing tanpa memaksakan satu keputusan kepada seluruh anggota.
+
+## Options, agreement, dan dissent
+
+Setelah mempertimbangkan pendapat seluruh anggota, kelompok membahas tiga alternatif penyelesaian.
+
+1. **Menggunakan deadline internal yang lebih awal:** Memberikan waktu revisi lebih panjang, tetapi berisiko membebani anggota dengan jadwal yang padat.
+2. **Membagi ulang tugas berdasarkan tingkat kesulitan:** Membuat beban kerja lebih seimbang, tetapi membutuhkan diskusi tambahan sebelum pengerjaan dimulai.
+3. **Menggabungkan pembagian tugas baru dengan deadline bertahap:** Setiap anggota memiliki target penyelesaian masing-masing sehingga pemeriksaan dapat dilakukan secara bertahap.
+
+Kelompok akhirnya memilih opsi ketiga dengan beberapa kesepakatan berikut:
+
+- Pembagian tugas disesuaikan dengan tingkat kesulitan dan perkiraan waktu pengerjaan.
+- Setiap anggota wajib memberikan perkembangan pekerjaan secara berkala.
+- Hasil awal dikumpulkan empat hari sebelum deadline resmi.
+- Pemeriksaan dan revisi dilakukan secara bertahap oleh anggota yang bertanggung jawab.
+- Jika terdapat anggota yang mengalami kendala, pembagian pekerjaan dapat dibicarakan kembali.
+
+Meskipun demikian, terdapat perbedaan pendapat dari Anggota A yang merasa bahwa deadline internal masih cukup ketat. Anggota A menyetujui keputusan kelompok, tetapi meminta agar perkembangan pekerjaan dievaluasi terlebih dahulu sebelum deadline internal diberlakukan secara penuh.
+
+Perbedaan pendapat tersebut tetap dicatat sebagai specific disagreement. Kelompok tidak menganggap bahwa persetujuan terhadap keputusan berarti seluruh anggota memiliki pandangan yang sama.
+
+Evaluasi dilakukan dua hari setelah pembagian tugas untuk melihat apakah beban kerja dan jadwal yang disepakati dapat dijalankan dengan baik.
+
+## Relationship review dan AI
+
+Selama proses negosiasi, ketua kelompok menyadari bahwa diskusi awal terlalu berfokus pada penyelesaian tugas tanpa cukup memperhatikan kondisi setiap anggota. Ketika Anggota A menyampaikan kesulitan mengenai waktu, ketua kelompok sempat langsung mempertahankan deadline awal.
+
+Setelah menyadari bahwa pendekatan tersebut kurang efektif, ketua kelompok memberikan kesempatan kepada anggota lain untuk menyampaikan pendapatnya. Setiap keberatan kemudian dirangkum kembali agar seluruh anggota memahami persoalan yang sedang dibahas.
+
+Dari proses tersebut, hubungan antaranggota menjadi lebih terbuka karena setiap orang memiliki kesempatan untuk menyampaikan kepentingan dan batasannya. Negosiasi tidak hanya menghasilkan keputusan, tetapi juga membantu kelompok memahami kondisi masing-masing anggota.
+
+AI digunakan sebagai alat bantu untuk menyusun beberapa alternatif pembagian pekerjaan dan membuat daftar pertimbangan dalam menentukan jadwal. Namun, alternatif tersebut tidak langsung dijadikan keputusan. Seluruh pilihan tetap dibahas berdasarkan kondisi nyata, kemampuan, dan kesepakatan anggota kelompok.
+
+Saya memahami bahwa dalam negosiasi yang melibatkan banyak orang, mencapai kesepakatan bukan berarti menghilangkan semua perbedaan pendapat. Hal yang lebih penting adalah memastikan setiap kepentingan didengar dan keputusan yang diambil dapat dijalankan bersama.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Mengidentifikasi peran, kepentingan, batasan, dan kewenangan setiap anggota |
+| Objective & State | 4 | Mengelola perbedaan tujuan dan kondisi setiap anggota dalam proses negosiasi |
+| Repertoire, Language & AI | 3 | Menggunakan rangkuman, reframing, alternatif solusi, dan AI secara proporsional |
+| Response & Adaptation | 4 | Mengubah pendekatan negosiasi dan menyesuaikan pembagian tugas berdasarkan masukan anggota |
+| Agreement, Action & Relationship | 4 | Menghasilkan kesepakatan, mencatat perbedaan pendapat, dan menentukan evaluasi |
+
+**Total: 19/20 — Lanjut.**

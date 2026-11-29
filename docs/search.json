@@ -6805,7 +6805,7 @@
     "href": "portfolio/week-11.html",
     "title": "Multi-Person Negotiation Challenge",
     "section": "",
-    "text": "Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.",
+    "text": "Dalam sebuah proyek kelompok perkuliahan, terdapat perbedaan pendapat mengenai pembagian pekerjaan, jadwal pengerjaan, dan standar hasil akhir. Setiap anggota memiliki kepentingan dan batasan yang berbeda sehingga keputusan tidak dapat dibuat hanya berdasarkan keinginan satu pihak.\n\n\n\n\n\n\n\n\n\n\nPerson\nPosition\nInterest/constraint\nAuthority\nState\n\n\n\n\nKetua kelompok\n“Semua bagian harus selesai lebih awal”\nMenjaga koordinasi dan menghindari keterlambatan\nMengatur pembagian tugas\nDesire\n\n\nAnggota A\n“Deadline internal terlalu cepat”\nMemiliki jadwal kuliah dan kegiatan lain\nMenyelesaikan bagian materi\nInterest\n\n\nAnggota B\n“Semua hasil harus diperiksa sebelum digabungkan”\nMenjaga kualitas dan konsistensi tugas\nMemeriksa hasil pekerjaan\nAttention\n\n\nAnggota C\n“Pembagian tugas harus lebih merata”\nMenghindari beban kerja yang tidak seimbang\nMenyelesaikan bagian materi\nDesire\n\n\n\nCommon ground: seluruh anggota ingin menyelesaikan tugas tepat waktu dengan hasil yang baik, pembagian pekerjaan yang adil, dan beban kerja yang dapat diterima setiap anggota.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6893,7 +6893,7 @@
     "href": "portfolio/week-11.html#self-assessment",
     "title": "Multi-Person Negotiation Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nMengidentifikasi peran, kepentingan, batasan, dan kewenangan setiap anggota\n\n\nObjective & State\n4\nMengelola perbedaan tujuan dan kondisi setiap anggota dalam proses negosiasi\n\n\nRepertoire, Language & AI\n3\nMenggunakan rangkuman, reframing, alternatif solusi, dan AI secara proporsional\n\n\nResponse & Adaptation\n4\nMengubah pendekatan negosiasi dan menyesuaikan pembagian tugas berdasarkan masukan anggota\n\n\nAgreement, Action & Relationship\n4\nMenghasilkan kesepakatan, mencatat perbedaan pendapat, dan menentukan evaluasi\n\n\n\nTotal: 19/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -8191,6 +8191,50 @@
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#stakeholder-dan-multi-state-map",
+    "href": "portfolio/week-11.html#stakeholder-dan-multi-state-map",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "",
+    "text": "Dalam sebuah proyek kelompok perkuliahan, terdapat perbedaan pendapat mengenai pembagian pekerjaan, jadwal pengerjaan, dan standar hasil akhir. Setiap anggota memiliki kepentingan dan batasan yang berbeda sehingga keputusan tidak dapat dibuat hanya berdasarkan keinginan satu pihak.\n\n\n\n\n\n\n\n\n\n\nPerson\nPosition\nInterest/constraint\nAuthority\nState\n\n\n\n\nKetua kelompok\n“Semua bagian harus selesai lebih awal”\nMenjaga koordinasi dan menghindari keterlambatan\nMengatur pembagian tugas\nDesire\n\n\nAnggota A\n“Deadline internal terlalu cepat”\nMemiliki jadwal kuliah dan kegiatan lain\nMenyelesaikan bagian materi\nInterest\n\n\nAnggota B\n“Semua hasil harus diperiksa sebelum digabungkan”\nMenjaga kualitas dan konsistensi tugas\nMemeriksa hasil pekerjaan\nAttention\n\n\nAnggota C\n“Pembagian tugas harus lebih merata”\nMenghindari beban kerja yang tidak seimbang\nMenyelesaikan bagian materi\nDesire\n\n\n\nCommon ground: seluruh anggota ingin menyelesaikan tugas tepat waktu dengan hasil yang baik, pembagian pekerjaan yang adil, dan beban kerja yang dapat diterima setiap anggota.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#negotiation-evidence",
+    "href": "portfolio/week-11.html#negotiation-evidence",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Negotiation evidence",
+    "text": "Negotiation evidence\nDalam diskusi kelompok, muncul beberapa perbedaan pendapat mengenai rencana pengerjaan tugas.\n\nKetua kelompok: “Menurut saya, semua bagian harus selesai tiga hari sebelum deadline supaya masih ada waktu untuk revisi.”\nAnggota A: “Kalau terlalu cepat, saya kesulitan karena ada tugas dari mata kuliah lain yang juga harus diselesaikan.”\nAnggota B: “Saya setuju perlu waktu revisi, tetapi hasil setiap anggota juga harus diperiksa sebelum digabungkan.”\nAnggota C: “Pembagian tugas sekarang belum terlalu seimbang. Ada bagian yang pekerjaannya lebih banyak dibandingkan bagian lain.”\nKetua kelompok: “Berarti masalahnya bukan hanya deadline, tetapi juga pembagian beban dan waktu pemeriksaan. Bagaimana jika kita membagi ulang pekerjaan berdasarkan tingkat kesulitannya?”\nAnggota A: “Saya bisa menyelesaikan bagian saya lebih awal jika pembagiannya disesuaikan.”\nAnggota B: “Saya bersedia membantu pemeriksaan, tetapi perlu ada batas waktu agar proses revisi tidak terlalu lama.”\n\nDari percakapan tersebut, terlihat bahwa setiap anggota memiliki posisi awal yang berbeda. Ketua kelompok berfokus pada ketepatan waktu, sementara anggota lainnya lebih memperhatikan beban kerja, kualitas hasil, dan ketersediaan waktu.\nNegosiasi kemudian diarahkan untuk menemukan solusi yang dapat mengakomodasi kepentingan masing-masing tanpa memaksakan satu keputusan kepada seluruh anggota.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#options-agreement-dan-dissent",
+    "href": "portfolio/week-11.html#options-agreement-dan-dissent",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Options, agreement, dan dissent",
+    "text": "Options, agreement, dan dissent\nSetelah mempertimbangkan pendapat seluruh anggota, kelompok membahas tiga alternatif penyelesaian.\n\nMenggunakan deadline internal yang lebih awal: Memberikan waktu revisi lebih panjang, tetapi berisiko membebani anggota dengan jadwal yang padat.\nMembagi ulang tugas berdasarkan tingkat kesulitan: Membuat beban kerja lebih seimbang, tetapi membutuhkan diskusi tambahan sebelum pengerjaan dimulai.\nMenggabungkan pembagian tugas baru dengan deadline bertahap: Setiap anggota memiliki target penyelesaian masing-masing sehingga pemeriksaan dapat dilakukan secara bertahap.\n\nKelompok akhirnya memilih opsi ketiga dengan beberapa kesepakatan berikut:\n\nPembagian tugas disesuaikan dengan tingkat kesulitan dan perkiraan waktu pengerjaan.\nSetiap anggota wajib memberikan perkembangan pekerjaan secara berkala.\nHasil awal dikumpulkan empat hari sebelum deadline resmi.\nPemeriksaan dan revisi dilakukan secara bertahap oleh anggota yang bertanggung jawab.\nJika terdapat anggota yang mengalami kendala, pembagian pekerjaan dapat dibicarakan kembali.\n\nMeskipun demikian, terdapat perbedaan pendapat dari Anggota A yang merasa bahwa deadline internal masih cukup ketat. Anggota A menyetujui keputusan kelompok, tetapi meminta agar perkembangan pekerjaan dievaluasi terlebih dahulu sebelum deadline internal diberlakukan secara penuh.\nPerbedaan pendapat tersebut tetap dicatat sebagai specific disagreement. Kelompok tidak menganggap bahwa persetujuan terhadap keputusan berarti seluruh anggota memiliki pandangan yang sama.\nEvaluasi dilakukan dua hari setelah pembagian tugas untuk melihat apakah beban kerja dan jadwal yang disepakati dapat dijalankan dengan baik.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#relationship-review-dan-ai",
+    "href": "portfolio/week-11.html#relationship-review-dan-ai",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "Relationship review dan AI",
+    "text": "Relationship review dan AI\nSelama proses negosiasi, ketua kelompok menyadari bahwa diskusi awal terlalu berfokus pada penyelesaian tugas tanpa cukup memperhatikan kondisi setiap anggota. Ketika Anggota A menyampaikan kesulitan mengenai waktu, ketua kelompok sempat langsung mempertahankan deadline awal.\nSetelah menyadari bahwa pendekatan tersebut kurang efektif, ketua kelompok memberikan kesempatan kepada anggota lain untuk menyampaikan pendapatnya. Setiap keberatan kemudian dirangkum kembali agar seluruh anggota memahami persoalan yang sedang dibahas.\nDari proses tersebut, hubungan antaranggota menjadi lebih terbuka karena setiap orang memiliki kesempatan untuk menyampaikan kepentingan dan batasannya. Negosiasi tidak hanya menghasilkan keputusan, tetapi juga membantu kelompok memahami kondisi masing-masing anggota.\nAI digunakan sebagai alat bantu untuk menyusun beberapa alternatif pembagian pekerjaan dan membuat daftar pertimbangan dalam menentukan jadwal. Namun, alternatif tersebut tidak langsung dijadikan keputusan. Seluruh pilihan tetap dibahas berdasarkan kondisi nyata, kemampuan, dan kesepakatan anggota kelompok.\nSaya memahami bahwa dalam negosiasi yang melibatkan banyak orang, mencapai kesepakatan bukan berarti menghilangkan semua perbedaan pendapat. Hal yang lebih penting adalah memastikan setiap kepentingan didengar dan keputusan yang diambil dapat dijalankan bersama.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
     ]
   }
 ]
