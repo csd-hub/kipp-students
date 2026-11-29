@@ -1,25 +1,80 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-## Kompetensi target
+## Public character, target, dan objective
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+Saya berperan sebagai **student contributor** yang ingin meningkatkan kesadaran mahasiswa mengenai keamanan akun digital. Saya tidak bertindak sebagai perwakilan resmi kampus atau pihak yang memiliki kewenangan dalam pengelolaan sistem keamanan institusi.
 
-## Evidence wajib
+Target komunikasi adalah mahasiswa yang aktif menggunakan layanan digital, seperti email, media sosial, dan platform perkuliahan. Permasalahan yang ingin diangkat adalah masih adanya kebiasaan menggunakan kata sandi yang sama pada beberapa akun serta kurangnya perhatian terhadap keamanan informasi pribadi.
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+Objective komunikasi adalah membantu mahasiswa memahami risiko penggunaan kata sandi yang lemah dan mendorong mereka menerapkan kebiasaan sederhana untuk menjaga keamanan akun digital.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**TAIDA map:**
 
-{{< include ../includes/evidence-template.md >}}
+- **Target:** Mahasiswa pengguna layanan digital.
+- **Attention:** Kebiasaan menggunakan kata sandi yang sama pada beberapa akun.
+- **Interest:** Informasi mengenai risiko kebocoran akun dan penyalahgunaan data pribadi.
+- **Desire:** Memiliki akun digital yang lebih aman dan terlindungi.
+- **Action:** Memeriksa keamanan akun, menggunakan kata sandi berbeda, dan mengaktifkan autentikasi dua faktor.
+
+## Public artifact
+
+Artefak publik yang dibuat berupa konten edukasi carousel media sosial dengan tiga panel.
+
+Contoh copy carousel:
+
+> **Panel 1:** "Satu password untuk semua akun? Hati-hati, risikonya bisa lebih besar dari yang kamu kira."
+>
+> **Panel 2:** "Jika satu akun mengalami kebocoran, akun lain yang menggunakan password sama juga berisiko diakses pihak lain."
+>
+> **Panel 3:** "Mulai amankan akunmu! Gunakan password yang berbeda, aktifkan autentikasi dua faktor, dan jangan membagikan kode OTP kepada siapa pun."
+
+Caption publikasi:
+
+"Keamanan akun digital dimulai dari kebiasaan sederhana. Jangan menggunakan password yang sama untuk semua akun dan selalu periksa aktivitas login yang mencurigakan. Yuk, mulai lebih peduli terhadap keamanan data pribadi kita!"
+
+Sumber informasi yang digunakan berasal dari materi edukasi keamanan digital dan panduan resmi mengenai penggunaan kata sandi serta autentikasi dua faktor. Konten dibuat menggunakan bahasa sederhana agar dapat dipahami mahasiswa dari berbagai latar belakang.
+
+## Context-collapse dan reputation check
+
+Konten yang dipublikasikan di media sosial dapat dilihat oleh berbagai kelompok, tidak hanya mahasiswa, tetapi juga dosen, orang tua, dan masyarakat umum. Oleh karena itu, pemilihan kata perlu diperhatikan agar pesan tidak menimbulkan kesalahpahaman.
+
+Pada rancangan awal, terdapat kalimat "Akunmu pasti diretas kalau menggunakan password yang sama". Kalimat tersebut kemudian diubah karena terlalu berlebihan dan tidak menggambarkan risiko secara akurat.
+
+Kalimat tersebut diganti menjadi "Menggunakan password yang sama pada beberapa akun dapat meningkatkan risiko jika salah satu akun mengalami kebocoran."
+
+Saya juga memastikan bahwa konten tidak menyalahkan korban kebocoran akun dan tidak memberikan kesan bahwa semua kasus keamanan digital disebabkan oleh kelalaian pengguna.
+
+Identitas sebagai mahasiswa yang menyampaikan edukasi secara pribadi tetap dijelaskan agar konten tidak dianggap sebagai pernyataan resmi institusi.
+
+## Response dan correction
+
+Setelah konten dipublikasikan, muncul pertanyaan dari salah satu mahasiswa mengenai penggunaan password manager. Ia bertanya apakah aplikasi tersebut benar-benar aman untuk menyimpan berbagai kata sandi.
+
+Pertanyaan tersebut menunjukkan bahwa konten awal belum menjelaskan seluruh alternatif yang dapat digunakan untuk menjaga keamanan akun.
+
+Sebagai respons, saya menambahkan penjelasan bahwa password manager dapat membantu menyimpan kata sandi yang berbeda untuk setiap akun, tetapi pengguna tetap perlu memilih layanan yang tepercaya dan mengamankan akun utamanya.
+
+Saya juga memperjelas bahwa autentikasi dua faktor merupakan lapisan perlindungan tambahan, bukan jaminan bahwa akun sepenuhnya bebas dari risiko.
+
+Evidence response yang digunakan meliputi pertanyaan dari audiens, perubahan caption, dan catatan revisi konten. Jumlah likes dan views tidak dijadikan satu-satunya ukuran keberhasilan karena belum tentu menunjukkan perubahan pemahaman atau perilaku audiens.
+
+AI digunakan untuk membantu membuat alternatif caption, menyederhanakan bahasa, dan memeriksa kemungkinan klaim yang terlalu berlebihan. Seluruh informasi tetap diperiksa menggunakan sumber yang relevan sebelum dipublikasikan. Tidak ada informasi akun atau data pribadi yang dimasukkan ke dalam AI.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Peran sebagai student contributor dan batas kewenangan publik dijelaskan |
+| Objective & State | 4 | Target, objective, dan tahapan TAIDA dirumuskan dengan jelas |
+| Repertoire, Language & AI | 4 | Membuat carousel edukasi, menggunakan sumber informasi, dan memeriksa klaim dengan bantuan AI |
+| Response & Adaptation | 4 | Pertanyaan audiens menghasilkan penambahan informasi dan perbaikan konten |
+| Agreement, Action & Relationship | 3 | Ajakan tindakan jelas dan komunikasi publik memperhatikan kepercayaan audiens |
+**Total: 18/20 — Lanjut.**
