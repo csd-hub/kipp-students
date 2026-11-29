@@ -1,8 +1,16 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
+status: "Siap dimulai"
 self_score: "—"
+assessor_score: "—"
+description: "Target map, attention pitch, response, dan state assessment."
+categories: [TAIDA, Attention]
+---
+title: "Target–Attention Challenge"
+week: 6
+status: "Selesai"
+self_score: "15/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -14,12 +22,69 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 
 ## Evidence wajib
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+### 1. Target map dan alasan memilih satu target
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Masalah:** Antrean kasir di Kantin Barat kampus Ganesha ITB pada jam makan siang panjang, dan sebagian mahasiswa terlambat masuk kuliah berikutnya.
 
-{{< include ../includes/evidence-template.md >}}
+| Person | Relevance | Authority | Current state |
+|---|---|---|---|
+| Pengelola Kantin Barat | Mengatur alur layanan dan menu | Dapat mencoba perubahan kecil | Problem aware (tahu ramai, belum melihat pola pesanan) |
+| Kasir/petugas layanan | Menghadapi antrean langsung | Dapat menjalankan proses | Problem aware |
+| Ketua himpunan mahasiswa | Pengguna rutin | Dapat membantu menguji perubahan | Problem aware |
+| Unit sarana-prasarana kampus | Mengawasi layanan kantin | Dapat menyetujui perubahan besar | Unaware/Netral |
+
+Saya memilih **pengelola Kantin Barat** sebagai target awal karena ia memiliki direct experience dengan alur layanan, dapat memvalidasi masalah, dan berwenang mencoba perubahan kecil tanpa menunggu anggaran. Saya tidak langsung membawa isu ini ke unit sarana-prasarana karena evidence saya belum cukup untuk permintaan sebesar itu.
+
+### 2. Attention pitch dan evidence
+
+> "Dalam pengamatan saya selama tiga hari (11.45–12.30), antrean kasir di Kantin Barat rata-rata 18 menit. Dari lima mahasiswa yang saya tanyai, dua terlambat masuk kuliah pukul 13.00. Saya belum menyimpulkan penyebabnya. Bolehkah kita memeriksa dulu pola pesanan?"
+
+*(37 kata. Formula: Observasi → Dampak → Periksa.)*
+
+Evidence yang dipakai:
+
+- Catatan waktu tunggu selama 3 hari, pukul 11.45–12.30.
+- Jawaban singkat 5 mahasiswa (anonim) tentang keterlambatan masuk kuliah.
+- Daftar menu yang paling sering dipesan.
+
+Ukuran sampel saya sebutkan agar tidak menggeneralisasi, dan saya tidak menyimpulkan penyebab sebelum datanya cukup.
+
+### 3. Response dan state assessment
+
+**Response:** Pengelola menjawab, "Memang ramai, tapi mungkin itu hanya hari-hari tertentu. Tiga hari belum tentu mewakili." Ia mengakui issue, tetapi meragukan magnitude-nya.
+
+**State sebelum → sesudah:** Problem aware → attention dengan reservation, belum Interest.
+
+**Adaptation:** Saya berhenti menjelaskan ide dan menjawab:
+
+> "Benar, tiga hari belum tentu mewakili. Bolehkah saya mencatat dua minggu biasa tanpa mengganggu layanan?"
+
+Pengelola mengizinkan pencatatan dari area antrean tanpa merekam wajah pelanggan atau karyawan. Objective percakapan berubah dari menawarkan solusi menjadi menyepakati pengumpulan data yang lebih baik.
+
+### 4. Evidence dan refleksi
+
+**Evidence yang dilampirkan:**
+
+- Target map sebelum dan sesudah percakapan (state pengelola berubah dari problem aware menjadi attention dengan reservation).
+- Rekaman role-play 90 detik beserta observer note dari rekan tentang respons target.
+- Agreement: pencatatan dua minggu, hanya data agregat (waktu tunggu dan menu), tanpa nama dan tanpa foto/video orang.
+- Penggunaan AI: untuk menguji apakah pitch membedakan evidence dan inference. AI tidak digunakan untuk membuat angka.
+- Next practice: menyampaikan relevance dalam 30 detik tanpa menghilangkan keterbatasan data.
+
+**Refleksi:**
+
+1. **Isyarat perhatian:** Pengelola berhenti sejenak dari pekerjaannya dan menatap saya saat angka 18 menit disebut, lalu mengajukan keberatan tentang jumlah hari. Keberatan itu menandakan ia mendengarkan, bukan mengabaikan.
+2. **Asumsi yang keliru:** Saya mengira kendala utamanya biaya atau wewenang. Ternyata kekhawatirannya adalah apakah masalah ini benar-benar konsisten, sehingga yang dibutuhkan adalah data yang lebih kuat, bukan proposal solusi.
+3. **Etika:** Saya tidak memakai urgensi palsu atau menekan target. Saya menyebut keterbatasan data, tidak menyalahkan kasir atau pengelola, dan memperlakukan keraguannya sebagai informasi untuk memperbaiki pendekatan.
+
+### 5. Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Target dipilih dari empat kandidat berdasarkan relevance dan authority; pengelola dipilih karena punya direct experience dan wewenang mencoba perubahan kecil |
+| Objective & State | 3 | State awal tiap kandidat dinilai, dan perubahan state target setelah pitch dicatat |
+| Repertoire, Language & AI | 3 | Pitch 37 kata dengan formula Observasi → Dampak → Periksa; ukuran sampel disebut dan penyebab belum disimpulkan; AI hanya untuk menguji pembedaan evidence dan inference |
+| Response & Adaptation | 3 | Keraguan target dibaca dan pendekatan diadaptasi dari menawarkan solusi menjadi menyepakati pengumpulan data; belum diuji pada penolakan keras |
+| Agreement, Action & Relationship | 3 | Disepakati pencatatan dua minggu secara agregat tanpa data pribadi; relasi dengan pengelola tetap terjaga |
+
+**Total: 15/20 — Kompeten.**
