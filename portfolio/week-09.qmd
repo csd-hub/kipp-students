@@ -10,16 +10,81 @@ categories: [TAIDA, Desire]
 
 ## Kompetensi target
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+Membantu target merumuskan keadaan yang ia inginkan dengan bahasanya sendiri, menghubungkan solusi pada value tersebut, dan menyepakati risiko serta ukuran keberhasilan sebelum ada komitmen.
 
 ## Evidence wajib
 
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
+### 1. Dari Interest ke Desire: posisi awal
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Pada Minggu 7, pengelola Kantin Barat meminta rencana uji coba satu halaman dan menanyakan siapa yang menjaga jalur pengambilan. Itu tanda Interest, belum Desire. Pada pertemuan Minggu 9, tujuan saya bukan meminta izin pilot, melainkan mendengar **keadaan seperti apa yang ia inginkan** jika uji coba berhasil.
 
-{{< include ../includes/evidence-template.md >}}
+### 2. Current state dan desired state
+
+Rumusan di bawah saya tulis sebagai ucapan pengelola, bukan asumsi saya. Bagian yang saya koreksi setelah percakapan saya tandai.
+
+| Elemen | Rumusan |
+|---|---|
+| Current state | Antrean memuncak pukul 12.05–12.25; kasir menangani semua pesanan sekaligus; masakan menu favorit sering habis lebih dulu |
+| Desired state (awal, tebakan saya) | Waktu tunggu turun dan pembeli puas |
+| Desired state (setelah percakapan) | "Pelanggan langganan tetap merasa dilayani seperti biasa, dan kasir tidak perlu belajar sistem baru." |
+| Value bagi target | Hubungan dengan pelanggan lama terjaga; beban kasir tidak bertambah |
+| Risiko yang dapat diterima | Satu menu, dua minggu, dapat dihentikan kapan saja oleh pengelola |
+| Batas bukti (evidence threshold) | Tidak ada keluhan dari pembeli langsung yang bisa ditelusuri ke jalur khusus, dan waktu tunggu di kasir utama turun dibanding catatan dua minggu awal |
+
+### 3. Rantai fitur → manfaat → value → hasil
+
+| Langkah | Isi | Status |
+|---|---|---|
+| Fitur | Form QR untuk satu menu dengan jalur ambil terpisah | Rancangan |
+| Manfaat | Sebagian pembeli tidak menunggu di kasir utama | Hipotesis 1 |
+| Value | Kasir lebih ringan dan pelanggan lama tetap dilayani | Hipotesis 2 |
+| Hasil | Waktu tunggu turun tanpa keluhan baru | Hipotesis 3, diuji saat uji coba |
+
+Saya tidak menyatakan rantai ini pasti. Setiap tautan adalah hipotesis, dan hanya hipotesis 3 yang akan diuji dengan data uji coba.
+
+### 4. Percakapan dan respons
+
+Saya membuka dengan pertanyaan, bukan demo:
+
+> **Saya:** "Kalau uji coba ini berjalan baik, apa yang ingin Ibu/Bapak lihat di kantin?"
+> **Pengelola:** "Yang penting pelanggan lama tidak kehilangan tempatnya. Kalau antreannya pendek tapi mereka merasa disingkirkan, itu bukan berhasil."
+> **Saya:** "Jadi ukuran berhasil bukan hanya waktu tunggu, tapi juga apakah pembeli langsung tetap merasa nyaman?"
+> **Pengelola:** "Ya. Dan jangan sampai kasir harus mengurus dua sistem."
+
+**Penyesuaian:** saya mengganti ukuran keberhasilan dan merevisi rancangan.
+
+1. Ukuran utama bertambah: selain waktu tunggu, ada pengamatan keluhan pembeli langsung, dicatat pengelola sendiri.
+2. Form tidak menyentuh kasir: pesanan dicetak atau dilihat pengelola di satu layar terpisah, sehingga kasir tetap memakai cara lama.
+3. Janji saya turun dari "mengurangi antrean" menjadi "menguji apakah jalur terpisah membantu tanpa mengganggu pelanggan lama".
+
+Pengelola belum memberi izin pelaksanaan. Ia menyetujui satu langkah: **pengecekan teknis dan penempatan layar** pada hari Selasa sebelum menentukan tanggal uji coba.
+
+### 5. Risiko dan batas
+
+| Risiko | Pengaman | Pemegang keputusan |
+|---|---|---|
+| Pesanan lewat form terlambat terbaca | Penutupan form pukul 11.30 dan layar dicek pengelola | Pengelola |
+| Pembeli langsung merasa dinomorduakan | Kuota satu pertiga porsi, papan penjelasan, pencatatan keluhan | Pengelola |
+| Data pembeli tersimpan tanpa perlu | Form hanya meminta nama panggilan dan pilihan menu, dihapus tiap akhir pekan | Saya (pembuat form) |
+
+### 6. Penggunaan AI dan catatan proses
+
+- AI dipakai untuk mencari celah logika pada rantai fitur → hasil. Ia mengusulkan klaim "antrean turun sekitar 30%". Saya menolaknya karena belum ada data uji coba, dan angka itu tidak dipakai.
+- Catatan observer: pertanyaan pembuka "apa yang ingin Ibu/Bapak lihat" membuat pengelola bicara lebih panjang dibanding saat demo di Minggu 7. Namun saya sempat menyela saat ia menyebut kasir, dan observer menyarankan menunggu ia selesai.
+- Langkah latihan berikutnya: merangkum ucapan target dengan kata-katanya sendiri sebelum menyimpulkan.
+
+**Refleksi singkat:** tebakan awal saya tentang desired state ("waktu tunggu turun") ternyata hanya sebagian. Yang ia inginkan adalah menjaga hubungan dengan pelanggan lama. Saya belajar bahwa rumusan keadaan yang diinginkan harus datang dari target, lalu baru dicocokkan dengan solusi.
+
+### 7. Penilaian diri
+
+**Skala:** 1 = Belum tampak, 2 = Mulai berkembang, 3 = Cakap, 4 = Unggul. Skor maksimal 20.
+
+| Dimensi | Skor | Level | Bukti yang mendukung | Agar naik level |
+|---|:-:|---|---|---|
+| Person & Character | 4/4 | Unggul | Desired state memakai ucapan dan value pengelola sendiri; tebakan awal saya dikoreksi secara terbuka | Dipertahankan dengan terus memverifikasi asumsi sebelum merancang |
+| Objective & State | 3/4 | Cakap | Current state, desired state, risiko, dan batas bukti dirumuskan; belum ada tanggal dan ambang angka yang disepakati | Menyepakati ambang angka (misalnya penurunan waktu tunggu minimal) bersama target |
+| Repertoire, Language & AI | 3/4 | Cakap | Rantai nilai disajikan sebagai hipotesis; klaim AI tanpa data ditolak; saya sempat menyela target | Merangkum ucapan target sebelum menyimpulkan |
+| Response & Adaptation | 3/4 | Cakap | Ukuran keberhasilan dan rancangan diubah setelah pengelola menyebut pelanggan lama dan sistem ganda | Mengonfirmasi pemahaman dengan parafrase sebelum mengubah rancangan |
+| Agreement, Action & Relationship | 3/4 | Cakap | Disepakati pengecekan teknis hari Selasa tanpa komitmen pilot; hubungan baik terjaga | Menetapkan tanggal uji coba dan penanggung jawab tiap risiko |
+
+**Total: 16/20 - Kompeten**
