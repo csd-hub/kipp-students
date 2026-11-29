@@ -1124,7 +1124,7 @@
     "href": "portfolio/week-14.html",
     "title": "AI-Mediated Communication Design",
     "section": "",
-    "text": "Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.",
+    "text": "Persons: Saya sebagai anggota kelompok yang bertanggung jawab menyusun panduan penggunaan repositori, dosen sebagai pihak yang menetapkan aturan, dan mahasiswa sebagai pengguna panduan.\nObjective: membuat panduan singkat penggunaan Git untuk tugas kelompok agar mudah dipahami, tanpa membiarkan AI menentukan aturan teknis atau kebijakan pengumpulan tugas.\n\n\n\n\n\n\n\n\nTugas\nAI role\nHuman responsibility\n\n\n\n\nMengelompokkan pertanyaan anggota kelompok\nPattern assistant\nMemastikan pertanyaan tidak kehilangan konteks\n\n\nMenyusun draft panduan Git\nLanguage assistant\nMemeriksa ketepatan perintah dan langkah\n\n\nMenentukan aturan pengumpulan tugas\nTidak digunakan\nMengikuti instruksi resmi dosen\n\n\nMenangani masalah Git yang spesifik\nTidak digunakan\nMemeriksa kondisi repositori dan membantu pengguna",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1212,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPeran anggota kelompok, dosen, pengguna, dan AI dibedakan\n\n\nObjective & State\n4\nTujuan panduan dan batas penggunaan AI dijelaskan\n\n\nRepertoire, Language & AI\n4\nPrompt, output, revisi, dan pembatasan informasi disertakan\n\n\nResponse & Adaptation\n4\nDraft diperbaiki berdasarkan percobaan langsung\n\n\nAgreement, Action & Relationship\n3\nAturan dosen dipertahankan sebagai acuan, tetapi mekanisme pembaruan panduan belum ditetapkan\n\n\n\nTotal: 19/20 — Lanjut.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -8323,6 +8323,50 @@
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#communication-design",
+    "href": "portfolio/week-14.html#communication-design",
+    "title": "AI-Mediated Communication Design",
+    "section": "",
+    "text": "Persons: Saya sebagai anggota kelompok yang bertanggung jawab menyusun panduan penggunaan repositori, dosen sebagai pihak yang menetapkan aturan, dan mahasiswa sebagai pengguna panduan.\nObjective: membuat panduan singkat penggunaan Git untuk tugas kelompok agar mudah dipahami, tanpa membiarkan AI menentukan aturan teknis atau kebijakan pengumpulan tugas.\n\n\n\n\n\n\n\n\nTugas\nAI role\nHuman responsibility\n\n\n\n\nMengelompokkan pertanyaan anggota kelompok\nPattern assistant\nMemastikan pertanyaan tidak kehilangan konteks\n\n\nMenyusun draft panduan Git\nLanguage assistant\nMemeriksa ketepatan perintah dan langkah\n\n\nMenentukan aturan pengumpulan tugas\nTidak digunakan\nMengikuti instruksi resmi dosen\n\n\nMenangani masalah Git yang spesifik\nTidak digunakan\nMemeriksa kondisi repositori dan membantu pengguna",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-dan-output",
+    "href": "portfolio/week-14.html#prompt-dan-output",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt dan output",
+    "text": "Prompt dan output\nSaya memberikan prompt berikut kepada AI:\n\n“Buat panduan singkat penggunaan Git untuk mahasiswa yang baru pertama kali bekerja dalam kelompok. Jelaskan langkah clone repository, membuat branch, melakukan commit, dan push. Gunakan bahasa Indonesia yang sederhana. Jangan mengarang aturan pengumpulan tugas. Jika ada langkah yang bergantung pada konfigurasi repository, beri tanda [PERLU DIPERIKSA].”\n\nAI menghasilkan draft yang cukup mudah dipahami, tetapi terdapat beberapa masalah. AI menyarankan agar semua anggota langsung melakukan push ke branch utama. Saran tersebut berisiko menyebabkan perubahan saling bertabrakan. AI juga menyebut bahwa setiap commit otomatis tersimpan di repository online, padahal commit lokal belum tentu sudah di-push.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#human-revision",
+    "href": "portfolio/week-14.html#human-revision",
+    "title": "AI-Mediated Communication Design",
+    "section": "Human revision",
+    "text": "Human revision\n\n\n\n\n\n\n\n\nOutput AI\nRevisi manusia\nAlasan\n\n\n\n\nSemua anggota melakukan push ke branch utama\nSetiap anggota bekerja pada branch masing-masing sesuai kesepakatan kelompok\nMengurangi konflik perubahan\n\n\nCommit otomatis tersimpan secara online\nCommit menyimpan perubahan secara lokal; push mengirim perubahan ke remote repository\nAkurasi teknis\n\n\nLangsung menjalankan git push\nMemeriksa branch aktif dan status perubahan sebelum push\nMencegah kesalahan\n\n\nPanduan tanpa penjelasan konflik\nMenambahkan langkah untuk memeriksa dan menyelesaikan conflict\nMengantisipasi masalah nyata\n\n\n\nSetelah revisi, saya mencoba kembali langkah-langkah tersebut pada repository latihan. Saya menemukan bahwa urutan perintah yang diberikan AI perlu disesuaikan dengan kondisi branch yang sedang digunakan. Karena itu, saya memperbaiki panduan berdasarkan hasil percobaan, bukan hanya menerima output AI.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
+    "href": "portfolio/week-14.html#privacy-authority-dan-alasan-berhenti",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, authority, dan alasan berhenti",
+    "text": "Privacy, authority, dan alasan berhenti\n\nSaya tidak memasukkan token akses, password, private repository, atau informasi akun ke dalam prompt.\nAI hanya digunakan untuk membantu menyusun bahasa dan mengelompokkan langkah, bukan menentukan kebijakan repository.\nInstruksi resmi dosen tetap menjadi acuan untuk aturan pengumpulan tugas.\nJika muncul error yang bergantung pada kondisi repository tertentu, saya memilih memeriksa terminal dan dokumentasi Git daripada mengikuti jawaban AI secara langsung.\nPrompt, output awal, hasil revisi, dan percobaan pada repository latihan menjadi evidence proses komunikasi.\n\nSaya tidak menggunakan AI untuk membuat chatbot bantuan Git karena kebutuhan kelompok masih dapat ditangani melalui panduan tertulis dan diskusi langsung. Masalah teknis tertentu juga membutuhkan pemeriksaan kondisi repository masing-masing.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
     ]
   }
 ]

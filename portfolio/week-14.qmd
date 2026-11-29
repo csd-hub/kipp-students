@@ -1,25 +1,63 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+## Communication design
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+**Persons:** Saya sebagai anggota kelompok yang bertanggung jawab menyusun panduan penggunaan repositori, dosen sebagai pihak yang menetapkan aturan, dan mahasiswa sebagai pengguna panduan.
 
-## Evidence wajib
+**Objective:** membuat panduan singkat penggunaan Git untuk tugas kelompok agar mudah dipahami, tanpa membiarkan AI menentukan aturan teknis atau kebijakan pengumpulan tugas.
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+| Tugas | AI role | Human responsibility |
+|---|---|---|
+| Mengelompokkan pertanyaan anggota kelompok | Pattern assistant | Memastikan pertanyaan tidak kehilangan konteks |
+| Menyusun draft panduan Git | Language assistant | Memeriksa ketepatan perintah dan langkah |
+| Menentukan aturan pengumpulan tugas | Tidak digunakan | Mengikuti instruksi resmi dosen |
+| Menangani masalah Git yang spesifik | Tidak digunakan | Memeriksa kondisi repositori dan membantu pengguna |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Prompt dan output
 
-{{< include ../includes/evidence-template.md >}}
+Saya memberikan prompt berikut kepada AI:
+
+> "Buat panduan singkat penggunaan Git untuk mahasiswa yang baru pertama kali bekerja dalam kelompok. Jelaskan langkah clone repository, membuat branch, melakukan commit, dan push. Gunakan bahasa Indonesia yang sederhana. Jangan mengarang aturan pengumpulan tugas. Jika ada langkah yang bergantung pada konfigurasi repository, beri tanda [PERLU DIPERIKSA]."
+
+AI menghasilkan draft yang cukup mudah dipahami, tetapi terdapat beberapa masalah. AI menyarankan agar semua anggota langsung melakukan push ke branch utama. Saran tersebut berisiko menyebabkan perubahan saling bertabrakan. AI juga menyebut bahwa setiap commit otomatis tersimpan di repository online, padahal commit lokal belum tentu sudah di-push.
+
+## Human revision
+
+| Output AI | Revisi manusia | Alasan |
+|---|---|---|
+| Semua anggota melakukan push ke branch utama | Setiap anggota bekerja pada branch masing-masing sesuai kesepakatan kelompok | Mengurangi konflik perubahan |
+| Commit otomatis tersimpan secara online | Commit menyimpan perubahan secara lokal; push mengirim perubahan ke remote repository | Akurasi teknis |
+| Langsung menjalankan `git push` | Memeriksa branch aktif dan status perubahan sebelum push | Mencegah kesalahan |
+| Panduan tanpa penjelasan konflik | Menambahkan langkah untuk memeriksa dan menyelesaikan conflict | Mengantisipasi masalah nyata |
+
+Setelah revisi, saya mencoba kembali langkah-langkah tersebut pada repository latihan. Saya menemukan bahwa urutan perintah yang diberikan AI perlu disesuaikan dengan kondisi branch yang sedang digunakan. Karena itu, saya memperbaiki panduan berdasarkan hasil percobaan, bukan hanya menerima output AI.
+
+## Privacy, authority, dan alasan berhenti
+
+- Saya tidak memasukkan token akses, password, private repository, atau informasi akun ke dalam prompt.
+- AI hanya digunakan untuk membantu menyusun bahasa dan mengelompokkan langkah, bukan menentukan kebijakan repository.
+- Instruksi resmi dosen tetap menjadi acuan untuk aturan pengumpulan tugas.
+- Jika muncul error yang bergantung pada kondisi repository tertentu, saya memilih memeriksa terminal dan dokumentasi Git daripada mengikuti jawaban AI secara langsung.
+- Prompt, output awal, hasil revisi, dan percobaan pada repository latihan menjadi evidence proses komunikasi.
+
+Saya tidak menggunakan AI untuk membuat chatbot bantuan Git karena kebutuhan kelompok masih dapat ditangani melalui panduan tertulis dan diskusi langsung. Masalah teknis tertentu juga membutuhkan pemeriksaan kondisi repository masing-masing.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran anggota kelompok, dosen, pengguna, dan AI dibedakan |
+| Objective & State | 4 | Tujuan panduan dan batas penggunaan AI dijelaskan |
+| Repertoire, Language & AI | 4 | Prompt, output, revisi, dan pembatasan informasi disertakan |
+| Response & Adaptation | 4 | Draft diperbaiki berdasarkan percobaan langsung |
+| Agreement, Action & Relationship | 3 | Aturan dosen dipertahankan sebagai acuan, tetapi mekanisme pembaruan panduan belum ditetapkan |
+
+**Total: 19/20 — Lanjut.**
