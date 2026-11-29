@@ -1,25 +1,76 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
-## Kompetensi target
+## Desire–action gap
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+Dalam pengerjaan tugas kelompok perkuliahan, setiap anggota memiliki keinginan untuk menyelesaikan tugas tepat waktu dan mendapatkan hasil yang baik. Namun, keinginan tersebut belum sepenuhnya diikuti tindakan yang terarah. Hal ini terjadi karena pembagian tugas belum jelas, komunikasi antaranggota kurang efektif, dan belum terdapat jadwal pengerjaan yang disepakati bersama.
 
-## Evidence wajib
+Dari hasil diskusi kelompok, ditemukan beberapa hambatan berikut:
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+| Barrier | Person dengan authority | Respons |
+|---|---|---|
+| Pembagian tugas belum jelas | Ketua kelompok | Menentukan pembagian tanggung jawab setiap anggota |
+| Jadwal pengerjaan berbeda | Seluruh anggota | Menyampaikan ketersediaan waktu masing-masing |
+| Referensi belum terkumpul | Anggota pencari referensi | Mengumpulkan dan membagikan sumber yang relevan |
+| Hasil pekerjaan belum terintegrasi | Editor kelompok | Menggabungkan dan memeriksa seluruh bagian tugas |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Pada awalnya, saya menganggap bahwa setiap anggota sudah memahami tanggung jawabnya masing-masing. Namun, setelah dilakukan diskusi, diketahui bahwa beberapa anggota masih menunggu arahan sebelum mulai mengerjakan tugas. Oleh karena itu, diperlukan kesepakatan yang lebih jelas agar keinginan menyelesaikan tugas dapat diwujudkan melalui tindakan nyata.
 
-{{< include ../includes/evidence-template.md >}}
+## Options dan trade-off
+
+Kelompok mempertimbangkan beberapa alternatif untuk mengatur pengerjaan tugas.
+
+1. **Mengerjakan seluruh bagian secara bersamaan:** Mempermudah komunikasi secara langsung, tetapi membutuhkan waktu yang sama dari seluruh anggota dan berisiko menimbulkan pembagian pekerjaan yang tidak merata.
+2. **Membagi tugas berdasarkan bagian:** Setiap anggota memiliki tanggung jawab yang jelas dan dapat bekerja secara mandiri, tetapi membutuhkan koordinasi tambahan ketika seluruh bagian digabungkan.
+3. **Mengerjakan tugas melalui pertemuan kelompok:** Memudahkan diskusi dan penyelesaian masalah, tetapi sulit dilakukan karena setiap anggota memiliki jadwal kegiatan yang berbeda.
+
+Setelah mempertimbangkan ketiga pilihan tersebut, kelompok memilih opsi kedua, yaitu membagi tugas berdasarkan bagian. Pilihan ini dianggap paling efektif karena setiap anggota dapat menyesuaikan waktu pengerjaan tanpa harus selalu menunggu anggota lainnya. Koordinasi tetap dilakukan melalui grup komunikasi dan dokumen bersama.
+
+## Agreement eksplisit
+
+Setelah melakukan diskusi, kelompok menyepakati beberapa hal sebagai pedoman pengerjaan tugas.
+
+> **Scope:** Pengerjaan tugas dibagi berdasarkan bagian materi sesuai kebutuhan dan kemampuan anggota kelompok.
+>
+> **Owner:** Ketua kelompok bertanggung jawab mengatur pembagian tugas. Setiap anggota bertanggung jawab menyelesaikan bagian yang diberikan. Editor bertanggung jawab menggabungkan dan memeriksa hasil akhir.
+>
+> **Deadline:** Setiap anggota harus menyelesaikan dan mengumpulkan bagiannya paling lambat dua hari sebelum tenggat pengumpulan tugas.
+>
+> **Evidence:** Perkembangan pengerjaan dapat dilihat melalui dokumen bersama, hasil pekerjaan setiap anggota, dan referensi yang digunakan.
+>
+> **Stop rule:** Apabila terdapat anggota yang mengalami kendala dan tidak dapat menyelesaikan tugas sesuai jadwal, anggota tersebut harus segera menginformasikannya kepada kelompok agar dapat dicari solusi bersama.
+>
+> **Review:** Evaluasi dilakukan satu hari sebelum tenggat pengumpulan untuk memastikan seluruh bagian telah selesai dan sesuai dengan instruksi tugas.
+
+Kesepakatan tersebut bertujuan agar setiap anggota memahami tanggung jawabnya dan memiliki komitmen untuk menyelesaikan pekerjaan sesuai waktu yang telah ditentukan.
+
+## Action evidence dan adaptation
+
+Setelah kesepakatan dibuat, kelompok mulai menjalankan pembagian tugas menggunakan dokumen bersama. Setiap anggota mengerjakan bagian yang menjadi tanggung jawabnya serta mencantumkan referensi yang digunakan.
+
+Dalam proses pengerjaan, terdapat kendala ketika salah satu bagian membutuhkan referensi tambahan sehingga penyelesaiannya memerlukan waktu lebih lama. Kelompok kemudian menyesuaikan rencana pengerjaan dengan memberikan waktu tambahan kepada anggota tersebut. Sementara itu, anggota lain mulai memeriksa bagian yang telah selesai agar proses penyusunan tugas tetap berjalan.
+
+Perubahan tersebut menunjukkan bahwa kesepakatan tidak harus dijalankan secara kaku. Apabila terdapat hambatan, kelompok perlu melakukan penyesuaian tanpa mengabaikan tujuan dan tenggat yang telah ditentukan.
+
+AI juga dapat digunakan sebagai alat bantu untuk mencari ide, memeriksa struktur penulisan, dan memberikan saran perbaikan. Namun, hasil yang diberikan AI tetap perlu diperiksa kembali. Keputusan mengenai isi tugas dan sumber referensi tetap menjadi tanggung jawab anggota kelompok.
+
+Dari proses tersebut, saya memahami bahwa sebuah kesepakatan harus diikuti tindakan yang dapat diamati. Komunikasi, pembagian tanggung jawab, dan evaluasi menjadi bagian penting untuk memastikan tujuan bersama dapat tercapai.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Memahami peran, tanggung jawab, dan kontribusi setiap anggota kelompok |
+| Objective & State | 4 | Mengidentifikasi kesenjangan antara keinginan menyelesaikan tugas dan tindakan yang dilakukan |
+| Repertoire, Language & AI | 3 | Membandingkan beberapa alternatif pengerjaan dan memahami penggunaan AI sebagai alat bantu |
+| Response & Adaptation | 4 | Melakukan penyesuaian rencana ketika muncul kendala dalam pengerjaan tugas |
+| Agreement, Action & Relationship | 4 | Menyusun kesepakatan mengenai pembagian tugas, deadline, evidence, dan evaluasi |
+
+**Total: 18/20 — Lanjut.**
