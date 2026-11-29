@@ -1476,7 +1476,7 @@
     "href": "portfolio/week-06.html",
     "title": "Target–Attention Challenge",
     "section": "",
-    "text": "Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.",
+    "text": "title: “Target–Attention Challenge” week: 6 status: “Selesai” self_score: “15/20” assessor_score: “—” description: “Target map, attention pitch, response, dan state assessment.” categories: [TAIDA, Attention] —",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1486,8 +1486,8 @@
     "objectID": "portfolio/week-06.html#kompetensi-target",
     "href": "portfolio/week-06.html#kompetensi-target",
     "title": "Target–Attention Challenge",
-    "section": "",
-    "text": "Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.",
+    "section": "Kompetensi target",
+    "text": "Kompetensi target\nMemilih target person yang tepat dan membuat issue diakui relevan melalui evidence.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
@@ -1498,73 +1498,7 @@
     "href": "portfolio/week-06.html#evidence-wajib",
     "title": "Target–Attention Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 6 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#konteks-performance",
-    "href": "portfolio/week-06.html#konteks-performance",
-    "title": "Target–Attention Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#evidence",
-    "href": "portfolio/week-06.html#evidence",
-    "title": "Target–Attention Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#analisis-komunikasi",
-    "href": "portfolio/week-06.html#analisis-komunikasi",
-    "title": "Target–Attention Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#penggunaan-ai",
-    "href": "portfolio/week-06.html#penggunaan-ai",
-    "title": "Target–Attention Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
-    "title": "Target–Attention Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
-    "crumbs": [
-      "Beranda",
-      "Target–Attention Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-06.html#self-assessment",
-    "href": "portfolio/week-06.html#self-assessment",
-    "title": "Target–Attention Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Evidence wajib\n\n1. Target map dan alasan memilih satu target\nMasalah: Antrean kasir di Kantin Barat kampus Ganesha ITB pada jam makan siang panjang, dan sebagian mahasiswa terlambat masuk kuliah berikutnya.\n\n\n\n\n\n\n\n\n\nPerson\nRelevance\nAuthority\nCurrent state\n\n\n\n\nPengelola Kantin Barat\nMengatur alur layanan dan menu\nDapat mencoba perubahan kecil\nProblem aware (tahu ramai, belum melihat pola pesanan)\n\n\nKasir/petugas layanan\nMenghadapi antrean langsung\nDapat menjalankan proses\nProblem aware\n\n\nKetua himpunan mahasiswa\nPengguna rutin\nDapat membantu menguji perubahan\nProblem aware\n\n\nUnit sarana-prasarana kampus\nMengawasi layanan kantin\nDapat menyetujui perubahan besar\nUnaware/Netral\n\n\n\nSaya memilih pengelola Kantin Barat sebagai target awal karena ia memiliki direct experience dengan alur layanan, dapat memvalidasi masalah, dan berwenang mencoba perubahan kecil tanpa menunggu anggaran. Saya tidak langsung membawa isu ini ke unit sarana-prasarana karena evidence saya belum cukup untuk permintaan sebesar itu.\n\n\n2. Attention pitch dan evidence\n\n“Dalam pengamatan saya selama tiga hari (11.45–12.30), antrean kasir di Kantin Barat rata-rata 18 menit. Dari lima mahasiswa yang saya tanyai, dua terlambat masuk kuliah pukul 13.00. Saya belum menyimpulkan penyebabnya. Bolehkah kita memeriksa dulu pola pesanan?”\n\n(37 kata. Formula: Observasi → Dampak → Periksa.)\nEvidence yang dipakai:\n\nCatatan waktu tunggu selama 3 hari, pukul 11.45–12.30.\nJawaban singkat 5 mahasiswa (anonim) tentang keterlambatan masuk kuliah.\nDaftar menu yang paling sering dipesan.\n\nUkuran sampel saya sebutkan agar tidak menggeneralisasi, dan saya tidak menyimpulkan penyebab sebelum datanya cukup.\n\n\n3. Response dan state assessment\nResponse: Pengelola menjawab, “Memang ramai, tapi mungkin itu hanya hari-hari tertentu. Tiga hari belum tentu mewakili.” Ia mengakui issue, tetapi meragukan magnitude-nya.\nState sebelum → sesudah: Problem aware → attention dengan reservation, belum Interest.\nAdaptation: Saya berhenti menjelaskan ide dan menjawab:\n\n“Benar, tiga hari belum tentu mewakili. Bolehkah saya mencatat dua minggu biasa tanpa mengganggu layanan?”\n\nPengelola mengizinkan pencatatan dari area antrean tanpa merekam wajah pelanggan atau karyawan. Objective percakapan berubah dari menawarkan solusi menjadi menyepakati pengumpulan data yang lebih baik.\n\n\n4. Evidence dan refleksi\nEvidence yang dilampirkan:\n\nTarget map sebelum dan sesudah percakapan (state pengelola berubah dari problem aware menjadi attention dengan reservation).\nRekaman role-play 90 detik beserta observer note dari rekan tentang respons target.\nAgreement: pencatatan dua minggu, hanya data agregat (waktu tunggu dan menu), tanpa nama dan tanpa foto/video orang.\nPenggunaan AI: untuk menguji apakah pitch membedakan evidence dan inference. AI tidak digunakan untuk membuat angka.\nNext practice: menyampaikan relevance dalam 30 detik tanpa menghilangkan keterbatasan data.\n\nRefleksi:\n\nIsyarat perhatian: Pengelola berhenti sejenak dari pekerjaannya dan menatap saya saat angka 18 menit disebut, lalu mengajukan keberatan tentang jumlah hari. Keberatan itu menandakan ia mendengarkan, bukan mengabaikan.\nAsumsi yang keliru: Saya mengira kendala utamanya biaya atau wewenang. Ternyata kekhawatirannya adalah apakah masalah ini benar-benar konsisten, sehingga yang dibutuhkan adalah data yang lebih kuat, bukan proposal solusi.\nEtika: Saya tidak memakai urgensi palsu atau menekan target. Saya menyebut keterbatasan data, tidak menyalahkan kasir atau pengelola, dan memperlakukan keraguannya sebagai informasi untuk memperbaiki pendekatan.\n\n\n\n5. Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nTarget dipilih dari empat kandidat berdasarkan relevance dan authority; pengelola dipilih karena punya direct experience dan wewenang mencoba perubahan kecil\n\n\nObjective & State\n3\nState awal tiap kandidat dinilai, dan perubahan state target setelah pitch dicatat\n\n\nRepertoire, Language & AI\n3\nPitch 37 kata dengan formula Observasi → Dampak → Periksa; ukuran sampel disebut dan penyebab belum disimpulkan; AI hanya untuk menguji pembedaan evidence dan inference\n\n\nResponse & Adaptation\n3\nKeraguan target dibaca dan pendekatan diadaptasi dari menawarkan solusi menjadi menyepakati pengumpulan data; belum diuji pada penolakan keras\n\n\nAgreement, Action & Relationship\n3\nDisepakati pencatatan dua minggu secara agregat tanpa data pribadi; relasi dengan pengelola tetap terjaga\n\n\n\nTotal: 15/20 — Kompeten.",
     "crumbs": [
       "Beranda",
       "Target–Attention Challenge"
