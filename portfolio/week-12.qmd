@@ -2,7 +2,7 @@
 title: "Community Communication Challenge"
 week: 12
 status: "Siap dinilai"
-self_score: "20te /20"
+self_score: "20/20"
 assessor_score: "—"
 description: "Framing, deliberation, artefak keputusan, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
