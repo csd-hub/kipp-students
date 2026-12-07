@@ -2,26 +2,30 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "18/220"
+self_score: "18/20"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Barrier-authority matrix, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
-## Desire–action gap
+## Desire–action gap dan matriks barrier–authority
 
 Dalam pengerjaan tugas kelompok perkuliahan, setiap anggota memiliki keinginan untuk menyelesaikan tugas tepat waktu dan mendapatkan hasil yang baik. Namun, keinginan tersebut belum sepenuhnya diikuti tindakan yang terarah. Hal ini terjadi karena pembagian tugas belum jelas, komunikasi antaranggota kurang efektif, dan belum terdapat jadwal pengerjaan yang disepakati bersama.
 
-Dari hasil diskusi kelompok, ditemukan beberapa hambatan berikut:
+Pada awalnya, saya menganggap bahwa setiap anggota sudah memahami tanggung jawabnya masing-masing. Namun, setelah dilakukan diskusi, diketahui bahwa beberapa anggota masih menunggu arahan sebelum mulai mengerjakan tugas. Selain itu, terjadi pergeseran peran informal selama pengerjaan berlangsung: ketika referensi terlambat, editor dan anggota lain mengambil inisiatif melakukan *pre-review* pada bagian yang sudah rampung agar tenggat akhir tetap aman.
 
-| Barrier | Person dengan authority | Respons |
-|---|---|---|
-| Pembagian tugas belum jelas | Ketua kelompok | Menentukan pembagian tanggung jawab setiap anggota |
-| Jadwal pengerjaan berbeda | Seluruh anggota | Menyampaikan ketersediaan waktu masing-masing |
-| Referensi belum terkumpul | Anggota pencari referensi | Mengumpulkan dan membagikan sumber yang relevan |
-| Hasil pekerjaan belum terintegrasi | Editor kelompok | Menggabungkan dan memeriksa seluruh bagian tugas |
+### Matriks barrier dan authority map
 
-Pada awalnya, saya menganggap bahwa setiap anggota sudah memahami tanggung jawabnya masing-masing. Namun, setelah dilakukan diskusi, diketahui bahwa beberapa anggota masih menunggu arahan sebelum mulai mengerjakan tugas. Oleh karena itu, diperlukan kesepakatan yang lebih jelas agar keinginan menyelesaikan tugas dapat diwujudkan melalui tindakan nyata.
+Tabel berikut disusun sebelum pembagian kerja final dan disepakati bersama oleh seluruh anggota kelompok (Ketua, Anggota Pencari Referensi, Penulis Bagian, dan Editor) melalui kesepakatan grup pada dokumen bersama:
+
+| Barrier spesifik | Jenis barrier | Pemilik authority (person & peran) | Batas wewenang keputusan | Respons / tindakan mitigasi | Bukti kesepakatan grup |
+|---|---|---|---|---|---|
+| Pembagian tugas belum jelas & anggota menunggu arahan | `authority` & `change` | Ketua kelompok | Menetapkan porsi bagian dan menjadwalkan konfirmasi awal tugas | Menentukan pembagian tanggung jawab per bagian dan mengonfirmasi kesiapan masing-masing anggota | Disepakati di grup & dicatat pada tabel pembagian tugas dokumen bersama |
+| Jadwal pengerjaan antaranggota berbeda | `time` | Seluruh anggota kelompok (dikoordinasikan Ketua) | Menentukan slot waktu kerja mandiri dan batas pengumpulan internal | Menyampaikan ketersediaan waktu masing-masing dan mengunci tenggat internal H-2 | Disetujui bersama pada forum diskusi kelompok |
+| Beban kerja awal & koordinasi antarbagian tidak merata | `effort` | Ketua kelompok & Editor | Menyeimbangkan ulang porsi draf dan alur pemeriksaan bagian | Memilih pembagian tugas per bagian dengan sinkronisasi berkala di grup dan dokumen bersama | Disepakati saat pemilihan opsi kerja kelompok |
+| Referensi tambahan membutuhkan waktu lebih lama | `capability` & `time` | Anggota pencari referensi (dengan penyesuaian oleh Ketua & Editor) | Menentukan kelayakan sumber rujukan dan alokasi perpanjangan waktu internal | Memberikan waktu tambahan pencarian referensi sementara anggota lain memeriksa bagian yang sudah selesai | Dicatat pada log penyesuaian rencana di dokumen bersama |
+| Risiko keterlambatan pengumpulan & ketidakselarasan format akhir | `risk` | Editor kelompok (bersama seluruh anggota) | Menetapkan standar format akhir dan mengeskalasi kendala lewat *stop rule* | Menggabungkan, memeriksa konsistensi seluruh bagian pada H-1, dan memicu *stop rule* bila ada hambatan | Disepakati dalam *agreement* bagian *Review* dan *Stop rule* |
+| Penambahan alat bantu berbayar atau sumber eksternal berbiaya | `money` | Seluruh anggota kelompok | Menolak biaya tambahan yang tidak disepakati bersama | Menggunakan perangkat, dokumen bersama, dan sumber referensi gratis/akses kampus tanpa membebani biaya | Disepakati menggunakan kanal kolaborasi gratis yang sudah tersedia |
 
 ## Options dan trade-off
 
@@ -39,11 +43,11 @@ Setelah melakukan diskusi, kelompok menyepakati beberapa hal sebagai pedoman pen
 
 > **Scope:** Pengerjaan tugas dibagi berdasarkan bagian materi sesuai kebutuhan dan kemampuan anggota kelompok.
 >
-> **Owner:** Ketua kelompok bertanggung jawab mengatur pembagian tugas. Setiap anggota bertanggung jawab menyelesaikan bagian yang diberikan. Editor bertanggung jawab menggabungkan dan memeriksa hasil akhir.
+> **Owner:** Ketua kelompok bertanggung jawab mengatur pembagian tugas sesuai matriks *authority*. Setiap anggota bertanggung jawab menyelesaikan bagian yang diberikan. Editor bertanggung jawab menggabungkan dan memeriksa hasil akhir.
 >
 > **Deadline:** Setiap anggota harus menyelesaikan dan mengumpulkan bagiannya paling lambat dua hari sebelum tenggat pengumpulan tugas.
 >
-> **Evidence:** Perkembangan pengerjaan dapat dilihat melalui dokumen bersama, hasil pekerjaan setiap anggota, dan referensi yang digunakan.
+> **Evidence:** Perkembangan pengerjaan dapat dilihat melalui matriks barrier–authority, dokumen bersama, hasil pekerjaan setiap anggota, dan referensi yang digunakan.
 >
 > **Stop rule:** Apabila terdapat anggota yang mengalami kendala dan tidak dapat menyelesaikan tugas sesuai jadwal, anggota tersebut harus segera menginformasikannya kepada kelompok agar dapat dicari solusi bersama.
 >
@@ -67,7 +71,7 @@ Dari proses tersebut, saya memahami bahwa sebuah kesepakatan harus diikuti tinda
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Memahami peran, tanggung jawab, dan kontribusi setiap anggota kelompok |
+| Person & Character | 3 | Memetakan peran Ketua, Anggota, dan Editor, karakter menunggu arahan vs mandiri, serta matriks barrier–authority yang disepakati kelompok |
 | Objective & State | 4 | Mengidentifikasi kesenjangan antara keinginan menyelesaikan tugas dan tindakan yang dilakukan |
 | Repertoire, Language & AI | 3 | Membandingkan beberapa alternatif pengerjaan dan memahami penggunaan AI sebagai alat bantu |
 | Response & Adaptation | 4 | Melakukan penyesuaian rencana ketika muncul kendala dalam pengerjaan tugas |
