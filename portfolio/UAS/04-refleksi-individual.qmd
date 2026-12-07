@@ -7,9 +7,9 @@ title: "Refleksi Individual"
 
 Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
 
-## [Nama — NIM]
+## Mouristio R. A. K. L. Praing — [NIM]
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Penulis K-P01 (peran Knowledge, Tim 11) di [PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8): menulis konsep, contoh penerapan, soal latihan, dan referensi. Saya merevisi berkas setelah review Akmal (Tim 12, 6 Desember 2026), menjalankan uji soal dengan tiga mahasiswa tingkat 2 dari luar tim (U05–U07, 6 Desember 2026), lalu menulis paper dan slide individual. Buktinya: [riwayat commit](https://github.com/azral1962/kipp-triune-academic-commons/pull/8/commits), [perubahan berkas](https://github.com/azral1962/kipp-triune-academic-commons/pull/8/files), dan halaman [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd).
+- **Komunikasi dan kolaborasi:** Dua masukan mengubah keputusan saya. Pertama, review Akmal menunjukkan bahwa penyebutan R01–R03 dan sisa kode U01–U02 di K-P01 tidak selaras dengan berkas lain, sehingga contoh penerapan saya sesuaikan dengan catatan wawancara dan U01–U02 saya hapus. Kedua, hasil uji menunjukkan ketiga penguji memasukkan hasil penyelesaian ke dalam *problem statement*, sehingga Soal 2 saya beri instruksi untuk memakai hanya kondisi sebelum tugas dipecah.
+- **Integritas AI:** Saya memakai Claude (Anthropic) untuk membantu merevisi berkas, memeriksa metadata referensi (judul, penulis, tahun, volume, halaman, DOI), dan menyusun draf tabel serta laporan. Yang saya tahan atau tolak: jawaban penguji tidak saya catat sebagai bukti sebelum tanggal dan cara pengerjaannya saya tanyakan kepada mereka; angka lama R01 yang tidak ada di catatan wawancara saya hapus; kalimat tentang Rittel dan Webber saya tandai sebagai tafsiran dan belum saya ubah tanpa persetujuan koordinator. Pemeriksaan saya: menanyakan langsung kepada penguji dan mencocokkan isi contoh dengan catatan wawancara. Keterbatasan: pemeriksaan referensi hanya pada metadata, bukan teks lengkap, dan AI tidak melihat berkas anggota lain.
+- **Pembelajaran:** Contoh dan angka dalam sebuah artefak harus bisa ditelusuri ke catatan sumbernya; angka yang tidak ada di catatan wawancara harus dihapus, bukan dipertahankan karena sudah terlanjur dipakai. Langkah perbaikan yang dapat diperiksa: menguji ulang Soal 2 versi baru dengan penguji lain, dan memperjelas pembedaan masalah dan hipotesis akar penyebab di K-P01, karena itu yang paling membingungkan penguji. Keduanya belum dikerjakan.
