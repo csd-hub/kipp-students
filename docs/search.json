@@ -4521,7 +4521,7 @@
     "href": "course/week-15.html#hasil-belajar",
     "title": "Minggu 15 — Capstone",
     "section": "Hasil belajar",
-    "text": "Hasil belajar\n\nMengelola communication sebagai closed loop.\nMenyeimbangkan action dan relationship.\nMenunjukkan humility, courage, care, dan accountability.",
+    "text": "Hasil belajar\nMinggu 15 merupakan capstone perkuliahan untuk latihan integrasi, umpan balik, dan replay. UAS dilaksanakan pada jadwal ujian tersendiri setelah rangkaian perkuliahan. Portfolio dan nilai Minggu 15 dicatat terpisah dari paket dan nilai UAS.\n\nMengelola communication sebagai closed loop.\nMenyeimbangkan action dan relationship.\nMenunjukkan humility, courage, care, dan accountability.",
     "crumbs": [
       "Beranda",
       "Minggu 11–15",
@@ -5540,7 +5540,7 @@
     "href": "lk/index.html",
     "title": "Lembar Kerja",
     "section": "",
-    "text": "Gunakan daftar berikut untuk membuka lembar kerja setiap bab.\n\n\n\nBab\nLembar kerja\n\n\n\n\n01\nPeta Karakter Komunikasi Pribadi\n\n\n02\nTiga Narasi atas Satu Peristiwa\n\n\n03\nMendengarkan Tanpa Memperbaiki\n\n\n04\nPortofolio Terjemahan Lima Bahasa\n\n\n05\nWawancara Penemuan Kebutuhan\n\n\n06\nTiga Pitch untuk Tiga Pihak\n\n\n07\nPanduan Detoks Fitur\n\n\n08\nUjian Tengah Semester\n\n\n09\nDemonstrasi Pembangun Keinginan\n\n\n10\nDokumen Kesepakatan dan Lingkar Komitmen\n\n\n11\nPeta Pemangku Kepentingan dan Deliberasi Banyak Pihak\n\n\n12\nDeliberasi Komunitas\n\n\n13\nSatu Gagasan, Empat Bahasa Publik\n\n\n14\nSpesifikasi Kopilot dan Manajemen Risiko AI\n\n\n\n\n\n\n Kembali ke atas"
+    "text": "Gunakan daftar berikut untuk membuka lembar kerja setiap bab.\n\n\n\nBab\nLembar kerja\n\n\n\n\n01\nPeta Karakter Komunikasi Pribadi\n\n\n02\nTiga Narasi atas Satu Peristiwa\n\n\n03\nMendengarkan Tanpa Memperbaiki\n\n\n04\nPortofolio Terjemahan Lima Bahasa\n\n\n05\nWawancara Penemuan Kebutuhan\n\n\n06\nTiga Pitch untuk Tiga Pihak\n\n\n07\nPanduan Detoks Fitur\n\n\n08\nUjian Tengah Semester\n\n\n09\nDemonstrasi Pembangun Keinginan\n\n\n10\nDokumen Kesepakatan dan Lingkar Komitmen\n\n\n11\nPeta Pemangku Kepentingan dan Deliberasi Banyak Pihak\n\n\n12\nDeliberasi Komunitas\n\n\n13\nSatu Gagasan, Empat Bahasa Publik\n\n\n14\nSpesifikasi Kopilot dan Manajemen Risiko AI\n\n\n15\nCapstone perkuliahan dan latihan integrasi\n\n\nUAS\nKIPP Triune Academic Commons · Panduan pelaksanaan dan pengumpulan\n\n\n\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "lk/lk-02.html",
@@ -5797,9 +5797,9 @@
   {
     "objectID": "lk/lk-UAS/index.html",
     "href": "lk/lk-UAS/index.html",
-    "title": "Ujian Akhir Semester (TBD)",
+    "title": "UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Ujian Akhir Semester (TBD)\n\n\n\n\n Kembali ke atas"
+    "text": "AI for Academic Work adalah proyek kelas untuk membangun sumber belajar akademik yang dapat digunakan kembali. Kecerdasan individu (II) terlihat dari kontribusi dan pertimbangan setiap mahasiswa, kecerdasan kolektif (CI) dari kerja tim dan review silang, serta kecerdasan artifisial (AI) dari bantuan yang diuji dan diperiksa manusia.\nProyek ini menggantikan tugas UAS sebelumnya. Gunakan repositori resmi Triune yang diumumkan dosen atau koordinator. Konten dan PR dikerjakan di repositori tersebut; portfolio KIPP ini merangkum bukti dan refleksi, tanpa menyalin karya ke repositori kedua."
   },
   {
     "objectID": "lk/lk-UTS/konsep-dan-strategi-uts-kipp-v2.html",
@@ -8422,6 +8422,189 @@
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/index.html#template-uas",
+    "href": "portfolio/index.html#template-uas",
+    "title": "Indeks Portfolio",
+    "section": "Template UAS",
+    "text": "Template UAS\nBuka portfolio UAS Triune untuk menautkan kontribusi, review, uji pengguna, showcase, dan refleksi individual. Lihat contoh UAS. UAS dicatat terpisah dari capstone Minggu 15.",
+    "crumbs": [
+      "Beranda",
+      "Indeks Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html",
+    "href": "portfolio/UAS/04-refleksi-individual.html",
+    "title": "Refleksi Individual",
+    "section": "",
+    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "href": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "title": "Refleksi Individual",
+    "section": "[Nama — NIM]",
+    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html",
+    "href": "portfolio/UAS/02-review-dan-uji.html",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "",
+    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "lk/lk-UAS/rancangan-talenta.html",
+    "href": "lk/lk-UAS/rancangan-talenta.html",
+    "title": "Rancangan UAS Lama",
+    "section": "",
+    "text": "Rancangan sosok dan talenta telah digantikan oleh UAS KIPP Triune Academic Commons. Gunakan panduan baru untuk pembagian tim, kontribusi, review, uji pengguna, dan pengumpulan.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "examples/index.html#contoh-artefak-uas",
+    "href": "examples/index.html#contoh-artefak-uas",
+    "title": "Contoh Portfolio Mingguan",
+    "section": "Contoh artefak UAS",
+    "text": "Contoh artefak UAS\nBuka contoh portfolio Triune untuk melihat ilustrasi kontribusi, review, uji, showcase, dan refleksi.",
+    "crumbs": [
+      "Beranda",
+      "Contoh Portfolio Mingguan"
+    ]
+  },
+  {
+    "objectID": "examples/UAS/04-refleksi-individual.html",
+    "href": "examples/UAS/04-refleksi-individual.html",
+    "title": "Contoh — Refleksi Individual",
+    "section": "",
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nIndeks · Template\nRani (fiktif): Saya merancang pertanyaan untuk calon pengguna. Awalnya saya berasumsi mereka membutuhkan daftar istilah. Percakapan memperlihatkan mereka lebih kesulitan menunjukkan bukti yang mendukung klaim. Saya mengganti daftar dengan pertanyaan latihan yang meminta kalimat sumber. Saya memeriksa hasil saran AI terhadap teks dan menolak contoh rujukan yang tidak dapat ditemukan. Berikutnya saya akan menguji latihan pada artikel dari bidang lain. Dalam pengumpulan nyata, saya menautkan kontribusi dan tanggapan terhadap review.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "examples/UAS/02-review-dan-uji.html",
+    "href": "examples/UAS/02-review-dan-uji.html",
+    "title": "Contoh — Review, Uji Pengguna, dan Revisi",
+    "section": "",
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nIndeks · Template\nReviewer tim lain meminta peserta menuliskan kalimat abstrak yang mendukung pilihan mereka. Pada uji ilustratif, dua pengguna dapat memilih abstrak, tetapi satu menyamakan relevansi dengan kekuatan bukti. Maya menambahkan contoh tandingan dan Eko memperjelas petunjuk. Uji ulang pada satu pengguna memberi jawaban lebih spesifik; hasil ini belum menunjukkan efektivitas umum. AI membantu variasi pertanyaan; tim memeriksa contoh terhadap abstrak asli. Submisi nyata menautkan komentar review, catatan uji dan revisi.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "assessment/index.html#uas-kipp-triune-academic-commons",
+    "href": "assessment/index.html#uas-kipp-triune-academic-commons",
+    "title": "Assessment Pencapaian",
+    "section": "UAS KIPP Triune Academic Commons",
+    "text": "UAS KIPP Triune Academic Commons\nLihat penilaian UAS untuk kontribusi individual, komunikasi dan TAIDA, review lintas tim, kualitas karya, refleksi, dan integritas AI.",
+    "crumbs": [
+      "Beranda",
+      "Assessment Pencapaian"
+    ]
+  },
+  {
+    "objectID": "assessment/uas.html",
+    "href": "assessment/uas.html",
+    "title": "Penilaian UAS — KIPP Triune Academic Commons",
+    "section": "",
+    "text": "Nilai kontribusi melalui portfolio UAS, tautan PR, komentar review, hasil uji, showcase dan refleksi. Telusuri tindakan masing-masing mahasiswa; banyaknya commit tidak menunjukkan kualitas kontribusi.\n\n\n\n\n\n\n\n\nKriteria\nBobot usulan\nBukti yang diperiksa\n\n\n\n\nKontribusi individual\n25%\nPeran, keputusan, pekerjaan dan revisi yang dapat ditelusuri\n\n\nKomunikasi dan TAIDA\n25%\nKebutuhan pengguna, respons terhadap pertanyaan, serta presentasi/showcase\n\n\nKolaborasi dan peer review\n20%\nKerja tim, review lintas tim dan tindak lanjut\n\n\nKualitas dan kegunaan artefak\n20%\nReferensi, kegunaan, contoh yang diuji, feedback dan perbaikan\n\n\nRefleksi dan integritas AI\n10%\nPembelajaran, verifikasi manusia, atribusi dan keterbatasan AI\n\n\n\nBobot di atas mengikuti usulan rubrik Triune (assessments/rubric.md). Penetapan resmi dan penyelarasan dengan RPS mengikuti keputusan dosen.\nPanduan UAS · Contoh fiktif\n\n\n\n Kembali ke atas",
+    "crumbs": [
+      "Beranda",
+      "Penilaian UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "examples/UAS/01-penugasan-kontribusi.html",
+    "href": "examples/UAS/01-penugasan-kontribusi.html",
+    "title": "Contoh — Penugasan dan Kontribusi",
+    "section": "",
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nIndeks · Template\nTim contoh mendapat modul konsep K-R01 dan berkontribusi pada alur literatur dan riset. Dari tiga percakapan ilustratif, calon pengguna kesulitan membedakan judul yang relevan dari klaim yang benar-benar didukung abstrak. Tim menyusun latihan membaca kritis dengan artikel akses terbuka. Rani merancang pertanyaan, Eko menyusun contoh, dan Maya memeriksa sumber. Dalam submisi nyata, lampirkan kebutuhan pengguna yang disamarkan, Issue, PR, status, dan kontribusi seluruh anggota.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "examples/UAS/03-showcase.html",
+    "href": "examples/UAS/03-showcase.html",
+    "title": "Contoh — Showcase dan Hasil",
+    "section": "",
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nIndeks · Template\nTim memperagakan latihan memilih dua abstrak. Setelah menunjukkan pilihan, pengguna diminta menunjuk kalimat yang mendukung keputusan dan menjelaskan batas klaimnya. Pertanyaan panel contoh: apakah latihan berlaku untuk bidang lain? Tim menjelaskan bahwa uji hanya memakai dua abstrak dan mengusulkan perluasan contoh sebelum mengklaim transfer. Dalam submisi nyata, tautkan materi dan bukti showcase serta tanggapan reviewer.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "examples/UAS/index.html",
+    "href": "examples/UAS/index.html",
+    "title": "Contoh Portfolio Triune",
+    "section": "",
+    "text": "Contoh fiktif untuk pembelajaran. Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.\n\n\n\n\nContoh fiktif tentang modul membaca abstrak secara kritis. Semua nama, percakapan, review dan hasil uji merupakan ilustrasi; tidak ada Issue atau PR nyata.\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual\n\nPanduan UAS · Penilaian\n\n\n\n Kembali ke atas",
+    "crumbs": [
+      "Beranda",
+      "Contoh UAS",
+      "Contoh Portfolio Triune"
+    ]
+  },
+  {
+    "objectID": "lk/UAS/index.html",
+    "href": "lk/UAS/index.html",
+    "title": "UAS — KIPP Triune Academic Commons",
+    "section": "",
+    "text": "Bersama kelas, bangun sumber belajar AI for Academic Work: modul pengetahuan, tutorial, prompt teruji, dan kasus integratif. Pilih kebutuhan akademik yang nyata; kembangkan artefak sesuai penugasan, minta review tim lain, lalu uji dan perbaiki.\nKarya utama berada di repositori resmi Triune. Portfolio UAS menghubungkan kontribusi, hasil uji, showcase dan refleksi individual.\nPanduan pelaksanaan dan submisi · Template portfolio · Contoh fiktif\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "lk/lk-UAS/index.html#lingkup-dan-pembagian-kerja",
+    "href": "lk/lk-UAS/index.html#lingkup-dan-pembagian-kerja",
+    "title": "UAS — KIPP Triune Academic Commons",
+    "section": "Lingkup dan pembagian kerja",
+    "text": "Lingkup dan pembagian kerja\nRancangan pilot: 21 hari, 12 tim berisi 5–6 mahasiswa. Pembagian final mengikuti roster koordinator. Target seluruh kelas adalah 42 artefak: 12 modul pengetahuan, 12 tutorial keterampilan, 12 prompt AI teruji, dan 6 kasus integratif. Kelas juga menyiapkan enam alur belajar, satu portal Quarto, dan forum GitHub Discussions. Ini target kelas, bukan kuota setiap tim.\nEnam tema: AI untuk belajar, literatur dan riset, penulisan akademik, coding dan data, visualisasi dan presentasi, serta pemecahan masalah akademik. Temukan berkas yang ditugaskan melalui ARTIFACT_REGISTER.csv dan governance/team-roster.csv. Edit artefak yang sudah tersedia dan gunakan template sesuai jenisnya. Jaga ID dan metadata; jangan membuat duplikat."
+  },
+  {
+    "objectID": "lk/lk-UAS/index.html#dari-pembentukan-tim-hingga-siap-dinilai",
+    "href": "lk/lk-UAS/index.html#dari-pembentukan-tim-hingga-siap-dinilai",
+    "title": "UAS — KIPP Triune Academic Commons",
+    "section": "Dari pembentukan tim hingga siap dinilai",
+    "text": "Dari pembentukan tim hingga siap dinilai\n\n\n\n\n\n\n\n\nWaktu\nKegiatan\nBukti\n\n\n\n\nHari 1–7\nBentuk tim, tetapkan peran/ID, dengarkan minimal tiga calon pengguna per tim, buat Issue dan draf modul konsep (P0)\nRoster, ringkasan kebutuhan, Issue, draf dan rencana alur belajar\n\n\nHari 8–14\nKembangkan tutorial dan prompt (P1), uji contoh, ajukan pull request (PR), minta review tim lain, dan revisi\nPR, rujukan, contoh input-output, komentar dan tanggapan\n\n\nHari 15–19\nSelesaikan kasus integratif (P2) dan alur belajar sesuai penugasan, uji paket dengan minimal dua pengguna di luar tim, perbaiki dan minta review ulang\nCatatan uji, hasil validasi, revisi dan status PR\n\n\nHari 20–21\nShowcase, komunikasi TAIDA, dan refleksi individual\nRingkasan demo, feedback reviewer, tautan kontribusi tiap anggota dan refleksi\n\n\n\nBuat branch dari repositori resmi, edit file yang ditugaskan, commit, push, lalu buka PR. Gunakan python scripts/check_artifacts.py dan python scripts/check_portal.py bila bekerja lokal, atau periksa hasil validasi PR. Jangan bekerja langsung di main; koordinator menangani merge dan publikasi setelah pemeriksaan lulus."
+  },
+  {
+    "objectID": "lk/lk-UAS/index.html#pemeriksaan-mutu",
+    "href": "lk/lk-UAS/index.html#pemeriksaan-mutu",
+    "title": "UAS — KIPP Triune Academic Commons",
+    "section": "Pemeriksaan mutu",
+    "text": "Pemeriksaan mutu\n\nNyatakan pengguna dan tujuan, beri petunjuk penggunaan serta latihan atau asesmen.\nPastikan klaim penting memiliki rujukan yang dapat diperiksa, contoh benar-benar diuji, dan hasil uji tidak direkayasa.\nCatat bantuan AI, bagian yang dipakai atau ditolak, verifikasi manusia, dan batasannya.\nTindak lanjuti minimal satu masukan substantif dari reviewer tim lain dan catat uji pengguna yang bukan pembuat artefak.\nLindungi data pribadi, materi tanpa izin dan kredensial. Sertakan ringkasan bukti yang aman dan akses terbatas bila diperlukan.\nKoordinasikan perubahan status reviewed dengan pengelola register setelah review dan uji tercatat. PR yang masih menunggu merge ditulis apa adanya."
+  },
+  {
+    "objectID": "lk/lk-UAS/index.html#showcase-dan-penilaian",
+    "href": "lk/lk-UAS/index.html#showcase-dan-penilaian",
+    "title": "UAS — KIPP Triune Academic Commons",
+    "section": "Showcase dan penilaian",
+    "text": "Showcase dan penilaian\nTunjukkan kebutuhan pengguna → artefak → contoh penggunaan → hasil uji → revisi → dampak dan keterbatasan. Gunakan TAIDA (Target, Attention, Interest, Desire, Action) dalam penyajian dan jelaskan peran II, CI, dan AI. Tim lain menyampaikan satu pertanyaan substantif dan satu saran.\nPaket siap dinilai saat indeks memuat tautan karya dan PR, uji pengguna, review dan revisi, bukti showcase, serta refleksi setiap anggota. Ubah status menjadi Siap dinilai dan kirim indeks melalui kanal yang ditetapkan dosen. Tanggal dan format penyerahan mengikuti pengumuman dosen; capstone Minggu 15 tetap dicatat terpisah.\nBuka template portfolio · Lihat contoh · Baca rubrik\nDi repositori Triune, rujuk PROJECT_CHARTER.md, docs/student-workflow.md, QUALITY_GATE.md, assessments/rubric.md, dan assessments/showcase-guide.md."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html",
+    "title": "Penugasan dan Kontribusi",
+    "section": "",
+    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: Tim 11, Tema 06 (AI for Academic Problem Solving), Desember 2026, azral1962/kipp-triune-academic-commons.\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\nK-P01 Problem framing dan identifikasi kebutuhan (langkah 1 alur belajar Tema 06)\nWawancara tiga calon pengguna (mahasiswa STI tingkat 2; 3 Desember 2026, lewat chat).R01: kewalahan “karena ga ngerti” tugas jaringan komputer, meminta bantuan teman, bertanya ke AI secara umum; bantuan paling berguna: bagian laporan.R02: tenggat beberapa tugas berdekatan dan materi tertinggal, mengerjakan terburu-buru, hasil “kurang maksimal”, belum pernah memakai AI; butuh materi diajarkan dari awal.R03: dua tugas berbeda sifat bertenggat berdekatan, panik di awal dan buntu karena mengerjakan sistem rumit sekaligus, lalu memecah tugas dan selesai tepat waktu; memakai AI untuk analogi dan alur logika.Kebutuhan bersama: merumuskan masalah dengan jelas sebelum mencari solusi.Uji soal latihan: tiga mahasiswa tingkat 2 dari luar tim (U05–U07, 6 Desember 2026).\nMouristio: penulis K-P01 (peran Knowledge): isi konsep, contoh penerapan, soal latihan, referensi, serta revisi dari review dan uji pengguna.Anggota lain di tema ini: Sabrina (S-P01), Pelangi (P-P01), Razka (C-P01), Ihsan (ketua tim; alur belajar LP-06 dan Agent Package).\nPR #8 (commit, perubahan berkas)\nPR #8 sudah merged dan sudah di-approve oleh Akmal (Tim 12) setelah revisi. Review Akmal (6 Desember 2026) semula meminta perubahan: penyebutan data R01–R03, sisa U01–U02, dan uji pengguna yang masih TODO. Ketiganya ditanggapi di PR yang sama (R01–R03 dipertahankan sebagai wawancara dan contoh disesuaikan dengan catatannya; U01–U02 dihapus; uji pengguna dilakukan). Kendala dan yang belum selesai: Soal 2 direvisi setelah uji tetapi versi barunya belum diuji ulang; temuan uji tentang pembedaan masalah dan hipotesis belum direvisi; bagian Refleksi di berkas masih TODO; responden hanya tiga mahasiswa tingkat 2 sehingga belum bisa digeneralisasi.\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html",
+    "href": "portfolio/UAS/03-showcase.html",
+    "title": "Showcase dan Hasil",
+    "section": "",
+    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "portfolio/UAS/index.html",
+    "href": "portfolio/UAS/index.html",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "",
+    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#pemeriksaan-submisi",
+    "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Pemeriksaan submisi",
+    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
     ]
   }
 ]
