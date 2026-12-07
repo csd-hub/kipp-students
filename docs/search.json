@@ -8454,7 +8454,7 @@
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: K-P01 (Problem framing dan identifikasi kebutuhan), PR #8. Hasil validasi: PR sudah merged dan di-approve oleh reviewer Tim 12 setelah revisi; soal latihan diuji tiga mahasiswa di luar tim; metadata lima referensi diperiksa.\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin."
   },
   {
     "objectID": "lk/lk-UAS/rancangan-talenta.html",
@@ -8606,5 +8606,19 @@
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
     ]
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#sumber-yang-diperiksa",
+    "href": "portfolio/UAS/02-review-dan-uji.html#sumber-yang-diperiksa",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Sumber yang diperiksa",
+    "text": "Sumber yang diperiksa\nKelima referensi di K-P01 diperiksa metadatanya (judul, penulis, tahun, volume, nomor, halaman, DOI):\n\nBuehler, Griffin, & Ross (1994), Journal of Personality and Social Psychology 67(3), 366–381, doi:10.1037/0022-3514.67.3.366.\nDorst (2011), Design Studies 32(6), 521–532, doi:10.1016/j.destud.2011.07.006.\nJonassen (2000), Educational Technology Research and Development 48(4), 63–85, doi:10.1007/BF02300500.\nRittel & Webber (1973), Policy Sciences 4(2), 155–169, doi:10.1007/BF01405730.\nWedell-Wedellsborg (2017), Harvard Business Review 95(1), 76–83.\n\nKeterbatasan: pemeriksaan hanya pada metadata dan abstrak atau ringkasan, bukan pada teks lengkap. Kalimat “bagian terbesar dari menyelesaikannya” untuk Rittel & Webber lebih tepat disebut tafsiran daripada kutipan, dan belum diperbaiki di berkas."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-ai",
+    "href": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-ai",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Deklarasi penggunaan AI",
+    "text": "Deklarasi penggunaan AI\n\nAlat: Claude (Anthropic), lewat antarmuka obrolan.\nTujuan: membantu merevisi K-P01 sesuai review dan data wawancara, menyusun baris Bukti uji dan tabel temuan dari hasil uji, membantu memeriksa metadata referensi, serta menyusun draf pesan dan laporan ini.\nKeluaran yang dipakai: teks revisi contoh penerapan, Soal 2 dan indikatornya; draf Bukti uji dan tabel temuan; hasil pemeriksaan metadata referensi.\nKeluaran yang ditolak atau ditunda: jawaban penguji tidak dipakai mentah sebagai bukti sebelum tanggal dan cara pengerjaannya ditanyakan ulang kepada penguji; perubahan pada kalimat Rittel & Webber dan pada baris ai_usage di bagian atas berkas ditunda sampai disetujui koordinator.\nPemeriksaan manusia: Mouristio menanyakan langsung kepada penguji tanggal, lama, tingkat kuliah, dan cara pengerjaan, serta membaca hasil revisi sebelum dimasukkan ke PR.\nKeterbatasan: AI tidak melihat berkas milik anggota lain dan tidak mengakses data wawancara mentah; hasil pemeriksaan referensi tidak menggantikan pembacaan sumber aslinya.\nData: tidak ada nama, NIM, atau data pribadi yang dipublikasikan; responden dan penguji hanya ditulis dengan kode anonim (R01–R03, U05–U07)."
   }
 ]

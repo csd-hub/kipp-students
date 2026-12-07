@@ -5,11 +5,33 @@ title: "Review, Uji Pengguna, dan Revisi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** K-P01 (Problem framing dan identifikasi kebutuhan), [PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8). Hasil validasi: PR sudah merged dan di-approve oleh reviewer Tim 12 setelah revisi; soal latihan diuji tiga mahasiswa di luar tim; metadata lima referensi diperiksa.
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim | **Akmal Nararya Hasan (Tim 12), 6 Desember 2026, keputusan awal: request changes.**<br>1. R01–R03 masih disebut data wawancara, padahal C-P01 dan index.qmd menyebutnya kasus ilustrasi.<br>2. Kode penguji U01–U02 masih tersebut, padahal sudah dihapus dari berkas lain.<br>3. Uji pengguna dari luar tim masih TODO.<br>Reviewer juga mencocokkan angka contoh dan data soal dengan C-P01, dan menyatakan kelima referensi ada dengan DOI yang sesuai. | 1. Tim memastikan R01–R03 adalah wawancara (3 Desember 2026, lewat chat), sehingga penyebutan "wawancara" dipertahankan. Contoh penerapan dan Soal 2 diganti agar sesuai catatan wawancara, dan angka yang tidak ada di catatan dihapus.<br>2. U01–U02 dihapus dari bagian Catatan penggunaan AI dan etika.<br>3. Uji pengguna dilakukan (baris di bawah).<br>Hasil: PR di-approve dan di-merge. | Reviewer: Akmal (Tim 12). Perevisi: Mouristio. [PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8), [riwayat commit](https://github.com/azral1962/kipp-triune-academic-commons/pull/8/commits), [perubahan berkas](https://github.com/azral1962/kipp-triune-academic-commons/pull/8/files). |
+| Uji pengguna di luar tim | **Tugas:** membaca materi K-P01 lalu mengerjakan Soal 1–3 sendiri. **Pengguna:** tiga mahasiswa tingkat 2 di luar Tim 11 (kode U05, U06, U07), 6 Desember 2026, sekitar 45 menit (perkiraan penguji).<br>**Hasil:** Soal 1 benar 3/3. Soal 2: ketiganya menulis problem statement dan need statement tanpa menyebut aplikasi, tetapi problem statement ketiganya ikut memuat hasil "setelah tugas dipecah, selesai tepat waktu", yang sudah berupa solusi. Soal 3: ketiganya menyebut dua risiko dan menulis ulang permintaan sesuai indikator, tetapi tidak ada yang menyertakan data nyata.<br>**Bagian yang membingungkan:** membedakan masalah dari hipotesis akar penyebab; menjaga problem statement bebas solusi sambil memuat bukti; membedakan hal yang bisa dipengaruhi dan yang tidak bisa dikendalikan.<br>**Batas uji:** uji informal; waktu pengerjaan perkiraan, bukan hasil pencatatan; pengerjaan mandiri berdasarkan pengakuan penguji; format jawaban ketiganya mirip dan tidak diverifikasi lebih jauh; soal yang dikerjakan adalah versi sebelum revisi Soal 2; hanya mahasiswa tingkat 2. | Soal 2 diberi instruksi "gunakan hanya kondisi sebelum tugas dipecah" dan indikator jawabannya diperbarui. Versi baru belum diuji ulang. Temuan tentang pembedaan masalah dan hipotesis dicatat tetapi belum direvisi pada putaran ini. Hasil uji dimasukkan ke baris Bukti uji dan tabel Temuan dan revisi di berkas K-P01. | Pelaksana uji: Mouristio. Penguji: U05–U07 (identitas tidak dipublikasikan). [PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8/files) |
 
 Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+
+## Sumber yang diperiksa
+
+Kelima referensi di K-P01 diperiksa metadatanya (judul, penulis, tahun, volume, nomor, halaman, DOI):
+
+1. Buehler, Griffin, & Ross (1994), *Journal of Personality and Social Psychology* 67(3), 366–381, doi:10.1037/0022-3514.67.3.366.
+2. Dorst (2011), *Design Studies* 32(6), 521–532, doi:10.1016/j.destud.2011.07.006.
+3. Jonassen (2000), *Educational Technology Research and Development* 48(4), 63–85, doi:10.1007/BF02300500.
+4. Rittel & Webber (1973), *Policy Sciences* 4(2), 155–169, doi:10.1007/BF01405730.
+5. Wedell-Wedellsborg (2017), *Harvard Business Review* 95(1), 76–83.
+
+Keterbatasan: pemeriksaan hanya pada metadata dan abstrak atau ringkasan, bukan pada teks lengkap. Kalimat "bagian terbesar dari menyelesaikannya" untuk Rittel & Webber lebih tepat disebut tafsiran daripada kutipan, dan belum diperbaiki di berkas.
+
+## Deklarasi penggunaan AI
+
+- **Alat:** Claude (Anthropic), lewat antarmuka obrolan.
+- **Tujuan:** membantu merevisi K-P01 sesuai review dan data wawancara, menyusun baris Bukti uji dan tabel temuan dari hasil uji, membantu memeriksa metadata referensi, serta menyusun draf pesan dan laporan ini.
+- **Keluaran yang dipakai:** teks revisi contoh penerapan, Soal 2 dan indikatornya; draf Bukti uji dan tabel temuan; hasil pemeriksaan metadata referensi.
+- **Keluaran yang ditolak atau ditunda:** jawaban penguji tidak dipakai mentah sebagai bukti sebelum tanggal dan cara pengerjaannya ditanyakan ulang kepada penguji; perubahan pada kalimat Rittel & Webber dan pada baris `ai_usage` di bagian atas berkas ditunda sampai disetujui koordinator.
+- **Pemeriksaan manusia:** Mouristio menanyakan langsung kepada penguji tanggal, lama, tingkat kuliah, dan cara pengerjaan, serta membaca hasil revisi sebelum dimasukkan ke PR.
+- **Keterbatasan:** AI tidak melihat berkas milik anggota lain dan tidak mengakses data wawancara mentah; hasil pemeriksaan referensi tidak menggantikan pembacaan sumber aslinya.
+- **Data:** tidak ada nama, NIM, atau data pribadi yang dipublikasikan; responden dan penguji hanya ditulis dengan kode anonim (R01–R03, U05–U07).
