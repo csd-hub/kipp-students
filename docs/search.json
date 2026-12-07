@@ -1771,23 +1771,23 @@
   {
     "objectID": "portfolio/index.html",
     "href": "portfolio/index.html",
-    "title": "Indeks Portfolio",
+    "title": "Portfolio KIPP-2",
     "section": "",
     "text": "Perbarui metadata di bagian atas setiap file week-XX.qmd. Nilai status yang disarankan: Belum dimulai, Draft, Siap dinilai, Perlu revisi, atau Tercapai.",
     "crumbs": [
       "Beranda",
-      "Indeks Portfolio"
+      "Template UTS"
     ]
   },
   {
     "objectID": "portfolio/index.html#template-uts",
     "href": "portfolio/index.html#template-uts",
-    "title": "Indeks Portfolio",
+    "title": "Portfolio KIPP-2",
     "section": "Template UTS",
     "text": "Template UTS\nBuka portfolio Minggu 8 untuk mengisi makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Template di portfolio/UTS belum berisi jawaban; nama laporan akhir mengikuti PENUGASAN.md dalam ZIP masing-masing.",
     "crumbs": [
       "Beranda",
-      "Indeks Portfolio"
+      "Template UTS"
     ]
   },
   {
@@ -8427,12 +8427,12 @@
   {
     "objectID": "portfolio/index.html#template-uas",
     "href": "portfolio/index.html#template-uas",
-    "title": "Indeks Portfolio",
+    "title": "Portfolio KIPP-2",
     "section": "Template UAS",
     "text": "Template UAS\nBuka portfolio UAS Triune untuk menautkan kontribusi, review, uji pengguna, showcase, dan refleksi individual. Lihat contoh UAS. UAS dicatat terpisah dari capstone Minggu 15.",
     "crumbs": [
       "Beranda",
-      "Indeks Portfolio"
+      "Template UTS"
     ]
   },
   {
@@ -8590,7 +8590,7 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: Tim 11 (Ihsan, Mouristio, Sabrina, Pelangi, Razka), Tema 06 (AI for Academic Problem Solving), azral1962/kipp-triune-academic-commons, Desember 2026, status: sedang disiapkan.",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -8620,5 +8620,54 @@
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "Deklarasi penggunaan AI",
     "text": "Deklarasi penggunaan AI\n\nAlat: Claude (Anthropic), lewat antarmuka obrolan.\nTujuan: membantu merevisi K-P01 sesuai review dan data wawancara, menyusun baris Bukti uji dan tabel temuan dari hasil uji, membantu memeriksa metadata referensi, serta menyusun draf pesan dan laporan ini.\nKeluaran yang dipakai: teks revisi contoh penerapan, Soal 2 dan indikatornya; draf Bukti uji dan tabel temuan; hasil pemeriksaan metadata referensi.\nKeluaran yang ditolak atau ditunda: jawaban penguji tidak dipakai mentah sebagai bukti sebelum tanggal dan cara pengerjaannya ditanyakan ulang kepada penguji; perubahan pada kalimat Rittel & Webber dan pada baris ai_usage di bagian atas berkas ditunda sampai disetujui koordinator.\nPemeriksaan manusia: Mouristio menanyakan langsung kepada penguji tanggal, lama, tingkat kuliah, dan cara pengerjaan, serta membaca hasil revisi sebelum dimasukkan ke PR.\nKeterbatasan: AI tidak melihat berkas milik anggota lain dan tidak mengakses data wawancara mentah; hasil pemeriksaan referensi tidak menggantikan pembacaan sumber aslinya.\nData: tidak ada nama, NIM, atau data pribadi yang dipublikasikan; responden dan penguji hanya ditulis dengan kode anonim (R01–R03, U05–U07)."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-k-p01.html",
+    "href": "portfolio/UAS/paper-k-p01.html",
+    "title": "Merumuskan Masalah Sebelum Mencari Solusi",
+    "section": "",
+    "text": "Abstrak\nMahasiswa yang kewalahan dengan tugas sering langsung mencari solusi, misalnya jadwal baru atau bantuan AI, sebelum masalahnya jelas. Paper ini membahas artefak K-P01, materi yang melatih mahasiswa membedakan gejala, masalah, akar penyebab, dan kendala, lalu menulis problem statement dan need statement tanpa menyisipkan solusi. Dasarnya adalah wawancara tiga mahasiswa tingkat 2 (R01–R03), review lintas tim, dan uji soal oleh tiga mahasiswa dari luar tim (U05–U07). Hasil uji menunjukkan konsep dasar dapat dikerjakan, tetapi penguji masih memasukkan hasil penyelesaian ke dalam rumusan masalah. Jumlah responden kecil, sehingga temuan ini belum dapat digeneralisasi.\nKata kunci: problem framing; need statement; akar penyebab; pemecahan masalah akademik; penggunaan AI\n\n\n1. Pendahuluan: kewalahan belum berarti masalahnya jelas\nKetika tugas menumpuk, respons yang paling cepat adalah mencari cara menyelesaikannya: meminta bantuan teman, menyusun jadwal, atau bertanya ke chatbot. Respons itu wajar, tetapi rumusan masalah yang kabur membuat bantuan, termasuk dari AI, menjawab pertanyaan yang kurang tepat.\nK-P01 menargetkan mahasiswa S1 tingkat 1–2. Setelah mempelajarinya, mahasiswa diharapkan mampu membedakan empat istilah, memisahkan hal yang bisa dan tidak bisa dikendalikan, serta menulis dua pernyataan yang lolos lima kriteria pemeriksaan.\n\n\n2. Konteks masalah: tiga responden, tiga cara menyebut masalah\nWawancara dilakukan lewat chat pada 3 Desember 2026 dengan tiga mahasiswa program studi STI tingkat 2. R01 kewalahan “karena ga ngerti” materi dan menyebut masalahnya “sulit”. R02 menghadapi beberapa tenggat berdekatan sambil mengejar materi yang tertinggal, lalu menyebutnya “stress”. R03 menghadapi dua tugas berbeda sifat yang bertenggat berdekatan dan menjelaskan bahwa ia buntu karena mencoba menyelesaikan sistem rumit sekaligus, lalu memecahnya menjadi bagian kecil.\nKetiganya langsung mencari cara menyelesaikan tugas, tetapi menyebut masalahnya dengan cara yang berbeda jauh: “sulit”, “stress”, dan “buntu karena mengerjakan sekaligus”. Hanya rumusan ketiga yang menunjuk tindakan yang jelas. Dugaan tim adalah semakin spesifik rumusan masalah, semakin jelas tindakan yang dapat diambil. Dugaan ini belum diuji pada responden yang lebih banyak.\nSecara konseptual, mahasiswa perlu membedakan gejala (yang terlihat atau dirasakan), masalah (selisih kondisi sekarang dan yang diinginkan, untuk pengguna tertentu), akar penyebab (hipotesis sampai diperiksa dengan data), dan kendala (hal yang harus diterima, seperti tanggal tenggat dari pengampu). Dorst (2011) menjelaskan bahwa cara membingkai masalah menentukan solusi yang masuk akal untuk dicoba. Jonassen (2000) membedakan masalah terstruktur dan tidak terstruktur; penumpukan tenggat termasuk jenis kedua. Rittel dan Webber (1973) menekankan bahwa memahami masalah dan menyelesaikannya tidak dapat dipisahkan. Wedell-Wedellsborg (2017) menganjurkan reframing: menulis ulang rumusan dari beberapa sudut sebelum memilih solusi.\n\n\n3. Artefak sebagai solusi: K-P01\nK-P01 berisi empat bagian utama: tabel empat istilah, pemisahan wilayah kendali (bisa dikendalikan, bisa dipengaruhi, tidak bisa dikendalikan), pola problem statement dan need statement, serta lima miskonsepsi umum, termasuk anggapan bahwa AI dapat langsung menemukan akar masalah. Contoh penerapannya memakai catatan wawancara R02 dalam tujuh langkah, dari keluhan awal sampai pemeriksaan dengan lima kriteria: pengguna jelas, ada bukti, berada di wilayah kendali, tidak menyebut solusi atau alat, dan akar penyebab ditulis sebagai hipotesis.\nTiga bentuk kecerdasan bekerja bersama. Kecerdasan individu hadir ketika mahasiswa membawa pengalamannya sendiri sebagai data. Kecerdasan kolektif hadir lewat teman dan review lintas tim. Kecerdasan artifisial berperan membantu bertanya dan menyusun hipotesis, sedangkan pemeriksaan dengan data tetap dilakukan manusia.\nReview dan uji. Akmal Nararya Hasan (Tim 12) mereview K-P01 pada 6 Desember 2026 dan meminta tiga perubahan: penyebutan data R01–R03, sisa kode penguji U01–U02, dan uji pengguna dari luar tim. Ketiganya ditanggapi, dan PR akhirnya disetujui dan digabung.\nUji pengguna dilakukan pada 6 Desember 2026 oleh tiga mahasiswa tingkat 2 dari luar Tim 11 (U05–U07), sekitar 45 menit menurut perkiraan penguji. Soal 1 dijawab benar oleh ketiganya. Pada Soal 2, ketiganya menulis dua pernyataan tanpa menyebut aplikasi, tetapi memasukkan hasil “setelah dipecah, selesai tepat waktu” ke problem statement, padahal itu sudah solusi. Soal 3 dijawab sesuai indikator, tetapi tidak ada yang menyertakan data nyata. Berdasarkan temuan itu, Soal 2 diberi instruksi “gunakan hanya kondisi sebelum tugas dipecah”. Versi baru belum diuji ulang. Penguji juga kesulitan membedakan masalah dari hipotesis akar penyebab; temuan ini dicatat tetapi belum direvisi.\n\n\n4. Panduan mulai menggunakan artefak\nMahasiswa dapat memulai dalam 15–30 menit: (1) tulis keluhan apa adanya; (2) kumpulkan data sederhana, misalnya jumlah tugas, kapan mulai, dan perkiraan jam; (3) pisahkan gejala, kendala, dan wilayah kendali; (4) tulis dua rumusan lalu bandingkan; (5) tulis problem statement dan need statement; (6) periksa dengan lima kriteria; (7) tulis akar penyebab sebagai hipotesis yang akan diuji, misalnya dengan S-P01. Jika memakai AI, sertakan data nyata dan minta AI mengajukan pertanyaan dan hipotesis, bukan menentukan akar masalah.\n\n\n5. Penutup: manfaat dan batasnya\nManfaat yang wajar dijanjikan adalah rumusan masalah yang lebih jelas dan dapat ditindaklanjuti, bukan jawaban yang otomatis benar. Batasnya jelas: responden hanya tiga mahasiswa tingkat 2 dari satu program studi, dua jawaban wawancara singkat, waktu uji berupa perkiraan, dan soal yang diuji adalah versi sebelum revisi. Tindak lanjutnya adalah menguji Soal 2 versi baru, memperjelas pembedaan masalah dan hipotesis, dan menguji dengan mahasiswa tingkat 1.\n\n\nDaftar pustaka\n\nBuehler, R., Griffin, D., & Ross, M. (1994). Exploring the “planning fallacy”: Why people underestimate their task completion times. Journal of Personality and Social Psychology, 67(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366\nDorst, K. (2011). The core of “design thinking” and its application. Design Studies, 32(6), 521–532. https://doi.org/10.1016/j.destud.2011.07.006\nJonassen, D. H. (2000). Toward a design theory of problem solving. Educational Technology Research and Development, 48(4), 63–85. https://doi.org/10.1007/BF02300500\nRittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. Policy Sciences, 4(2), 155–169. https://doi.org/10.1007/BF01405730\nWedell-Wedellsborg, T. (2017). Are you solving the right problems? Harvard Business Review, 95(1), 76–83. https://hbr.org/2017/01/are-you-solving-the-right-problems\n\nDokumen proyek: K-P01 (PR #8).\n\n\nCatatan atribusi AI\nClaude (Anthropic) membantu menyusun dan merevisi draf paper dan materi K-P01, memeriksa metadata referensi, dan merapikan hasil uji. Pemeriksaan metadata dilakukan pada judul, penulis, tahun, volume, halaman, dan DOI, bukan pada teks lengkap. Data wawancara dan uji berasal dari catatan tim dan penguji; tidak ada nama atau NIM yang dicantumkan. Pemeriksaan akhir isi dilakukan penulis.\n\n\nPemetaan TAIDA\n\nTarget: problem statement dan need statement yang lolos lima kriteria (bagian 1).\nAttention: tiga responden, tiga cara menyebut masalah (bagian 2).\nInterest: rumusan yang jelas menentukan tindakan dan cara memakai AI (bagian 2–3).\nDesire: materi, contoh, serta bukti review dan uji beserta batasnya (bagian 3 dan 5).\nAction: langkah mulai 15–30 menit (bagian 4).\n\n\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "portfolio/UAS/Showcase-k-p01.html",
+    "href": "portfolio/UAS/Showcase-k-p01.html",
+    "title": "Merumuskan Masalah Sebelum Mencari Solusi",
+    "section": "",
+    "text": "Attention + Target\nWawancara tiga mahasiswa STI tingkat 2 (3 Desember 2026, lewat chat):\n\n\n\nResponden\nMenyebut masalahnya\n\n\n\n\nR01\n“Sulit”\n\n\nR02\n“Stress”\n\n\nR03\nBuntu karena mengerjakan sistem rumit sekaligus\n\n\n\nTarget: menulis problem statement dan need statement yang lolos 5 kriteria.\n\nMenit 0:00–1:00. Buka dengan keluhan “kewalahan”. Tekankan bahwa hanya rumusan R03 yang menunjuk tindakan jelas. Jelaskan bahwa R01–R03 adalah wawancara sungguhan, tiga responden."
+  },
+  {
+    "objectID": "portfolio/UAS/Showcase-k-p01.html#satu-keluhan-tiga-cara-menyebut-masalah",
+    "href": "portfolio/UAS/Showcase-k-p01.html#satu-keluhan-tiga-cara-menyebut-masalah",
+    "title": "Merumuskan Masalah Sebelum Mencari Solusi",
+    "section": "Satu keluhan, tiga cara menyebut masalah",
+    "text": "Satu keluhan, tiga cara menyebut masalah\nAttention + Target\nWawancara tiga mahasiswa STI tingkat 2 (3 Desember 2026, lewat chat):\n\n\n\nResponden\nMenyebut masalahnya\n\n\n\n\nR01\n“Sulit”\n\n\nR02\n“Stress”\n\n\nR03\nBuntu karena mengerjakan sistem rumit sekaligus\n\n\n\nTarget: menulis problem statement dan need statement yang lolos 5 kriteria.\n\nMenit 0:00–1:00. Buka dengan keluhan “kewalahan”. Tekankan bahwa hanya rumusan R03 yang menunjuk tindakan jelas. Jelaskan bahwa R01–R03 adalah wawancara sungguhan, tiga responden."
+  },
+  {
+    "objectID": "portfolio/UAS/Showcase-k-p01.html#kenapa-rumusan-menentukan-solusi",
+    "href": "portfolio/UAS/Showcase-k-p01.html#kenapa-rumusan-menentukan-solusi",
+    "title": "Merumuskan Masalah Sebelum Mencari Solusi",
+    "section": "Kenapa rumusan menentukan solusi",
+    "text": "Kenapa rumusan menentukan solusi\nInterest\n\nMahasiswa sering langsung mencari solusi: jadwal baru, aplikasi, atau bertanya ke AI.\nRumusan yang kabur → bantuan menjawab pertanyaan yang keliru.\nDua dari tiga responden meminta bantuan teman; dua memakai AI (R01, R03), dengan cara bertanya yang berbeda.\nTiga kecerdasan: individu (data pengalaman sendiri), kolektif (teman, review), AI (bertanya dan menyusun hipotesis).\n\n\nMenit 1:00–2:00. AI tidak mengambil keputusan; manusia yang memeriksa dengan data."
+  },
+  {
+    "objectID": "portfolio/UAS/Showcase-k-p01.html#empat-istilah-dan-lima-kriteria",
+    "href": "portfolio/UAS/Showcase-k-p01.html#empat-istilah-dan-lima-kriteria",
+    "title": "Merumuskan Masalah Sebelum Mencari Solusi",
+    "section": "Empat istilah dan lima kriteria",
+    "text": "Empat istilah dan lima kriteria\nDesire: isi materi\n\n\n\n\n\n\n\n\n\n\n\nLima kriteria: pengguna jelas · ada bukti · di wilayah kendali · tanpa solusi/alat · akar penyebab sebagai hipotesis.\n\nMenit 2:00–3:00. Contoh penerapan memakai R02 dalam 7 langkah. Kendala (tanggal tenggat) bukan akar penyebab."
+  },
+  {
+    "objectID": "portfolio/UAS/Showcase-k-p01.html#hasil-review-dan-uji-beserta-batasnya",
+    "href": "portfolio/UAS/Showcase-k-p01.html#hasil-review-dan-uji-beserta-batasnya",
+    "title": "Merumuskan Masalah Sebelum Mencari Solusi",
+    "section": "Hasil review dan uji, beserta batasnya",
+    "text": "Hasil review dan uji, beserta batasnya\nDesire: bukti\n\nReview Tim 12 (Akmal, 6 Des): 3 perubahan diminta → ditanggapi → di-approve dan di-merge.\nUji U05–U07 (tingkat 2, luar tim, 6 Des): Soal 1 benar 3/3.\nTemuan: di Soal 2, ketiganya memasukkan hasil penyelesaian ke problem statement → Soal 2 direvisi (belum diuji ulang).\nBatas: 3 responden, 1 program studi, waktu uji perkiraan.\n\n\nMenit 3:00–4:00. Jujur soal batas: belum bisa digeneralisasi. Temuan “membedakan masalah dan hipotesis” belum direvisi."
+  },
+  {
+    "objectID": "portfolio/UAS/Showcase-k-p01.html#mulai-dalam-1530-menit",
+    "href": "portfolio/UAS/Showcase-k-p01.html#mulai-dalam-1530-menit",
+    "title": "Merumuskan Masalah Sebelum Mencari Solusi",
+    "section": "Mulai dalam 15–30 menit",
+    "text": "Mulai dalam 15–30 menit\nAction\n\nTulis keluhan apa adanya.\nKumpulkan data: jumlah tugas, kapan mulai, perkiraan jam.\nPisahkan gejala, kendala, wilayah kendali.\nTulis dua rumusan, bandingkan.\nTulis problem dan need statement, periksa 5 kriteria.\nPakai AI untuk bertanya, bukan menentukan akar masalah.\n\nLanjut: S-P01 (uji akar penyebab dengan data).\n\nMenit 4:00–5:00. Ajakan: coba dengan satu tugas sendiri. Siapkan jawaban untuk pertanyaan soal data wawancara dan uji pengguna."
   }
 ]

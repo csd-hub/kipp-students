@@ -1,11 +1,12 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
+week: 16
 status: "Belum dimulai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 11 (Ihsan, Mouristio, Sabrina, Pelangi, Razka), Tema 06 (AI for Academic Problem Solving), [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons), Desember 2026, status: sedang disiapkan.
 
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)

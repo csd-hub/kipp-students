@@ -1,7 +1,7 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "16/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
