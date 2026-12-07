@@ -1,0 +1,90 @@
+---
+title: "Merumuskan Masalah Sebelum Mencari Solusi"
+subtitle: "K-P01 · Problem framing dan identifikasi kebutuhan"
+author: "Mouristio R. A. K. L. Praing — Tim 11"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: none
+---
+
+## Satu keluhan, tiga cara menyebut masalah {.smaller}
+
+**Attention + Target**
+
+Wawancara tiga mahasiswa STI tingkat 2 (3 Desember 2026, lewat chat):
+
+| Responden | Menyebut masalahnya |
+|---|---|
+| R01 | "Sulit" |
+| R02 | "Stress" |
+| R03 | Buntu karena mengerjakan sistem rumit sekaligus |
+
+**Target:** menulis *problem statement* dan *need statement* yang lolos 5 kriteria.
+
+::: notes
+Menit 0:00–1:00. Buka dengan keluhan "kewalahan". Tekankan bahwa hanya rumusan R03 yang menunjuk tindakan jelas. Jelaskan bahwa R01–R03 adalah wawancara sungguhan, tiga responden.
+:::
+
+## Kenapa rumusan menentukan solusi {.smaller}
+
+**Interest**
+
+- Mahasiswa sering langsung mencari solusi: jadwal baru, aplikasi, atau bertanya ke AI.
+- Rumusan yang kabur → bantuan menjawab pertanyaan yang keliru.
+- Dua dari tiga responden meminta bantuan teman; dua memakai AI (R01, R03), dengan cara bertanya yang berbeda.
+- Tiga kecerdasan: **individu** (data pengalaman sendiri), **kolektif** (teman, review), **AI** (bertanya dan menyusun hipotesis).
+
+::: notes
+Menit 1:00–2:00. AI tidak mengambil keputusan; manusia yang memeriksa dengan data.
+:::
+
+## Empat istilah dan lima kriteria {.smaller}
+
+**Desire: isi materi**
+
+```{mermaid}
+flowchart LR
+  A["Keluhan"] --> B["Pisahkan:<br/>gejala, kendala,<br/>wilayah kendali"]
+  B --> C["Problem<br/>statement"]
+  C --> D["Hipotesis<br/>akar penyebab"]
+  D --> E["Need<br/>statement"]
+```
+
+Lima kriteria: pengguna jelas · ada bukti · di wilayah kendali · tanpa solusi/alat · akar penyebab sebagai hipotesis.
+
+::: notes
+Menit 2:00–3:00. Contoh penerapan memakai R02 dalam 7 langkah. Kendala (tanggal tenggat) bukan akar penyebab.
+:::
+
+## Hasil review dan uji, beserta batasnya {.smaller}
+
+**Desire: bukti**
+
+- **Review Tim 12 (Akmal, 6 Des):** 3 perubahan diminta → ditanggapi → di-approve dan di-merge.
+- **Uji U05–U07 (tingkat 2, luar tim, 6 Des):** Soal 1 benar 3/3.
+- **Temuan:** di Soal 2, ketiganya memasukkan hasil penyelesaian ke problem statement → Soal 2 direvisi (belum diuji ulang).
+- **Batas:** 3 responden, 1 program studi, waktu uji perkiraan.
+
+::: notes
+Menit 3:00–4:00. Jujur soal batas: belum bisa digeneralisasi. Temuan "membedakan masalah dan hipotesis" belum direvisi.
+:::
+
+## Mulai dalam 15–30 menit {.smaller}
+
+**Action**
+
+1. Tulis keluhan apa adanya.
+2. Kumpulkan data: jumlah tugas, kapan mulai, perkiraan jam.
+3. Pisahkan gejala, kendala, wilayah kendali.
+4. Tulis dua rumusan, bandingkan.
+5. Tulis problem dan need statement, periksa 5 kriteria.
+6. Pakai AI untuk **bertanya**, bukan menentukan akar masalah.
+
+Lanjut: S-P01 (uji akar penyebab dengan data).
+
+::: notes
+Menit 4:00–5:00. Ajakan: coba dengan satu tugas sendiri. Siapkan jawaban untuk pertanyaan soal data wawancara dan uji pengguna.
+:::

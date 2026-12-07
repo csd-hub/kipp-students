@@ -1,0 +1,66 @@
+---
+title: "Merumuskan Masalah Sebelum Mencari Solusi"
+subtitle: "Problem framing dan identifikasi kebutuhan (K-P01) untuk mahasiswa S1 tingkat 1–2"
+author: "Mouristio R. A. K. L. Praing — Tim 11, KIPP Triune Academic Commons"
+lang: id
+---
+
+# Abstrak
+
+Mahasiswa yang kewalahan dengan tugas sering langsung mencari solusi, misalnya jadwal baru atau bantuan AI, sebelum masalahnya jelas. Paper ini membahas artefak K-P01, materi yang melatih mahasiswa membedakan gejala, masalah, akar penyebab, dan kendala, lalu menulis *problem statement* dan *need statement* tanpa menyisipkan solusi. Dasarnya adalah wawancara tiga mahasiswa tingkat 2 (R01–R03), review lintas tim, dan uji soal oleh tiga mahasiswa dari luar tim (U05–U07). Hasil uji menunjukkan konsep dasar dapat dikerjakan, tetapi penguji masih memasukkan hasil penyelesaian ke dalam rumusan masalah. Jumlah responden kecil, sehingga temuan ini belum dapat digeneralisasi.
+
+**Kata kunci:** *problem framing*; need statement; akar penyebab; pemecahan masalah akademik; penggunaan AI
+
+# 1. Pendahuluan: kewalahan belum berarti masalahnya jelas {#pendahuluan}
+
+Ketika tugas menumpuk, respons yang paling cepat adalah mencari cara menyelesaikannya: meminta bantuan teman, menyusun jadwal, atau bertanya ke chatbot. Respons itu wajar, tetapi rumusan masalah yang kabur membuat bantuan, termasuk dari AI, menjawab pertanyaan yang kurang tepat.
+
+K-P01 menargetkan mahasiswa S1 tingkat 1–2. Setelah mempelajarinya, mahasiswa diharapkan mampu membedakan empat istilah, memisahkan hal yang bisa dan tidak bisa dikendalikan, serta menulis dua pernyataan yang lolos lima kriteria pemeriksaan.
+
+# 2. Konteks masalah: tiga responden, tiga cara menyebut masalah {#konteks}
+
+Wawancara dilakukan lewat chat pada 3 Desember 2026 dengan tiga mahasiswa program studi STI tingkat 2. R01 kewalahan "karena ga ngerti" materi dan menyebut masalahnya "sulit". R02 menghadapi beberapa tenggat berdekatan sambil mengejar materi yang tertinggal, lalu menyebutnya "stress". R03 menghadapi dua tugas berbeda sifat yang bertenggat berdekatan dan menjelaskan bahwa ia buntu karena mencoba menyelesaikan sistem rumit sekaligus, lalu memecahnya menjadi bagian kecil.
+
+Ketiganya langsung mencari cara menyelesaikan tugas, tetapi menyebut masalahnya dengan cara yang berbeda jauh: "sulit", "stress", dan "buntu karena mengerjakan sekaligus". Hanya rumusan ketiga yang menunjuk tindakan yang jelas. Dugaan tim adalah semakin spesifik rumusan masalah, semakin jelas tindakan yang dapat diambil. Dugaan ini belum diuji pada responden yang lebih banyak.
+
+Secara konseptual, mahasiswa perlu membedakan gejala (yang terlihat atau dirasakan), masalah (selisih kondisi sekarang dan yang diinginkan, untuk pengguna tertentu), akar penyebab (hipotesis sampai diperiksa dengan data), dan kendala (hal yang harus diterima, seperti tanggal tenggat dari pengampu). Dorst (2011) menjelaskan bahwa cara membingkai masalah menentukan solusi yang masuk akal untuk dicoba. Jonassen (2000) membedakan masalah terstruktur dan tidak terstruktur; penumpukan tenggat termasuk jenis kedua. Rittel dan Webber (1973) menekankan bahwa memahami masalah dan menyelesaikannya tidak dapat dipisahkan. Wedell-Wedellsborg (2017) menganjurkan *reframing*: menulis ulang rumusan dari beberapa sudut sebelum memilih solusi.
+
+# 3. Artefak sebagai solusi: K-P01 {#artefak}
+
+K-P01 berisi empat bagian utama: tabel empat istilah, pemisahan wilayah kendali (bisa dikendalikan, bisa dipengaruhi, tidak bisa dikendalikan), pola *problem statement* dan *need statement*, serta lima miskonsepsi umum, termasuk anggapan bahwa AI dapat langsung menemukan akar masalah. Contoh penerapannya memakai catatan wawancara R02 dalam tujuh langkah, dari keluhan awal sampai pemeriksaan dengan lima kriteria: pengguna jelas, ada bukti, berada di wilayah kendali, tidak menyebut solusi atau alat, dan akar penyebab ditulis sebagai hipotesis.
+
+Tiga bentuk kecerdasan bekerja bersama. Kecerdasan individu hadir ketika mahasiswa membawa pengalamannya sendiri sebagai data. Kecerdasan kolektif hadir lewat teman dan review lintas tim. Kecerdasan artifisial berperan membantu bertanya dan menyusun hipotesis, sedangkan pemeriksaan dengan data tetap dilakukan manusia.
+
+**Review dan uji.** Akmal Nararya Hasan (Tim 12) mereview K-P01 pada 6 Desember 2026 dan meminta tiga perubahan: penyebutan data R01–R03, sisa kode penguji U01–U02, dan uji pengguna dari luar tim. Ketiganya ditanggapi, dan PR akhirnya disetujui dan digabung.
+
+Uji pengguna dilakukan pada 6 Desember 2026 oleh tiga mahasiswa tingkat 2 dari luar Tim 11 (U05–U07), sekitar 45 menit menurut perkiraan penguji. Soal 1 dijawab benar oleh ketiganya. Pada Soal 2, ketiganya menulis dua pernyataan tanpa menyebut aplikasi, tetapi memasukkan hasil "setelah dipecah, selesai tepat waktu" ke problem statement, padahal itu sudah solusi. Soal 3 dijawab sesuai indikator, tetapi tidak ada yang menyertakan data nyata. Berdasarkan temuan itu, Soal 2 diberi instruksi "gunakan hanya kondisi sebelum tugas dipecah". Versi baru belum diuji ulang. Penguji juga kesulitan membedakan masalah dari hipotesis akar penyebab; temuan ini dicatat tetapi belum direvisi.
+
+# 4. Panduan mulai menggunakan artefak {#aksi}
+
+Mahasiswa dapat memulai dalam 15–30 menit: (1) tulis keluhan apa adanya; (2) kumpulkan data sederhana, misalnya jumlah tugas, kapan mulai, dan perkiraan jam; (3) pisahkan gejala, kendala, dan wilayah kendali; (4) tulis dua rumusan lalu bandingkan; (5) tulis problem statement dan need statement; (6) periksa dengan lima kriteria; (7) tulis akar penyebab sebagai hipotesis yang akan diuji, misalnya dengan S-P01. Jika memakai AI, sertakan data nyata dan minta AI mengajukan pertanyaan dan hipotesis, bukan menentukan akar masalah.
+
+# 5. Penutup: manfaat dan batasnya
+
+Manfaat yang wajar dijanjikan adalah rumusan masalah yang lebih jelas dan dapat ditindaklanjuti, bukan jawaban yang otomatis benar. Batasnya jelas: responden hanya tiga mahasiswa tingkat 2 dari satu program studi, dua jawaban wawancara singkat, waktu uji berupa perkiraan, dan soal yang diuji adalah versi sebelum revisi. Tindak lanjutnya adalah menguji Soal 2 versi baru, memperjelas pembedaan masalah dan hipotesis, dan menguji dengan mahasiswa tingkat 1.
+
+# Daftar pustaka
+
+- Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. <https://doi.org/10.1037/0022-3514.67.3.366>
+- Dorst, K. (2011). The core of "design thinking" and its application. *Design Studies, 32*(6), 521–532. <https://doi.org/10.1016/j.destud.2011.07.006>
+- Jonassen, D. H. (2000). Toward a design theory of problem solving. *Educational Technology Research and Development, 48*(4), 63–85. <https://doi.org/10.1007/BF02300500>
+- Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. *Policy Sciences, 4*(2), 155–169. <https://doi.org/10.1007/BF01405730>
+- Wedell-Wedellsborg, T. (2017). Are you solving the right problems? *Harvard Business Review, 95*(1), 76–83. <https://hbr.org/2017/01/are-you-solving-the-right-problems>
+
+**Dokumen proyek:** K-P01 ([PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8)).
+
+# Catatan atribusi AI
+
+Claude (Anthropic) membantu menyusun dan merevisi draf paper dan materi K-P01, memeriksa metadata referensi, dan merapikan hasil uji. Pemeriksaan metadata dilakukan pada judul, penulis, tahun, volume, halaman, dan DOI, bukan pada teks lengkap. Data wawancara dan uji berasal dari catatan tim dan penguji; tidak ada nama atau NIM yang dicantumkan. Pemeriksaan akhir isi dilakukan penulis.
+
+# Pemetaan TAIDA
+
+- **Target:** problem statement dan need statement yang lolos lima kriteria (bagian 1).
+- **Attention:** tiga responden, tiga cara menyebut masalah (bagian 2).
+- **Interest:** rumusan yang jelas menentukan tindakan dan cara memakai AI (bagian 2–3).
+- **Desire:** materi, contoh, serta bukti review dan uji beserta batasnya (bagian 3 dan 5).
+- **Action:** langkah mulai 15–30 menit (bagian 4).
