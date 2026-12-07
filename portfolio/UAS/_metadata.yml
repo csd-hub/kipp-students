@@ -1,4 +1,6 @@
 sidebar: portfolio
 status: "Belum dimulai"
 execute:
-  eval: false
+  eval: true
+  echo: false
+  warning: false
