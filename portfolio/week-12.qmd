@@ -2,9 +2,9 @@
 title: "Community Communication Challenge"
 week: 12
 status: "Siap dinilai"
-self_score: "20/20"
+self_score: "20te /20"
 assessor_score: "—"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
+description: "Framing, deliberation, artefak keputusan, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
 
@@ -39,7 +39,7 @@ Beberapa options yang dipertimbangkan adalah:
 
 Diskusi tidak langsung dilakukan melalui voting karena setiap kelompok memiliki kondisi dan kepentingan yang berbeda. Setiap pihak terlebih dahulu diberi kesempatan untuk menyampaikan pendapatnya.
 
-## Deliberation dan safeguard
+## Deliberation, artefak keputusan, dan safeguard
 
 Dalam proses diskusi, salah satu penghuni menyampaikan bahwa dirinya sering berada di luar kos karena kegiatan perkuliahan dan organisasi. Ia merasa kesulitan apabila diwajibkan mengikuti kerja bakti pada waktu yang sudah ditentukan.
 
@@ -47,9 +47,36 @@ Petugas kebersihan juga menyampaikan bahwa pemilahan sampah akan membantu pekerj
 
 Masukan tersebut mengubah pilihan yang sebelumnya lebih berfokus pada kerja bakti rutin. Kelompok kemudian mengutamakan sistem pemilahan sampah yang dilengkapi jadwal kebersihan bergilir dan alternatif kontribusi bagi penghuni yang berhalangan.
 
+### Artefak 1: Cuplikan transkrip deliberasi dan loop adaptasi
+
+> **[00:08] Penghuni luar-kos:** "Kalau kerja bakti wajib tiap Sabtu pagi, saya sering tidak di kos karena kegiatan kampus. Bukan berarti tidak mau bantu, tapi waktunya bentrok."
+>
+> **[00:11] Moderator/Penyusun usulan:** "Kalau begitu, bagaimana kalau jadwal giliran dibuat fleksibel per pekan dan ada opsi kontribusi pengganti, seperti merapikan area jemur atau mengecek stok kantong sampah di hari lain?"
+>
+> **[00:15] Petugas kebersihan:** "Pemilahan organik-anorganik sebenarnya sangat membantu saya, asal isinya tidak tercampur sisa makanan basah di plastik anorganik."
+>
+> **[00:18] Pengelola kos:** "Kalau begitu kita mulai dua minggu dulu sebagai uji coba, sediakan dua bak terpisah dulu, lalu evaluasi bersama sebelum jadi aturan tetap."
+
+### Artefak 2: Peta revisi opsi dan trade-off keputusan
+
+| Tahap proses | Opsi/rancangan dominan | Trade-off yang muncul | Penyesuaian keputusan |
+|---|---|---|---|
+| Draf awal | Kerja bakti rutin mingguan wajib bagi semua penghuni | Tinggi pada keadilan waktu bagi penghuni yang sering di luar kos; rendah pada keberlanjutan harian | Dialihkan ke kombinasi **pemilahan sampah + jadwal bergilir + kontribusi alternatif** |
+| Umpan balik operasional | Pemilahan saja tanpa pendampingan | Risiko kontaminasi sampah campur bila penghuni bingung kategori | Ditambah **petunjuk pemilahan** dan **masa uji coba 2 minggu tanpa sanksi** |
+| Kesepakatan akhir | **Pilot program 2 minggu** dengan evaluasi bersama | Menunda aturan permanen hingga data uji coba terkumpul | Disepakati sebagai **kesepakatan cukup (*sufficient agreement*)** dengan evaluasi akhir minggu ke-2 |
+
+### Artefak 3: Rekapitulasi kesepakatan dan draf jadwal pilot (Minggu 1–2)
+
 **Sufficient agreement:** Sebanyak 12 dari 15 penghuni menyetujui pelaksanaan pilot program selama dua minggu. Dua penghuni memilih abstain karena belum yakin dapat mengikuti jadwal kebersihan, sedangkan satu penghuni tidak setuju karena menganggap pemilahan sampah akan menambah pekerjaan sehari-hari.
 
 Perbedaan pendapat tersebut tetap dicatat agar keputusan tidak memberikan kesan bahwa seluruh penghuni memiliki pandangan yang sama.
+
+| Slot / peran pilot | Penanggung jawab / PIC | Mekanisme & fleksibilitas | Status kesepakatan |
+|---|---|---|---|
+| Penyediaan bak organik & anorganik | Pengelola kos | Penempatan disepakati bersama petugas kebersihan agar mudah dijangkau | Disepakati (Pilot W1–W2) |
+| Pemasangan label & petunjuk pilah | Perwakilan penghuni | Dipasang di dekat tempat pembuangan sementara sebelum hari ke-1 pilot | Disepakati (Pilot W1–W2) |
+| Piket kebersihan area bersama (W1 & W2) | Kelompok penghuni terjadwal | Dapat bertukar jadwal antarpenghuni atau mengambil **kontribusi alternatif** bila berhalangan | Disepakati dengan catatan 2 abstain & 1 tidak setuju |
+| Rekap kendala & evaluasi akhir | Pengelola, petugas, & perwakilan penghuni | Dilakukan di akhir minggu ke-2 untuk memutuskan aturan tetap atau revisi | Disepakati |
 
 **Safeguards:**
 - Tidak memberikan sanksi langsung kepada penghuni yang melakukan kesalahan pemilahan pada masa percobaan.
@@ -68,7 +95,7 @@ Setelah kesepakatan tercapai, beberapa tindakan mulai dilakukan untuk menjalanka
 - Perwakilan penghuni menyusun jadwal kebersihan dan mengumpulkan masukan selama masa percobaan.
 - Evaluasi dilakukan setelah dua minggu untuk melihat kendala dan menentukan perbaikan yang diperlukan.
 
-Evidence yang digunakan meliputi dokumentasi fasilitas tempat sampah, jadwal kebersihan, catatan masukan penghuni, dan hasil evaluasi program.
+Evidence yang digunakan meliputi cuplikan transkrip diskusi, peta revisi opsi, draf jadwal pilot beserta catatan *sufficient agreement* dan *dissent*, dokumentasi fasilitas tempat sampah, catatan masukan penghuni, dan hasil evaluasi program.
 
 AI digunakan untuk membantu menyusun contoh petunjuk pemilahan sampah dan merangkum hasil diskusi. Namun, keputusan mengenai aturan dan pelaksanaan program tetap ditentukan melalui kesepakatan antara penghuni dan pengelola kos. Informasi pribadi penghuni tidak dimasukkan ke dalam AI.
 
@@ -78,10 +105,10 @@ Melalui proses ini, saya memahami bahwa komunikasi dalam komunitas tidak cukup h
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Memperhatikan kepentingan penghuni, pengelola, dan petugas kebersihan |
+| Person & Character | 4 | Memperhatikan kepentingan penghuni, pengelola, dan petugas kebersihan serta dinamika peran saat deliberasi |
 | Objective & State | 4 | Memisahkan fakta, nilai, kepentingan, dan posisi awal setiap kelompok |
-| Repertoire, Language & AI | 4 | Menggunakan tiga frames, beberapa options, dan AI sebagai alat bantu |
-| Response & Adaptation | 4 | Masukan penghuni mengubah rancangan program kebersihan |
-| Agreement, Action & Relationship | 4 | Mencatat dissent, safeguard, tindakan bersama, dan evaluasi |
+| Repertoire, Language & AI | 4 | Menggunakan tiga frames, lima options, peta trade-off, dan AI sebagai alat bantu |
+| Response & Adaptation | 4 | Cuplikan transkrip dan peta revisi opsi menunjukkan perubahan rancangan program setelah masukan penghuni dan petugas kebersihan |
+| Agreement, Action & Relationship | 4 | Artefak jadwal pilot, catatan dissent pada sufficient agreement, safeguard, tindakan bersama, dan evaluasi tercantum |
 
 **Total: 20/20 — Lanjut.**
