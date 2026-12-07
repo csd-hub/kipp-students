@@ -41,7 +41,3 @@ K-P01 dipakai dengan contoh penerapan tujuh langkah memakai catatan R02: dari ke
 - **II (kecerdasan individu):** pengalaman dan data pribadi mahasiswa sebagai bahan rumusan masalah.
 - **CI (kecerdasan kolektif):** bantuan teman, review Tim 12, dan uji oleh penguji dari luar tim.
 - **AI (kecerdasan artifisial):** membantu bertanya dan menyusun hipotesis; pemeriksaan dengan data dan keputusan tetap di manusia.
-
-## Pertanyaan dan saran dari tim lain
-
-[Isi setelah presentasi: pertanyaan, jawaban, dan tindak lanjut.]
