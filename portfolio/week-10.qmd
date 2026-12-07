@@ -2,9 +2,9 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "18/20"
+self_score: "19/20"
 assessor_score: "—"
-description: "Barrier-authority matrix, negotiation, agreement, dan action evidence."
+description: "Barrier-authority matrix, dynamic trade-off negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
@@ -27,7 +27,7 @@ Tabel berikut disusun sebelum pembagian kerja final dan disepakati bersama oleh 
 | Risiko keterlambatan pengumpulan & ketidakselarasan format akhir | `risk` | Editor kelompok (bersama seluruh anggota) | Menetapkan standar format akhir dan mengeskalasi kendala lewat *stop rule* | Menggabungkan, memeriksa konsistensi seluruh bagian pada H-1, dan memicu *stop rule* bila ada hambatan | Disepakati dalam *agreement* bagian *Review* dan *Stop rule* |
 | Penambahan alat bantu berbayar atau sumber eksternal berbiaya | `money` | Seluruh anggota kelompok | Menolak biaya tambahan yang tidak disepakati bersama | Menggunakan perangkat, dokumen bersama, dan sumber referensi gratis/akses kampus tanpa membebani biaya | Disepakati menggunakan kanal kolaborasi gratis yang sudah tersedia |
 
-## Options dan trade-off
+## Options, trade-off, dan negosiasi dinamis
 
 Kelompok mempertimbangkan beberapa alternatif untuk mengatur pengerjaan tugas.
 
@@ -36,6 +36,20 @@ Kelompok mempertimbangkan beberapa alternatif untuk mengatur pengerjaan tugas.
 3. **Mengerjakan tugas melalui pertemuan kelompok:** Memudahkan diskusi dan penyelesaian masalah, tetapi sulit dilakukan karena setiap anggota memiliki jadwal kegiatan yang berbeda.
 
 Setelah mempertimbangkan ketiga pilihan tersebut, kelompok memilih opsi kedua, yaitu membagi tugas berdasarkan bagian. Pilihan ini dianggap paling efektif karena setiap anggota dapat menyesuaikan waktu pengerjaan tanpa harus selalu menunggu anggota lainnya. Koordinasi tetap dilakukan melalui grup komunikasi dan dokumen bersama.
+
+### Log negosiasi trade-off saat adaptasi rencana
+
+Ketika pencarian referensi tambahan memakan waktu lebih lama dari jadwal awal, kelompok melakukan negosiasi singkat di grup koordinasi untuk menentukan *trade-off* sebelum mengubah rencana:
+
+> **[H-3, 19.12] Anggota Pencari Referensi:** "Sumber utama sudah masuk, tapi ada satu rujukan pendukung yang butuh validasi tambahan—bagian saya kemungkinan mundur 18 jam dari target awal."
+>
+> **[H-3, 19.15] Ketua Kelompok:** "Opsi A: kita tahan seluruh penyatuan draf sampai referensi itu selesai. Opsi B: bagian referensi diberi perpanjangan 18 jam, tapi editor dan anggota lain mulai *pre-review* bagian yang sudah rampung malam ini supaya review H-1 tidak molor. Bagaimana?"
+>
+> **[H-3, 19.18] Editor:** "Saya setuju Opsi B. Daripada nunggu semua beres baru cek format, saya bisa mulai rapikan struktur dan istilah pada bagian 1–2 sekarang, lalu bagian referensi masuk ke slot *review* kedua besok sore."
+>
+> **[H-3, 19.20] Anggota Bagian 1 & 2:** "Oke, draf bagian kami sudah masuk di dokumen bersama dan siap dicek duluan. *Trade-off*-nya jelas: kami *pre-review* lebih awal, dan bagian referensi wajib setor draf final besok jam 16.00."
+>
+> **[H-3, 19.22] Anggota Pencari Referensi:** "Sepakat, jam 16.00 besok saya kirimkan rujukan dan draf lengkapnya."
 
 ## Agreement eksplisit
 
@@ -59,7 +73,12 @@ Kesepakatan tersebut bertujuan agar setiap anggota memahami tanggung jawabnya da
 
 Setelah kesepakatan dibuat, kelompok mulai menjalankan pembagian tugas menggunakan dokumen bersama. Setiap anggota mengerjakan bagian yang menjadi tanggung jawabnya serta mencantumkan referensi yang digunakan.
 
-Dalam proses pengerjaan, terdapat kendala ketika salah satu bagian membutuhkan referensi tambahan sehingga penyelesaiannya memerlukan waktu lebih lama. Kelompok kemudian menyesuaikan rencana pengerjaan dengan memberikan waktu tambahan kepada anggota tersebut. Sementara itu, anggota lain mulai memeriksa bagian yang telah selesai agar proses penyusunan tugas tetap berjalan.
+Bukti tindakan konkret dari masing-masing peran selama pelaksanaan:
+
+- **Anggota Penulis Bagian 1 & 2:** Mengunggah draf awal ke dokumen bersama pada H-2 dan menandai bagian yang siap diperiksa lebih awal.
+- **Anggota Pencari Referensi:** Melaporkan kendala pada H-3 melalui mekanisme *stop rule*, menambahkan daftar rujukan terverifikasi pada bagian catatan sumber, dan menyerahkan draf lanjutan sesuai batas waktu perpanjangan (H-2 sore).
+- **Editor Kelompok:** Melakukan *pre-review* pada bagian yang sudah selesai lebih dulu, menambahkan komentar perbaikan langsung di dokumen bersama, dan menyatukan seluruh bagian pada H-1.
+- **Ketua Kelompok:** Memperbarui status pembagian kerja di tabel koordinasi kelompok dan memverifikasi kelengkapan seluruh bagian menjelang *review* H-1.
 
 Perubahan tersebut menunjukkan bahwa kesepakatan tidak harus dijalankan secara kaku. Apabila terdapat hambatan, kelompok perlu melakukan penyesuaian tanpa mengabaikan tujuan dan tenggat yang telah ditentukan.
 
@@ -71,10 +90,10 @@ Dari proses tersebut, saya memahami bahwa sebuah kesepakatan harus diikuti tinda
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Memetakan peran Ketua, Anggota, dan Editor, karakter menunggu arahan vs mandiri, serta matriks barrier–authority yang disepakati kelompok |
-| Objective & State | 4 | Mengidentifikasi kesenjangan antara keinginan menyelesaikan tugas dan tindakan yang dilakukan |
-| Repertoire, Language & AI | 3 | Membandingkan beberapa alternatif pengerjaan dan memahami penggunaan AI sebagai alat bantu |
-| Response & Adaptation | 4 | Melakukan penyesuaian rencana ketika muncul kendala dalam pengerjaan tugas |
-| Agreement, Action & Relationship | 4 | Menyusun kesepakatan mengenai pembagian tugas, deadline, evidence, dan evaluasi |
+| Person & Character | 4 | Memetakan peran Ketua, Anggota, dan Editor, karakter menunggu arahan vs mandiri, pergeseran peran saat *pre-review*, serta matriks barrier–authority |
+| Objective & State | 4 | Mengidentifikasi *desire–action gap* dan dinamika perubahan *state* serta peran selama pengerjaan |
+| Repertoire, Language & AI | 3 | Membandingkan beberapa alternatif pengerjaan, merumuskan *trade-off* dalam negosiasi, dan menggunakan AI sebagai alat bantu dengan verifikasi manusia |
+| Response & Adaptation | 4 | Melakukan penyesuaian rencana dan negosiasi *trade-off* secara eksplisit saat referensi terlambat |
+| Agreement, Action & Relationship | 4 | Menyusun kesepakatan (*scope*, *owner*, *deadline*, *stop rule*, *review*) dan mendokumentasikan tindakan nyata tiap anggota serta kesepakatan perubahan |
 
-**Total: 18/20 — Lanjut.**
+**Total: 19/20 — Lanjut.**
