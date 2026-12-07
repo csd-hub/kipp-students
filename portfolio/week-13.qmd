@@ -2,7 +2,7 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Siap dinilai"
-self_score: "—"
+self_score: "18/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]

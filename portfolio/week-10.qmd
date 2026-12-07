@@ -2,7 +2,7 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "—"
+self_score: "18/220"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]

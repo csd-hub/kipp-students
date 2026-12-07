@@ -2,7 +2,7 @@
 title: "AI-Mediated Communication Design"
 week: 14
 status: "Siap dinilai"
-self_score: "—"
+self_score: "19/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]

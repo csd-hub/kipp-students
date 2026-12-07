@@ -2,7 +2,7 @@
 title: "Capstone Performance Portfolio"
 week: 15
 status: "Siap dinilai"
-self_score: "—"
+self_score: "20/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]

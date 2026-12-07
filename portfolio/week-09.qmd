@@ -2,7 +2,7 @@
 title: "Desire-State Communication"
 week: 9
 status: "Belum dimulai"
-self_score: "—"
+self_score: "16/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
