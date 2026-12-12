@@ -2,9 +2,9 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "19/20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Barrier-authority matrix, dynamic trade-off negotiation, agreement, dan action evidence."
+description: "Barrier-authority matrix, dynamic trade-off negotiation, AI verification log, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
@@ -14,9 +14,9 @@ Dalam pengerjaan tugas kelompok perkuliahan, setiap anggota memiliki keinginan u
 
 Pada awalnya, saya menganggap bahwa setiap anggota sudah memahami tanggung jawabnya masing-masing. Namun, setelah dilakukan diskusi, diketahui bahwa beberapa anggota masih menunggu arahan sebelum mulai mengerjakan tugas. Selain itu, terjadi pergeseran peran informal selama pengerjaan berlangsung: ketika referensi terlambat, editor dan anggota lain mengambil inisiatif melakukan *pre-review* pada bagian yang sudah rampung agar tenggat akhir tetap aman.
 
-### Matriks barrier dan authority map
+### Matriks barrier dan authority map (internal & konteks eksternal)
 
-Tabel berikut disusun sebelum pembagian kerja final dan disepakati bersama oleh seluruh anggota kelompok (Ketua, Anggota Pencari Referensi, Penulis Bagian, dan Editor) melalui kesepakatan grup pada dokumen bersama:
+Tabel berikut disusun sebelum pembagian kerja final dan disepakati bersama oleh seluruh anggota kelompok (Ketua, Anggota Pencari Referensi, Penulis Bagian, dan Editor) melalui kesepakatan grup pada dokumen bersama, termasuk pemetaan batas wewenang terhadap aturan/sumber eksternal:
 
 | Barrier spesifik | Jenis barrier | Pemilik authority (person & peran) | Batas wewenang keputusan | Respons / tindakan mitigasi | Bukti kesepakatan grup |
 |---|---|---|---|---|---|
@@ -26,6 +26,7 @@ Tabel berikut disusun sebelum pembagian kerja final dan disepakati bersama oleh 
 | Referensi tambahan membutuhkan waktu lebih lama | `capability` & `time` | Anggota pencari referensi (dengan penyesuaian oleh Ketua & Editor) | Menentukan kelayakan sumber rujukan dan alokasi perpanjangan waktu internal | Memberikan waktu tambahan pencarian referensi sementara anggota lain memeriksa bagian yang sudah selesai | Dicatat pada log penyesuaian rencana di dokumen bersama |
 | Risiko keterlambatan pengumpulan & ketidakselarasan format akhir | `risk` | Editor kelompok (bersama seluruh anggota) | Menetapkan standar format akhir dan mengeskalasi kendala lewat *stop rule* | Menggabungkan, memeriksa konsistensi seluruh bagian pada H-1, dan memicu *stop rule* bila ada hambatan | Disepakati dalam *agreement* bagian *Review* dan *Stop rule* |
 | Penambahan alat bantu berbayar atau sumber eksternal berbiaya | `money` | Seluruh anggota kelompok | Menolak biaya tambahan yang tidak disepakati bersama | Menggunakan perangkat, dokumen bersama, dan sumber referensi gratis/akses kampus tanpa membebani biaya | Disepakati menggunakan kanal kolaborasi gratis yang sudah tersedia |
+| Perubahan rubrik/instruksi mata kuliah atau ketersediaan akses repositori/jurnal eksternal | `authority` & `risk` | Dosen pengampu / penyedia layanan eksternal (di luar wewenang kelompok) | Kelompok tidak dapat mengubah tenggat resmi kuliah atau kebijakan akses sistem eksternal; wewenang kelompok terbatas pada penyesuaian jadwal internal dan penggunaan kanal alternatif legal | Menyesuaikan tenggat internal lebih awal (H-2/H-1) dan menggunakan akses perpustakaan/sumber terbuka yang sah bila rujukan eksternal terkendala | Dicatat pada kesepakatan mitigasi risiko & log pengecekan sumber |
 
 ## Options, trade-off, dan negosiasi dinamis
 
@@ -61,7 +62,7 @@ Setelah melakukan diskusi, kelompok menyepakati beberapa hal sebagai pedoman pen
 >
 > **Deadline:** Setiap anggota harus menyelesaikan dan mengumpulkan bagiannya paling lambat dua hari sebelum tenggat pengumpulan tugas.
 >
-> **Evidence:** Perkembangan pengerjaan dapat dilihat melalui matriks barrier–authority, dokumen bersama, hasil pekerjaan setiap anggota, dan referensi yang digunakan.
+> **Evidence:** Perkembangan pengerjaan dapat dilihat melalui matriks barrier–authority, catatan verifikasi AI, dokumen bersama, hasil pekerjaan setiap anggota, dan referensi yang digunakan.
 >
 > **Stop rule:** Apabila terdapat anggota yang mengalami kendala dan tidak dapat menyelesaikan tugas sesuai jadwal, anggota tersebut harus segera menginformasikannya kepada kelompok agar dapat dicari solusi bersama.
 >
@@ -69,7 +70,7 @@ Setelah melakukan diskusi, kelompok menyepakati beberapa hal sebagai pedoman pen
 
 Kesepakatan tersebut bertujuan agar setiap anggota memahami tanggung jawabnya dan memiliki komitmen untuk menyelesaikan pekerjaan sesuai waktu yang telah ditentukan.
 
-## Action evidence dan adaptation
+## Action evidence, verifikasi AI, dan adaptation
 
 Setelah kesepakatan dibuat, kelompok mulai menjalankan pembagian tugas menggunakan dokumen bersama. Setiap anggota mengerjakan bagian yang menjadi tanggung jawabnya serta mencantumkan referensi yang digunakan.
 
@@ -80,9 +81,19 @@ Bukti tindakan konkret dari masing-masing peran selama pelaksanaan:
 - **Editor Kelompok:** Melakukan *pre-review* pada bagian yang sudah selesai lebih dulu, menambahkan komentar perbaikan langsung di dokumen bersama, dan menyatukan seluruh bagian pada H-1.
 - **Ketua Kelompok:** Memperbarui status pembagian kerja di tabel koordinasi kelompok dan memverifikasi kelengkapan seluruh bagian menjelang *review* H-1.
 
+### Log verifikasi eksplisit penggunaan AI
+
+Untuk memastikan penggunaan AI tetap proporsional, tidak mengada-ada data, dan tunduk pada verifikasi manusia serta *trade-off* kelompok, berikut log ringkas prompt, output AI, dan hasil pemeriksaan manusia:
+
+| Tahap penggunaan AI | Ringkasan prompt / input | Ringkasan output AI | Verifikasi & keputusan manusia |
+|---|---|---|---|
+| Struktur draf & pembagian bagian | *"Bantu susun kerangka bagian analisis hambatan dan alur koordinasi tugas kelompok berdasarkan poin diskusi kami."* | Menghasilkan 5 sub-bagian umum termasuk langkah rapat sinkronisasi harian. | **Disesuaikan:** Rapat sinkronisasi harian ditolak karena jadwal anggota berbeda; diganti menjadi pembaruan asinkron di dokumen bersama dan grup. |
+| Pemeriksaan struktur kalimat & istilah | *"Periksa kejelasan struktur kalimat dan konsistensi istilah pada bagian rencana aksi tanpa mengubah fakta."* | Menyarankan penyederhanaan beberapa kalimat pasif dan menandai istilah yang belum konsisten. | **Diverifikasi & difinalisasi:** Editor dan penulis memeriksa tiap perubahan agar makna komitmen, tenggat, dan *stop rule* tidak bergeser. |
+| Validasi klaim & sumber rujukan | *"Tandai bagian narasi yang masih berupa klaim umum dan perlu bukti tindakan."* | Menunjukkan bagian penyesuaian jadwal yang perlu dirinci siapa melakukan apa dan kapan. | **Ditindaklanjuti:** Ditambahkan log negosiasi *trade-off* dan rincian tindakan nyata per peran di dokumen bersama. |
+
 Perubahan tersebut menunjukkan bahwa kesepakatan tidak harus dijalankan secara kaku. Apabila terdapat hambatan, kelompok perlu melakukan penyesuaian tanpa mengabaikan tujuan dan tenggat yang telah ditentukan.
 
-AI juga dapat digunakan sebagai alat bantu untuk mencari ide, memeriksa struktur penulisan, dan memberikan saran perbaikan. Namun, hasil yang diberikan AI tetap perlu diperiksa kembali. Keputusan mengenai isi tugas dan sumber referensi tetap menjadi tanggung jawab anggota kelompok.
+Keputusan mengenai isi tugas, batas *authority*, dan sumber referensi tetap menjadi tanggung jawab anggota kelompok, serta tidak ada data pribadi atau informasi sensitif yang dimasukkan ke dalam AI.
 
 Dari proses tersebut, saya memahami bahwa sebuah kesepakatan harus diikuti tindakan yang dapat diamati. Komunikasi, pembagian tanggung jawab, dan evaluasi menjadi bagian penting untuk memastikan tujuan bersama dapat tercapai.
 
@@ -90,10 +101,10 @@ Dari proses tersebut, saya memahami bahwa sebuah kesepakatan harus diikuti tinda
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Memetakan peran Ketua, Anggota, dan Editor, karakter menunggu arahan vs mandiri, pergeseran peran saat *pre-review*, serta matriks barrier–authority |
+| Person & Character | 4 | Memetakan peran Ketua, Anggota, dan Editor, karakter menunggu arahan vs mandiri, pergeseran peran saat *pre-review*, batas wewenang internal–eksternal, serta matriks barrier–authority |
 | Objective & State | 4 | Mengidentifikasi *desire–action gap* dan dinamika perubahan *state* serta peran selama pengerjaan |
-| Repertoire, Language & AI | 3 | Membandingkan beberapa alternatif pengerjaan, merumuskan *trade-off* dalam negosiasi, dan menggunakan AI sebagai alat bantu dengan verifikasi manusia |
+| Repertoire, Language & AI | 4 | Membandingkan opsi kerja, merumuskan *trade-off* dalam negosiasi, dan menyertakan log verifikasi eksplisit (input–output AI serta keputusan penolakan/penyesuaian oleh manusia) |
 | Response & Adaptation | 4 | Melakukan penyesuaian rencana dan negosiasi *trade-off* secara eksplisit saat referensi terlambat |
 | Agreement, Action & Relationship | 4 | Menyusun kesepakatan (*scope*, *owner*, *deadline*, *stop rule*, *review*) dan mendokumentasikan tindakan nyata tiap anggota serta kesepakatan perubahan |
 
-**Total: 19/20 — Lanjut.**
+**Total: 20/20 — Lanjut.**
