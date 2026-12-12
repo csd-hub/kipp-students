@@ -1,7 +1,9 @@
 ---
 title: "Laporan UTS KIPP 2026 — Versi 2.0"
 subtitle: "Sesi 1 — Kasus 1"
+author: "Mouristio R. A. K. L. Praing — 18225119"
 lang: id
+status: "Siap dinilai"
 format:
   html:
     toc: true
