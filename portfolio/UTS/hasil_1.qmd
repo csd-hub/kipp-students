@@ -18,7 +18,7 @@ execute:
 |---|---|
 | Nama mahasiswa | Mouristio R. A. K. L. Praing |
 | NIM | 18225119 (data tertulis di penugasan dan dikonfirmasi mahasiswa pada U002; tidak diverifikasi) |
-| Kelas dan tanggal | KIPP - K01; 12 Desember 2025 (sesuai yang ditulis mahasiswa pada U001 dan dibenarkan pada U002; tanggal sistem saat sesi adalah 12 Desember 2026, mohon dosen memeriksa tahun ini) |
+| Kelas dan tanggal | KIPP - K01; 12 Desember 2026 (tahun 2025 yang tertulis pada U001 adalah salah ketik mahasiswa dan dikoreksi setelah sesi; jawaban "ya" pada U002 tidak mengoreksinya, sedangkan tanggal sistem saat sesi adalah 12 Desember 2026; transkrip di bagian C tidak diubah) |
 | Nomor/judul kasus | Sesi 1; Kasus 1 (Memimpin diri dan terus belajar) |
 | Nama dan ID target | Diri mahasiswa; pembanding Dimas (K1-04) |
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
@@ -71,7 +71,7 @@ Pemetaan TAIDA di bawah disusun AI dari jawaban mahasiswa. TAIDA tidak dibahas s
 
 # C) Skrip Percakapan
 
-**Transkrip aktual, bukan dialog karangan.** Setiap giliran disalin apa adanya dalam blok teks. Pesan mahasiswa diberi kode U, pesan AI diberi kode AI. Kesalahan ketik mahasiswa tidak diperbaiki.
+**Transkrip aktual, bukan dialog karangan.** Setiap giliran disalin apa adanya dalam blok teks. Pesan mahasiswa diberi kode U, pesan AI diberi kode AI. Kesalahan ketik mahasiswa tidak diperbaiki. Catatan tahun: "2025" pada U001 dan pada AI002, AI003, dan AI023 yang mengutipnya adalah salah ketik mahasiswa; tahun sesi yang benar adalah 2026 (dikoreksi pada bagian A), dan teks transkrip sengaja tidak diubah.
 
 **Pasangan 1 — Tahap: identifikasi**
 
@@ -96,6 +96,8 @@ U001
 1. KIPP - K01
 2. 12 Desember 2025
 ~~~~
+
+*Catatan: "2025" pada baris di atas adalah salah ketik mahasiswa; tahun sesi yang benar adalah 2026 (lihat bagian A). Teks transkrip tidak diubah.*
 
 **Pasangan 2 — Tahap: identifikasi**
 
@@ -815,7 +817,7 @@ Bagian ini ditulis oleh mahasiswa pada U019–U022 dan dikonfirmasi pada U023. R
 
 **Rencana dan pelaksanaan dibedakan:** semua butir di atas masih rencana. Pelaksanaan belum teramati.
 
-**Batas bukti:** sesi berbasis teks sehingga prosodi dan bahasa tubuh tidak dinilai. Perilaku Dimas adalah simulasi chatbot. Jawaban tentang diri adalah laporan diri. Tiga situasi uji ulang bersifat hipotetis. Perubahan jangka panjang belum dibuktikan. Tahun tanggal sesi (2025) perlu diperiksa dosen karena berbeda dari tanggal sistem (2026). Skor adalah usulan AI tanpa deskriptor rubrik dari paket.
+**Batas bukti:** sesi berbasis teks sehingga prosodi dan bahasa tubuh tidak dinilai. Perilaku Dimas adalah simulasi chatbot. Jawaban tentang diri adalah laporan diri. Tiga situasi uji ulang bersifat hipotetis. Perubahan jangka panjang belum dibuktikan. Tahun tanggal sesi pada U001 tertulis 2025 karena salah ketik mahasiswa; tahun yang benar adalah 2026 (sesuai tanggal sistem), dan transkrip tidak diubah. Skor adalah usulan AI tanpa deskriptor rubrik dari paket.
 
 ## Bobot dan nilai akhir UTS
 
