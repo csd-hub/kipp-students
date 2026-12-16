@@ -1,9 +1,9 @@
 ---
 title: "Laporan UTS KIPP - Sesi 3a"
-subtitle: "Menawarkan solusi TI dan AI - target pertama"
-author: "Mouristio R. A. K. L. Praing — 1825119"
+subtitle: "Menawarkan solusi TI dan AI - target pertama: Budi (K3-02)"
+author: "Mouristio R. A. K. L. Praing — 18225119"
 lang: id
-status: "Siap dinilai"
+status: "Siap Dinilai"
 format:
   html:
     toc: true
@@ -17,198 +17,714 @@ execute:
 |---|---|
 | Nama mahasiswa | Mouristio R. A. K. L. Praing |
 | NIM | 18225119 |
-| Kelas dan tanggal | K1 — 14 Oktober 2026 |
-| Nomor/judul kasus | Sesi 3a; Kasus 3 — Menawarkan Solusi TI dan AI |
-| Nama dan ID target | Budi (K3-02) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dari `kasus_3a_18225119.zip` |
-| Modalitas | Simulasi teks dengan ChatGPT; bukan transkripsi suara |
-| Kasus nyata/fiktif | Kasus dan tokoh Budi adalah simulasi fiktif |
-| Kelengkapan transkrip | Transkrip di bawah merangkum giliran yang tampak pada percakapan sesi ini. Tidak ada rekaman prosodi/nonverbal. Nomor giliran merupakan penanda editorial. |
+| Kelas dan tanggal | KIPP - K01; 16 Desember 2026 |
+| Nomor/judul kasus | Sesi 3a; Kasus 3: Menawarkan solusi TI dan AI |
+| Nama dan ID target | Budi (K3-02), tokoh fiktif |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Modalitas | Teks, diketik dalam percakapan dengan AI |
+| Kasus nyata/fiktif | Fiktif (simulasi) |
+| Kelengkapan transkrip | Lengkap, U001/AI001 sampai konfirmasi U023 |
+
+Identitas dikonfirmasi oleh mahasiswa sendiri, bukan diverifikasi secara independen.
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Kasus ini menempatkan mahasiswa sebagai komunikator yang menawarkan solusi TI/AI kepada customer bernama Budi, pengelola usaha yang nyaman dengan cara kerja lama. Tantangannya bukan sekadar menjelaskan fitur, melainkan menggali kebutuhan, menanggapi kekhawatiran biaya dan perubahan, serta merancang langkah berikutnya yang realistis. Brief umum menyebut pertanyaan pelanggan berulang dan pesanan tercecer; sepanjang simulasi, percakapan berkembang dan prioritas yang ditemukan dalam peran Budi adalah keterlambatan pasokan bahan baku.
+**Brief:** customer menangani pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas, dan belum yakin perlu AI. Mahasiswa menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai.
 
-Tujuan mahasiswa yang dinyatakan sebelum simulasi: menjaga hubungan baik, melancarkan komunikasi, dan mendiskusikan cara kerja yang efektif. Dugaan awalnya, customer khawatir tim kesulitan beradaptasi. Rencana awal adalah menghargai cara kerja yang sudah berjalan sambil memberikan solusi yang mungkin lebih efisien.
+**Tujuan mahasiswa (U003):** memahami masalah, pencatatan, dan keterbatasan Budi; menawarkan solusi yang sesuai tanpa memaksakan AI; menyepakati uji coba.
 
-Indikator keberhasilan yang muncul selama percakapan meliputi: kebutuhan customer tergali; pilihan tidak dipaksakan; kriteria uji coba terukur; risiko, privasi dan biaya dibahas; dan langkah berikutnya disepakati. Dalam simulasi ulang, indikator tambahannya adalah kesesuaian solusi dengan prioritas operasional yang sebenarnya.
+**Indikator keberhasilan:** Budi memahami manfaat dan batas solusi serta bersedia menguji satu solusi dengan cakupan, waktu, dan ukuran sukses (pesanan terlewat dan waktu menjawab pertanyaan berulang).
 
 ## Profil awal komunikator
 
+Dugaan sebelum simulasi.
+
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Mahasiswa ingin menjaga hubungan dan mencari cara kerja lebih efektif; menduga hambatan utama adalah adaptasi tim | U001–U002 | Laporan/dugaan mahasiswa |
-| Attitude | Menghargai cara kerja customer dan terbuka pada diskusi | U002 | Teramati dalam pernyataan awal |
-| Knowledge | Mengenali manfaat umum efisiensi dan pengurangan human error; belum langsung menggali proses bisnis secara mendalam | U003, U005–U008; refleksi U014 | Interpretasi dari respons teks |
-| Skill | Mampu menyusun uji coba bertahap, metrik, dan perlindungan data; pada simulasi awal cenderung cepat menawarkan solusi | U004–U010; refleksi U014 | Ditunjukkan dalam teks |
-| Preferensi/MBTI jika dilaporkan | Tidak ada laporan MBTI mahasiswa yang relevan dalam sesi ini | — | Tidak dinilai |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa memosisikan diri sebagai pihak yang ingin berdiskusi, bukan memaksakan perubahan | U001–U002, U010 | Laporan diri dan perilaku teks |
+| SWOT subjektif | Belum dirumuskan sebagai SWOT | U004 | Sementara |
+| Attitude | Kewalahan; tertarik memperbaiki tetapi ragu pada AI (sulit, biaya, beban tambahan) | U004 | Sementara |
+| Knowledge | Paham masalah, belum tahu pilihan teknologi | U004 | Sementara |
+| Skill | Terbiasa manual, mungkin butuh pendampingan | U004 | Sementara |
+| Preferensi/MBTI | Tidak dilaporkan | — | — |
+| Karakter, peran, kultur/ko-kultur | Pengelola usaha; norma lain belum diduga | Brief | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
-Sebelum simulasi, mahasiswa memperkirakan Budi khawatir terhadap kesulitan adaptasi tim. Ini dugaan awal, bukan fakta yang telah tervalidasi. Mahasiswa ingin menjaga hubungan dan menjelaskan manfaat efisiensi. Setelah simulasi, profil internal tokoh yang diperankan diringkas pada bagian D dan dipisahkan dari dugaan awal.
+**Fakta dari brief:** pertanyaan berulang, pesanan tercecer, tenaga terbatas. **Dugaan:** isi U004. **Pertanyaan validasi:** cara pencatatan saat ini, frekuensi masalah, waktu, dan alat yang sudah dipakai (U005).
+
+Tabel TAIDA berikut adalah pengelompokan oleh AI atas rencana mahasiswa (U005).
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menemukan solusi yang sesuai kebutuhan customer, dengan keputusan/uji coba konkret | Memahami kebutuhan dan kesiapan sebelum menyarankan alat | Menjaga dialog dua arah dan menghormati keputusan customer | Prioritas bisnis dan langkah berikutnya teridentifikasi |
-| Attention | Budi nyaman dengan prosedur lama | A: akui kekhawatiran perubahan | Pertanyaan terbuka tentang pengalaman | Customer bersedia menjelaskan masalah |
-| Interest | Manfaat belum dianggap perlu | K: hubungkan manfaat dengan masalah nyata | Klarifikasi frekuensi, dampak dan proses saat ini | Masalah prioritas ditemukan |
-| Desire | Risiko biaya/gangguan dapat menghambat | A/K: bahas biaya, risiko, dan pilihan sederhana | Bandingkan opsi dan batasnya secara transparan | Customer mempertimbangkan opsi tanpa dipaksa |
-| Action | Perlu langkah yang jelas dan berisiko rendah | S: rencana, penanggung jawab, metrik dan evaluasi | Pilot kecil, prosedur cadangan, evaluasi bersama | Cakupan, waktu, tanggung jawab, dukungan dan indikator disepakati |
+| Target | Kesepakatan uji coba | A, K, S | Pembukaan santai dan sopan | Uji coba disepakati |
+| Attention | Belum diketahui | A | Tidak langsung menawarkan teknologi | Budi bersedia bicara |
+| Interest | Belum diketahui | A, K | Menggali masalah dan kendala | Budi merinci proses |
+| Desire | Belum diketahui | K | Menawarkan solusi sederhana dahulu | Budi mempertimbangkan |
+| Action | Belum diketahui | S | Menyepakati solusi, durasi, indikator | Kesepakatan uji coba |
+
+Rencana bila ragu: tidak memaksa, mendengarkan alasan, menjelaskan manfaat dan batas, memberi pilihan.
 
 # C) Skrip Percakapan
 
-**Catatan:** berikut catatan giliran dari percakapan aktual yang tersedia dalam konteks. Kutipan pengguna dipertahankan sedekat mungkin dengan teks yang tampil; beberapa giliran asisten diringkas bila berupa instruksi fasilitasi. Ini bukan log teknis lengkap platform. Tidak ada giliran yang sengaja ditambahkan sebagai percakapan simulasi yang tidak terjadi.
+**Transkrip aktual, bukan dialog karangan.** Konfigurasi paket dan artefak akhir tidak dimasukkan. Transkrip hanya memuat sesi 3a.
 
-## Identifikasi dan perencanaan
+## Tahap A: Identifikasi
 
-| ID | Tahap | Giliran |
-|---|---|---|
-| U001 | Identifikasi/konfirmasi | Mahasiswa mengonfirmasi data identitas dan kasus: “bener banget”. Identitas laporan: Mouristio R. A. K. L. Praing, NIM 18225119, kelas K1, tanggal 14 Oktober 2026, modalitas teks. |
-| U002 | Tujuan dan dugaan awal | “1. Menjaga hubungan tetap baik, komunikasi dengan lancar, dan juga mendiskusikan cara kerja yang efektif 2. kahawatir tentang kesulitan tim 3. mengapresiasi cara kerjanya namun juga memberikan solusi yang mungkin lebi efisien” |
+**U001**
 
-## Simulasi awal
+[Mengunggah berkas `kasus_3a_18225119.zip` tanpa teks]
 
-| ID | Tahap | Giliran |
-|---|---|---|
-| AI001 | Simulasi awal | Budi menyampaikan bahwa ia sudah memakai cara yang sama bertahun-tahun dan khawatir sistem TI/AI menyulitkan tim. Budi bertanya manfaat nyata apa yang didapat. |
-| U003 | Simulasi awal | “1. menghemat waktu 2. mengurangi human error 3. adaptasi ringan” |
-| AI002 | Simulasi awal | Budi meminta penjelasan tentang adaptasi ringan dan bertanya apakah seluruh cara kerja harus langsung diganti. |
-| U004 | Simulasi awal | “maksud dari adaptasi ringan adalah taanpa mengganti sistem utama, mulai dari uji coba kecil dulu aja, menggunakan sesuatu yang sudah familiar, evaluasi bersama” |
-| AI003 | Simulasi awal | Budi bertanya bagaimana jika uji coba tidak sesuai harapan atau memperlambat pekerjaan, serta siapa yang mendampingi evaluasi. |
-| U005 | Simulasi awal | “Tim kami yang akan mendampingi dan mengevaluuasi penuh dengan anda. Sebelum uji coba skala kecil dimulai, kita akan menentukan kriteria keberhasilan yang jelas dan terukur terlebih dahulu, seperti target pemangkasan waktu kerja atau kemudahan penggunaan bagi tim.” |
-| AI004 | Simulasi awal | Budi menekankan bahwa pekerjaan harus tetap berjalan dan bertanya bagaimana uji coba diatur serta bagaimana membantu anggota tim yang tidak nyaman. |
-| U006 | Simulasi awal | Mahasiswa mengusulkan *shadowing method*: tim customer tetap bekerja dengan cara lama, sementara tim mahasiswa memasukkan data ke sistem baru di belakang layar untuk menguji akurasi. Setelah stabil, akses diberikan bertahap pada satu atau dua tugas kecil; anggota yang kesulitan mendapat pendampingan *one-on-one*. |
-| AI005 | Simulasi awal | Budi menerima pendekatan tersebut secara terbatas lalu menanyakan keamanan data, kerahasiaan, dan penggunaan data di luar kepentingan usaha. |
-| U007 | Simulasi awal | Mahasiswa menyatakan kekhawatiran kerahasiaan wajar, terutama untuk data operasional dan keuangan, serta menyatakan data tetap milik customer dan tidak akan dijual. |
-| AI006 | Simulasi awal | Budi meminta langkah konkret tentang pembatasan akses dan prosedur jika terjadi masalah keamanan. |
-| U008 | Simulasi awal | “1. Pembatasan hak akses 2. Persetujuan Penggunaan Data 3. Prosedur Penanganan Insiden Dengan batasan dan prosedur yang transparan ini, kami ingin memastikan bahwa kolaborasi uji coba ini dibangun di atas fondasi kepercayaan dan akuntabilitas yang jelas.” |
-| AI007 | Simulasi awal | Budi bertanya bagaimana menentukan uji coba diteruskan atau dihentikan. |
-| U009 | Simulasi awal | Mahasiswa menjelaskan evaluasi setelah dua minggu, membandingkan waktu proses dan tingkat kesalahan, mengumpulkan umpan balik tim, dan menegaskan keputusan akhir ada pada Budi. Jika manfaat belum sebanding, uji coba dapat dihentikan. |
-| AI008 | Simulasi awal | Budi mengangkat kendala anggaran dan bertanya bagaimana memulai tanpa investasi besar serta menilai kesepadanan biaya dan hasil. |
-| U010 | Simulasi awal | Mahasiswa menyatakan uji coba tidak memerlukan biaya lisensi/investasi mahal, menyebut alat gratis/open-source dan perangkat yang sudah dimiliki, serta mengusulkan pengukuran jam kerja yang dihemat dan hak untuk menghentikan uji coba. |
-| AI009 | Evaluasi sementara | Fasilitator merangkum kekuatan awal: empati terhadap kekhawatiran, solusi bertahap, komunikasi kolaboratif, dan orientasi hasil. Catatan perbaikan: jangan menjamin biaya nol sebelum memeriksa kebutuhan lisensi, pemeliharaan dan implementasi. |
-| U011 | Refleksi sementara | “terlalu cepat ke solusi teknis” |
+**AI001**
 
-## Uji ulang
+Saya akan membuka paket sesi 3a dan memeriksa penugasannya.
 
-| ID | Tahap | Giliran |
-|---|---|---|
-| AI010 | Uji ulang | Budi menyatakan pencatatan manual masih berjalan, sesekali terlambat, dan ia khawatir perubahan membuat pekerjaan lebih rumit. Fasilitator meminta mahasiswa menggali kebutuhan sebelum menawarkan solusi. |
-| U012 | Uji ulang | Mahasiswa menanyakan dampak keterlambatan pencatatan terhadap tim/pelanggan dan bagian proses manual yang paling menguras energi atau perhatian. |
-| AI011 | Uji ulang | Budi menjelaskan bahwa catatan tercecer atau angka perlu diperiksa ulang, tetapi masalah tidak terjadi setiap hari. |
-| U013 | Uji ulang | Mahasiswa menggali apakah masalah mengganggu pelanggan atau keputusan bisnis dan menanyakan tantangan operasional yang lebih krusial. |
-| AI012 | Uji ulang | Budi mengungkap bahwa keterlambatan pasokan bahan baku lebih mengganggu, karena menghambat tim dan membuat pelanggan menunggu. |
-| U014 | Uji ulang | Mahasiswa bertanya tentang alur pemantauan pasokan, penyebab keterlambatan, serta dampak yang paling ingin dikurangi. |
-| AI013 | Uji ulang | Budi menjelaskan bahwa pemasok kadang terlambat memberi kabar, tim juga terlambat menyadari stok menipis, dan pemantauan masih manual melalui pemeriksaan stok serta WhatsApp. Budi ingin menghindari kehabisan stok mendadak tanpa menyimpan terlalu banyak barang. |
-| U015 | Uji ulang | Mahasiswa menanyakan cara menentukan batas minimum stok dan seberapa sering kehabisan stok terjadi. |
-| AI014 | Uji ulang | Budi menjelaskan belum ada batas minimum baku, perkiraan kehabisan stok dua atau tiga kali sebulan, tetapi angka itu belum pasti. Ia tidak ingin menambah beban pencatatan. |
-| U016 | Uji ulang | Mahasiswa mengusulkan mulai dari penanda batas minimum stok bahan baku utama, menggunakan tanda visual atau otomatisasi dasar, bukan langsung AI kompleks, lalu menanyakan apakah pendekatan tersebut masuk akal. |
-| AI015 | Uji ulang | Budi menerima kemungkinan pendekatan sederhana dan meminta cara menentukan angka yang tidak hanya berdasarkan perkiraan, mengingat waktu kedatangan pasokan tidak menentu dan modal tidak boleh terlalu tertahan. |
-| U017 | Uji ulang | Mahasiswa mengusulkan penggunaan rata-rata pemakaian harian, riwayat waktu pengiriman terlama, dan cadangan aman untuk menentukan titik pemesanan ulang. Ia mengakui cara ini tidak menjamin kehabisan stok hilang sepenuhnya dan mengusulkan uji coba dua minggu serta evaluasi bersama. |
-| AI016 | Uji ulang | Budi menyatakan pendekatan itu rasional dan meminta kesepakatan tentang pengumpulan data, pencatatan sederhana, dan waktu evaluasi. |
-| U018 | Refleksi akhir | Mahasiswa menyatakan simulasi awal terburu-buru menawarkan solusi teknis/AI, sedangkan simulasi ulang memprioritaskan pertanyaan terbuka hingga menemukan keterlambatan pasokan sebagai prioritas. Mahasiswa belajar bahwa teknologi adalah alat; kebutuhan operasional, anggaran dan preferensi pengguna harus dipahami lebih dahulu. Perbaikan berikutnya: menggali data kuantitatif seperti waktu pengiriman dan perkiraan kerugian lebih awal. |
-| AI017 | Konfirmasi akhir | Fasilitator merangkum perkembangan dan meminta konfirmasi identitas serta format laporan. |
-| U019 | Konfirmasi akhir | “ya” — mahasiswa mengonfirmasi identitas dan format laporan yang diajukan. |
+**[Tahap A: Identifikasi] · AI001**
+
+Sesi **3a** sudah aktif: Kasus 3 (menawarkan solusi TI dan AI), urutan 4 dari 5. Paketnya berisi penugasan, prompt umum (sama dengan 2b), profil tokoh dan template laporan.
+
+| Sesi | Status |
+|---|---|
+| 2b | Selesai, laporan sudah dibuat |
+| **3a** | Aktif |
+| 1, 2a, 3b | Belum dijalankan di percakapan ini |
+
+Sesi ini dimulai dari nol, jadi tokoh, kepercayaan dan kesepakatan dari sesi Fajar tidak dibawa. Urutan yang disarankan sebenarnya 1 dan 2a dulu, tetapi Anda boleh mengerjakan 3a sekarang.
+
+Data yang akan dipakai:
+
+- **Nama:** Mouristio R. A. K. L. Praing
+- **NIM:** 18225119
+- **Kelas:** KIPP - K01
+- **Tanggal:** 16 Desember 2026
+- **Modalitas:** teks
+
+**Apakah semua data itu masih benar untuk sesi 3a?**
+
+**U002**
+
+Ya, semua data tersebut masih benar untuk sesi 3a. Saya setuju menggunakan identitas, NIM, kelas, tanggal, dan modalitas teks yang tercantum. Silakan lanjutkan ke tahap berikutnya.
+
+## Tahap B: Kasus, tujuan, dan rencana
+
+**AI002**
+
+**[Tahap B: Kasus dan tujuan] · AI002**
+
+Data terkonfirmasi.
+
+**Brief Kasus 3: Menawarkan solusi TI dan AI**
+
+Seorang customer menangani **pertanyaan pelanggan yang berulang** dan **pesanan yang tercecer**, dengan **tenaga terbatas**. Ia belum yakin perlu AI. Tugas Anda menggali kebutuhannya dan menawarkan solusi TI atau AI yang sesuai, dengan sasaran keputusan atau uji coba yang konkret. Jangan meminta data pelanggan asli.
+
+**Lawan bicara:** Budi, pengelola usaha.
+
+Seperti sebelumnya, saya akan menanyakan tujuan, dugaan Anda tentang kondisi Budi, lalu rencana awal, satu per satu.
+
+**Apa tujuan yang ingin Anda capai dari percakapan dengan Budi?** Sertakan hasil konkret yang akan Anda anggap sebagai keberhasilan.
+
+**U003**
+
+Tujuan saya adalah memahami terlebih dahulu masalah yang dihadapi Budi dalam mengelola pertanyaan pelanggan dan pesanan yang sering tercecer. Saya ingin mengetahui bagaimana proses pencatatan pesanan dilakukan saat ini, kendala yang paling sering terjadi, serta keterbatasan tenaga dan waktu yang dimiliki.
+Setelah memahami kebutuhannya, saya ingin menawarkan solusi TI atau AI yang benar-benar sesuai dengan kondisi usahanya, tanpa memaksakan penggunaan AI jika solusi sederhana sudah cukup.
+Keberhasilan percakapan ini adalah Budi memahami manfaat dan keterbatasan solusi yang ditawarkan, kemudian bersedia menyepakati satu solusi untuk diuji coba secara konkret, lengkap dengan ruang lingkup, waktu uji coba, dan indikator keberhasilan, misalnya berkurangnya pesanan yang terlewat dan waktu yang digunakan untuk menjawab pertanyaan berulang.
+
+**AI003**
+
+**[Tahap B: Kasus dan tujuan] · AI003**
+
+Tujuan tercatat: memahami proses pencatatan, kendala serta keterbatasan tenaga dan waktu Budi, lalu menawarkan solusi yang sesuai tanpa memaksakan AI. Keberhasilannya adalah Budi memahami manfaat dan batas solusi, lalu bersedia menguji satu solusi dengan cakupan, waktu dan indikator yang jelas (pesanan terlewat dan waktu menjawab pertanyaan berulang).
+
+**Sebelum berbicara dengan Budi, apa dugaan Anda tentang kondisinya?** Uraikan sikap atau kemauannya, pemahamannya, serta kemampuan atau dukungan yang ia miliki. Ini masih dugaan dan boleh direvisi nanti.
+
+**U004**
+
+Menurut saya, Budi mungkin merasa kewalahan karena harus menangani banyak pertanyaan pelanggan yang berulang sekaligus memastikan pesanan tidak tercecer, sementara jumlah tenaga kerja terbatas.
+1. Sikap (Attitude)
+Budi mungkin tertarik untuk memperbaiki proses usahanya, tetapi masih ragu menggunakan AI karena khawatir teknologi tersebut sulit digunakan, membutuhkan biaya tambahan, atau justru menambah pekerjaan.
+2. Pemahaman (Knowledge)
+Budi mungkin sudah memahami masalah yang terjadi dalam usahanya, tetapi belum mengetahui teknologi apa yang dapat membantu mengatasinya. Ia mungkin juga belum memahami perbedaan manfaat antara sistem pencatatan digital biasa dan penggunaan AI.
+3. Kemampuan (Skill)
+Budi mungkin memiliki kemampuan mengelola usaha secara manual, tetapi belum terbiasa menggunakan sistem digital untuk mencatat dan mengelola pesanan. Dengan tenaga yang terbatas, ia juga mungkin kesulitan mempelajari teknologi baru tanpa pendampingan.
+Namun, semua ini masih dugaan saya. Saya perlu mendengarkan pengalaman Budi terlebih dahulu agar solusi yang ditawarkan benar-benar sesuai dengan kebutuhan, kemampuan, dan kondisi usahanya.
+
+**AI004**
+
+**[Tahap B: Kasus dan tujuan] · AI004**
+
+Dugaan awal tercatat, dengan status belum terkonfirmasi:
+
+- **Sikap:** mungkin kewalahan dan tertarik memperbaiki proses, tetapi ragu pada AI karena kesulitan, biaya atau beban tambahan.
+- **Pemahaman:** paham masalahnya, tetapi belum mengenal pilihan teknologi dan beda pencatatan digital biasa dengan AI.
+- **Kemampuan:** terbiasa cara manual, mungkin butuh pendampingan untuk sistem digital.
+
+**Bagaimana rencana awal Anda menjalankan percakapan dengan Budi?** Ceritakan cara membukanya, urutan yang akan diikuti, dan apa yang Anda lakukan jika ia menolak atau ragu.
+
+**U005**
+
+Saya akan memulai percakapan dengan Budi secara santai dan sopan agar ia merasa nyaman menceritakan masalah usahanya. Saya tidak akan langsung menawarkan AI atau teknologi tertentu, tetapi terlebih dahulu menunjukkan bahwa saya ingin memahami kebutuhannya.
+Urutan percakapan yang akan saya lakukan:
+
+1. Menggali masalah: Saya akan bertanya bagaimana Budi menangani pertanyaan pelanggan yang berulang dan mencatat pesanan saat ini.
+2. Memahami kendala: Saya akan mencari tahu masalah yang paling sering terjadi, berapa banyak waktu yang dibutuhkan, dan bagian mana yang paling membebani pekerjaannya.
+3. Mengetahui kemampuan dan kebutuhan: Saya akan bertanya apakah Budi sudah menggunakan alat digital dan apakah ia memiliki waktu atau tenaga untuk mempelajari sistem baru.
+4. Menawarkan solusi: Setelah memahami kebutuhannya, saya akan menawarkan solusi sederhana terlebih dahulu, seperti formulir digital atau sistem pencatatan pesanan. Jika memang dibutuhkan, saya juga akan menjelaskan kemungkinan penggunaan AI untuk membantu menjawab pertanyaan pelanggan.
+5. Menyepakati uji coba: Saya akan mengajak Budi menentukan satu solusi yang ingin dicoba, durasi uji coba, dan indikator keberhasilannya.
+
+Jika Budi menolak atau masih ragu, saya tidak akan memaksakan penggunaan teknologi. Saya akan mendengarkan alasan keraguannya, menjelaskan manfaat dan keterbatasan solusi dengan bahasa sederhana, serta memberikan pilihan yang sesuai dengan kondisi usahanya.
+Bagi saya, keberhasilan percakapan bukan membuat Budi harus menggunakan AI, melainkan membantu menemukan solusi yang benar-benar berguna dan dapat diterapkan dalam usahanya.
+
+## Tahap C: Simulasi awal
+
+**AI005**
+
+**[Tahap C: Simulasi awal] · AI005**
+
+Rencana awal tercatat. Simulasi dimulai, dan jawaban Anda berikutnya adalah ucapan langsung kepada Budi. Jika ingin keluar dari peran, awali pesan dengan **[jeda]**.
+
+*Situasi: Anda menemui Budi di tempat usahanya. Di meja ada buku pesanan, beberapa lembar catatan, dan ponsel yang beberapa kali berbunyi.*
+
+***
+
+**Budi:** "Silakan duduk. Katanya mau menawarkan sistem, ya? Cara sekarang sudah jelas. Mengapa harus berubah?"
+
+**U006**
+
+"Saya tidak bermaksud langsung mengubah cara Bapak bekerja, Pak. Saya justru ingin memahami dulu apakah cara yang sekarang sudah cukup membantu atau masih ada kendala yang sering terjadi. Misalnya, apakah Bapak pernah kesulitan mencari catatan pesanan atau harus menjawab pertanyaan pelanggan yang sama berulang kali? Kalau memang cara sekarang sudah efektif, kita tidak perlu memaksakan perubahan. Saya ingin mencari tahu apakah ada bagian kecil dari pekerjaan Bapak yang bisa dibuat lebih mudah dan menghemat waktu."
+
+**AI006**
+
+**[Tahap C: Simulasi awal] · AI006**
+
+*Budi membalik ponselnya, lalu merapikan buku pesanan di depannya.*
+
+**Budi:** "Kalau memang tidak dipaksa, saya bisa cerita. Pesanan saya catat di buku ini, dan urutannya sudah saya pegang bertahun-tahun. Masalahnya, waktu ramai, ada pesanan yang masuk lewat pesan di ponsel dan belum sempat disalin. Pernah terlewat. Pertanyaan soal harga dan jam buka juga itu-itu saja.
+
+Tapi saya perlu terus terang. Saya tidak mau bayar mahal untuk sesuatu yang malah mengacaukan urutan kerja. Kalau sistemnya macet di jam ramai, siapa yang tanggung pesanannya?"
+
+**U007**
+
+"Saya mengerti, Pak. Berarti buku pesanan sebenarnya sudah membantu Bapak selama ini, tetapi masalah muncul ketika pesanan masuk melalui ponsel dan belum sempat dipindahkan ke buku. Selain itu, Bapak juga harus meluangkan waktu untuk menjawab pertanyaan yang berulang.
+Menurut saya, kita tidak perlu langsung mengganti buku pesanan atau menggunakan AI. Kita bisa mulai dengan sistem pencatatan digital sederhana sebagai pendamping buku, sehingga pesanan dari ponsel bisa dicatat di satu tempat dan lebih mudah diperiksa.
+Untuk mengurangi risiko, kita bisa mengujinya terlebih dahulu pada sebagian pesanan, sementara buku tetap menjadi catatan utama. Kalau sistem mengalami gangguan, Bapak masih bisa menggunakan cara lama. Saya juga ingin tahu, biasanya pesanan paling sering masuk melalui WhatsApp, telepon, atau saluran lainnya?"
+
+**AI007**
+
+**[Tahap C: Simulasi awal] · AI007**
+
+*Budi mengangguk pelan dan menarik buku pesanannya lebih dekat.*
+
+**Budi:** "Kalau buku tetap yang utama, itu masih bisa saya pertimbangkan. Paling banyak lewat WhatsApp, sisanya orang datang langsung, telepon jarang. Sehari kira-kira tiga puluh pesanan. Yang jaga cuma saya dan satu karyawan.
+
+Tapi 'pencatatan digital sederhana' itu wujudnya apa? Urutannya bagaimana, dari pesan masuk sampai pesanan selesai? Kalau saya tetap tulis di buku lalu ketik lagi, bukankah kerjanya jadi dua kali?"
+
+*Catatan simulator: jumlah pesanan dan tenaga adalah asumsi simulasi.*
+
+**U008**
+
+"Betul, Pak. Kalau Bapak harus mencatat semuanya dua kali, justru pekerjaan akan bertambah. Jadi, saya tidak ingin menawarkan sistem yang membuat proses Bapak semakin rumit.
+Gambaran sederhananya, kita bisa menggunakan formulir digital untuk mencatat pesanan dari WhatsApp. Isinya cukup nama pelanggan atau kode pesanan, barang yang dipesan, jumlah, dan status pesanan. Untuk pelanggan yang datang langsung, Bapak atau karyawan bisa memasukkannya ke formulir yang sama.
+Urutannya seperti ini:
+
+1. Pesanan masuk melalui WhatsApp atau pelanggan datang langsung.
+2. Pesanan dicatat melalui satu formulir digital.
+3. Data masuk ke daftar pesanan yang tersusun otomatis.
+4. Bapak atau karyawan memperbarui status pesanan sampai selesai.
+
+Namun, saya ingin memastikan alurnya tidak menambah pekerjaan. Apakah Bapak lebih nyaman jika karyawan yang memasukkan pesanan WhatsApp ke sistem, sementara Bapak tetap mengawasi daftar pesanan dan menggunakan buku selama masa uji coba?"
+
+**AI008**
+
+**[Tahap C: Simulasi awal] · AI008**
+
+*Budi mencoret-coret alur empat langkah itu di selembar kertas.*
+
+**Budi:** "Urutannya bisa saya ikuti. Karyawan yang mengetik boleh, tapi dia juga melayani di depan. Kalau jam ramai, sekitar jam sebelas sampai satu, belum tentu sempat. Dia juga belum pernah pakai formulir begitu, jadi harus ada yang mengajari.
+
+Lalu biayanya. 'Sederhana' belum tentu gratis. Saya perlu tahu keluar uang berapa, untuk apa saja, dan dibandingkan dengan cara buku ini, untungnya di mana. Jangan cuma bilang lebih mudah."
+
+**U009**
+
+"Saya setuju, Pak. Biayanya memang harus dihitung dulu, bukan sekadar menganggap sistem digital pasti lebih murah.
+Untuk tahap awal, saya mengusulkan kita memakai Google Forms dan Google Sheets versi gratis. Jadi, belum perlu membeli aplikasi atau membayar biaya berlangganan. Biaya yang mungkin muncul adalah internet dan waktu untuk belajar serta mengatur formulir. Saya bisa membantu menyiapkan formulir dan mengajari Bapak serta karyawan menggunakannya.
+Soal jam ramai, kita juga tidak harus memaksa karyawan langsung mengetik setiap pesanan. Kita bisa mencatat pesanan seperti biasa terlebih dahulu, lalu memasukkannya ke sistem saat kondisi sudah lebih sepi. Dengan begitu, pelayanan pelanggan tetap menjadi prioritas.
+Keuntungannya perlu kita ukur, Pak: apakah jumlah pesanan yang terlewat berkurang dan apakah waktu untuk mencari catatan menjadi lebih singkat. Saya usulkan uji coba selama dua minggu dengan sebagian pesanan saja, sementara buku tetap menjadi catatan utama. Kalau ternyata menambah pekerjaan atau tidak memberi manfaat, kita evaluasi dan tidak perlu melanjutkannya.
+Apakah Bapak bersedia mencoba uji coba kecil seperti itu tanpa biaya berlangganan terlebih dahulu?"
+
+**AI009**
+
+**[Tahap C: Simulasi awal] · AI009**
+
+*Budi membaca ulang coretannya, lalu mengetuk buku pesanan dengan pulpen.*
+
+**Budi:** "Tanpa biaya langganan, saya hargai. Internet sudah ada. Dua minggu dan buku tetap utama juga masuk akal.
+
+Tapi saya belum bisa bilang ya. Tadi masalahnya, pesanan terlewat karena *belum sempat disalin*. Kalau diketiknya menunggu sepi, apa bedanya dengan sekarang? Selama belum diketik, pesanan itu tetap hanya ada di WhatsApp. Bagaimana caranya supaya tidak ada yang luput di jam ramai?"
+
+**U010**
+
+"Benar, Pak. Kalau pesanan baru dimasukkan setelah jam ramai, masalahnya memang belum terselesaikan. Saya perlu memperbaiki usulan tadi.
+Bagaimana kalau kita buat prosedur sementara yang sederhana? Setiap pesanan WhatsApp yang masuk langsung diberi tanda atau ditandai sebagai belum dicatat. Saat karyawan sedang melayani pelanggan, Bapak cukup memastikan pesan tersebut belum tertimbun dengan pesan lain. Setelah ada jeda singkat, Bapak atau karyawan memasukkannya ke daftar digital dan mengubah statusnya menjadi sudah dicatat.
+Kita juga bisa memeriksa daftar pesan yang belum ditindaklanjuti secara berkala, misalnya setelah jam ramai. Dengan begitu, tidak ada pesanan yang dianggap selesai dicatat sebelum benar-benar masuk ke daftar pesanan.
+Namun, saya tidak ingin menambah beban Bapak. Menurut Bapak, apakah prosedur penandaan pesan dan pemeriksaan berkala ini memungkinkan dilakukan dengan dua orang yang ada sekarang?"
+
+**AI010**
+
+**[Tahap C: Simulasi awal] · AI010**
+
+*Budi diam sebentar, lalu menggulir daftar pesan di ponselnya.*
+
+**Budi:** "Bapak mengaku ada yang perlu diperbaiki, itu saya hargai. Memberi tanda pada pesan bisa dilakukan, hanya beberapa detik.
+
+Tapi 'berkala' dan 'Bapak atau karyawan' itu masih longgar. Di tempat saya, kalau dua orang sama-sama bisa, ujungnya saling mengira sudah dikerjakan. Siapa yang memberi tanda, siapa yang memeriksa, dan jam berapa? Satu lagi, tadi Bapak bilang uji coba pada sebagian pesanan. Sebagian yang mana? Saya tidak mau bingung pesanan mana masuk daftar dan mana tidak."
+
+**U011**
+
+"Baik, Pak. Berarti pembagian tanggung jawabnya harus jelas supaya tidak ada pesanan yang saling menunggu.
+Saya usulkan aturan uji cobanya seperti ini:
+
+1. Pemberian tanda: karyawan yang menerima atau membaca pesanan WhatsApp bertugas memberi tanda pada pesan yang belum dicatat.
+2. Pencatatan digital: karyawan yang sama memasukkan pesanan ke daftar digital ketika ada jeda pelayanan. Jika sedang terlalu ramai, Bapak bisa mengambil alih, tetapi harus memberi tahu karyawan agar tidak dicatat dua kali.
+3. Pemeriksaan: Bapak memeriksa pesan yang masih bertanda belum dicatat pada pukul 13.00 dan 16.00.
+4. Pesanan yang diuji: kita mulai dari seluruh pesanan yang masuk melalui WhatsApp selama dua minggu. Pesanan langsung tetap dicatat di buku seperti biasa.
+
+Dengan begitu, cakupan uji cobanya jelas. Buku tetap menjadi catatan utama, sedangkan daftar digital menjadi pendamping untuk memastikan pesanan WhatsApp tidak terlewat.
+Setiap akhir hari, kita cocokkan jumlah pesanan WhatsApp dengan jumlah yang sudah masuk ke daftar digital. Kita juga mencatat jika ada pesanan yang terlambat dimasukkan.
+Apakah pembagian tugas dan cakupan uji coba ini sudah cukup jelas dan realistis menurut Bapak?"
+
+**AI011**
+
+**[Tahap C: Simulasi awal] · AI011**
+
+*Budi menulis "13.00" dan "16.00" di bawah coretannya, lalu memanggil karyawannya sebentar untuk melayani pembeli di depan.*
+
+**Budi:** "Nah, ini lebih jelas. Khusus WhatsApp saja, saya paham batasnya. Jam satu dan jam empat saya yang periksa, cocok. Cocokkan jumlah di akhir hari juga bisa, saya memang biasa hitung buku sebelum tutup.
+
+Yang belum saya bayangkan pelaksanaannya. Saya sendiri belum pernah buat formulir begitu, karyawan juga belum. Kapan diajari, berapa lama, dan kalau di hari ketiga daftarnya tidak bisa dibuka atau salah isi, kami harus bagaimana? Saya tidak mau pelanggan menunggu gara-gara kami sibuk mengutak-atik ponsel."
+
+**U012**
+
+"Baik, Pak. Saya tidak ingin proses belajar mengganggu pelayanan pelanggan. Jadi, pelatihannya kita lakukan sebelum uji coba dimulai, bukan saat toko sedang ramai.
+Saya usulkan pelaksanaannya seperti ini:
+
+1. Sebelum uji coba: saya membantu menyiapkan formulir dan daftar digital menggunakan contoh pesanan fiktif, bukan data pelanggan sebenarnya.
+2. Pelatihan: sekitar 30 menit setelah toko tutup. Saya tunjukkan cara memasukkan pesanan, memeriksa daftar, dan memperbaiki kesalahan. Setelah itu, Bapak dan karyawan mencoba sendiri.
+3. Hari pertama: kita lakukan simulasi beberapa pesanan terlebih dahulu untuk memastikan alurnya dipahami.
+4. Jika terjadi masalah: pelayanan tetap berjalan menggunakan WhatsApp dan buku pesanan. Jangan menghabiskan waktu memperbaiki sistem ketika pelanggan sedang menunggu. Pesanan yang belum masuk daftar digital tetap dicatat di buku, lalu diperiksa kembali setelah kondisi memungkinkan.
+
+Kalau pada hari ketiga formulir tidak bisa dibuka atau ada kesalahan, kita hentikan sementara pencatatan digital, gunakan prosedur manual, lalu evaluasi penyebabnya sebelum melanjutkan.
+Dengan begitu, Bapak dan karyawan tidak perlu menguasai semuanya sekaligus. Apakah waktu pelatihan 30 menit setelah toko tutup memungkinkan bagi Bapak dan karyawan?"
+
+**AI012**
+
+**[Tahap C: Simulasi awal] · AI012**
+
+*Budi melirik karyawannya di depan, lalu kembali ke kertasnya.*
+
+**Budi:** "Setengah jam bisa, asal bukan hari ramai. Toko saya tutup jam delapan malam. Karyawan saya pulang jam segitu juga, jadi kalau diminta tinggal, saya harus beri uang tambahan. Itu biaya juga, walaupun tidak besar.
+
+Kalau gangguan kembali ke buku, saya setuju. Sekarang soal ujungnya. Setelah dua minggu, dari mana saya tahu ini berhasil atau cuma menambah kerjaan? Saya tidak punya catatan berapa pesanan yang terlewat selama ini. Hanya ingat pernah ada."
+
+**U013**
+
+"Betul, Pak. Kita juga harus memperhitungkan biaya waktu karyawan. Jadi, saya tidak akan meminta karyawan tinggal setelah jam delapan tanpa kesepakatan dan kompensasi. Alternatifnya, pelatihan bisa dilakukan pada waktu yang disepakati sebelum toko buka atau saat toko sedang sepi.
+Untuk menilai keberhasilan dua minggu, kita tidak perlu bergantung pada ingatan Bapak saja. Kita mulai mengumpulkan data sejak hari pertama.
+Saya usulkan tiga indikator:
+
+1. Pesanan terlewat: setiap hari, catat jumlah pesanan WhatsApp yang belum masuk daftar saat pemeriksaan pukul 13.00 dan 16.00, serta apakah akhirnya berhasil ditindaklanjuti.
+2. Waktu pencatatan: ukur kira-kira berapa lama waktu yang dibutuhkan untuk memasukkan dan menemukan pesanan.
+3. Beban kerja: catat apakah pencatatan digital membuat pelayanan terganggu atau pekerjaan Bapak dan karyawan bertambah.
+
+Karena sebelumnya belum ada catatan, kita tidak bisa langsung mengklaim sistem berhasil mengurangi pesanan terlewat. Kita bisa menggunakan beberapa hari pertama untuk mengetahui kondisi awal, kemudian membandingkannya dengan hari-hari berikutnya.
+Pada akhir dua minggu, kita evaluasi bersama. Kalau pesanan lebih mudah dilacak tanpa menambah beban kerja secara berlebihan, sistem bisa dipertimbangkan untuk dilanjutkan. Kalau tidak, kita perbaiki atau hentikan.
+Menurut Bapak, apakah tiga indikator tersebut cukup untuk menentukan apakah uji coba ini layak dilanjutkan?"
+
+**AI013**
+
+**[Tahap C: Simulasi awal] · AI013**
+
+*Budi menulis angka 1, 2, 3 di kertasnya. Nadanya lebih tenang.*
+
+**Budi:** "Soal karyawan tidak diminta tinggal tanpa dibayar, itu betul. Pagi sebelum buka bisa, jam tujuh. Nanti saya bicarakan dengan dia.
+
+Tiga ukuran itu masuk akal, apalagi Bapak tidak mengklaim hasilnya dari sekarang. Tapi 'lebih mudah' dan 'berlebihan' itu ukurannya apa? Nanti Bapak bilang berhasil, saya merasa repot. Saya ingin batasnya disepakati di depan: hasil seperti apa yang kita lanjutkan, dan seperti apa yang kita hentikan. Dan yang mencatat angkanya jangan sampai jadi pekerjaan baru yang panjang."
+
+**U014**
+
+"Setuju, Pak. Kita tentukan batasnya dari awal supaya penilaiannya tidak berdasarkan pendapat saya atau Bapak saja.
+Saya usulkan kriteria uji coba dua minggu sebagai berikut:
+
+1. Pesanan terlewat: seluruh pesanan WhatsApp yang masuk harus bisa ditemukan kembali dan ditindaklanjuti. Jika ada pesanan yang tidak tercatat atau tidak tertangani, kita catat penyebabnya dan evaluasi.
+2. Waktu pencatatan: memasukkan satu pesanan sebaiknya tidak membutuhkan lebih dari dua menit. Kita ukur dengan beberapa contoh, bukan menghitung setiap detik sepanjang hari.
+3. Beban kerja: pencatatan tambahan tidak boleh membuat pelanggan menunggu atau mengganggu pelayanan. Jika sistem justru membuat pekerjaan semakin lambat, kita hentikan sementara dan evaluasi.
+
+Untuk pencatatan hasil, Bapak tidak perlu membuat laporan panjang. Cukup beri tanda centang pada lembar evaluasi harian: jumlah pesanan WhatsApp, jumlah yang sudah masuk daftar, apakah ada yang terlewat, dan apakah ada gangguan pelayanan. Waktu pencatatan cukup diukur pada beberapa pesanan sebagai sampel.
+Setelah dua minggu, kita lanjutkan jika pesanan bisa dilacak dengan baik, proses pencatatan masih dalam batas waktu, dan pelayanan tidak terganggu. Jika tidak memenuhi batas tersebut, kita perbaiki atau hentikan.
+Apakah batas-batas ini sudah sesuai dengan kondisi usaha Bapak, atau ada yang ingin Bapak ubah sebelum kita sepakati?"
+
+**AI014**
+
+**[Tahap C: Simulasi awal] · AI014**
+
+*Budi menelusuri tiga poin itu dengan ujung pulpennya.*
+
+**Budi:** "Dua menit per pesanan masih wajar. Centang harian juga bisa. Yang saya ubah satu: kalau sampai ada pesanan hilang gara-gara orang mengira sudah masuk daftar, padahal belum, itu harus langsung dibicarakan hari itu juga, jangan tunggu dua minggu.
+
+Saya belum janji memakai seterusnya. Coba dua minggu, itu saja dulu, dan karyawan harus setuju soal jam tujuh. Sebelum saya bicara dengan dia, tolong ringkas: apa yang dicoba, siapa mengerjakan apa, kapan mulai, dan kapan kita berhenti. Pendek dan urut."
+
+**U015**
+
+"Baik, Pak. Saya rangkum kesepakatannya.
+
+1. Apa yang dicoba: uji coba formulir digital Google Forms dan Google Sheets selama dua minggu, khusus untuk pesanan WhatsApp. Buku tetap menjadi catatan utama.
+2. Pembagian tugas:
+   * Karyawan memberi tanda pada pesan WhatsApp yang belum dicatat dan memasukkannya ke daftar digital saat ada jeda.
+   * Bapak memeriksa pesan yang belum dicatat pukul 13.00 dan 16.00.
+   * Bapak dan karyawan mencocokkan jumlah pesanan pada akhir hari.
+   * Saya membantu menyiapkan formulir dan memberikan pelatihan.
+3. Waktu mulai: setelah karyawan menyetujui pelatihan pukul 07.00 dan kedua pihak memahami alurnya. Pelatihan berlangsung sekitar 30 menit sebelum toko buka.
+4. Evaluasi dan penghentian: setelah dua minggu, kita menilai pesanan terlewat, waktu pencatatan maksimal dua menit per pesanan, dan gangguan pelayanan. Jika ada pesanan hilang atau tidak jelas status pencatatannya, masalah langsung dibahas hari itu juga. Jika sistem mengganggu pelayanan atau tidak aman digunakan, uji coba dihentikan sementara dan kembali ke pencatatan buku.
+
+Saya tegaskan, Pak, uji coba ini belum berarti Bapak harus menggunakan sistem tersebut seterusnya. Keputusan melanjutkan tetap ada pada Bapak setelah melihat hasilnya."
+
+## Tahap D: Evaluasi sementara
+
+**AI015**
+
+**[Tahap C: Simulasi awal] · AI015**
+
+*Budi menyalin rangkuman itu ke kertasnya, lalu membacanya sekali lagi.*
+
+**Budi:** "Urut, sesuai yang saya tangkap. Malam ini saya bicara dengan karyawan soal jam tujuh dan uang tambahannya. Besok saya kabari bisa atau tidak. Kalau dia setuju, baru kita tentukan tanggal latihan. Kalau tidak, cari waktu lain, jangan dipaksa."
+
+***
+
+**[Tahap D: Evaluasi sementara] · AI015 (lanjutan)**
+
+Simulasi awal selesai. Saya sekarang berperan sebagai fasilitator, dan profil Budi belum saya buka.
+
+Dugaan awal Anda:
+
+- **Sikap:** kewalahan, tertarik memperbaiki, tetapi ragu pada AI.
+- **Pemahaman:** paham masalahnya, belum mengenal pilihan teknologinya.
+- **Kemampuan:** terbiasa manual, mungkin butuh pendampingan.
+
+**Bagaimana Anda membaca kondisi Budi sekarang dari sisi sikap, pemahaman dan kemampuan?** Untuk tiap sisi, sebutkan ucapan Budi sebagai bukti, apa yang berubah dari dugaan awal, dan apa yang masih belum pasti.
+
+**U016**
+
+Menurut saya, kondisi Budi sekarang menunjukkan bahwa ia mulai terbuka terhadap perubahan, tetapi tetap berhati-hati sebelum mengambil keputusan. Ada beberapa hal yang berubah dari dugaan awal saya.
+1. Sikap
+Awalnya saya menduga Budi merasa kewalahan dan ragu terhadap teknologi, terutama karena khawatir biaya dan sistem baru akan mengganggu pekerjaannya. Dugaan ini terbukti dari ucapannya, "Saya tidak mau bayar mahal untuk sesuatu yang malah mengacaukan urutan kerja."
+Namun, sikap Budi mulai berubah setelah solusi disesuaikan dengan kebutuhannya. Ia bersedia mencoba pencatatan digital selama dua minggu dan mengatakan, "Coba dua minggu, itu saja dulu." Artinya, Budi sebenarnya terbuka untuk mencoba selama tidak dipaksa dan risikonya dapat dikendalikan.
+Hal yang masih belum pasti adalah apakah Budi benar-benar akan melanjutkan penggunaan sistem setelah uji coba selesai.
+2. Pemahaman
+Awalnya saya menduga Budi memahami masalah dalam proses pemesanan, tetapi belum mengetahui pilihan teknologi yang dapat digunakan. Hal ini terlihat ketika ia bertanya, "Pencatatan digital sederhana itu wujudnya apa? Urutannya bagaimana, dari pesan masuk sampai pesanan selesai?"
+Setelah dijelaskan, Budi mulai memahami alur pencatatan digital, pembagian tanggung jawab, dan cara mengevaluasi hasilnya. Ia bahkan mampu mengidentifikasi kelemahan usulan saya, yaitu pesanan yang baru dicatat setelah jam ramai masih berisiko terlewat.
+Hal yang masih belum pasti adalah seberapa jauh Budi memahami penggunaan Google Forms dan Google Sheets secara langsung karena ia belum pernah mencobanya sendiri.
+3. Kemampuan
+Awalnya saya menduga Budi dan karyawannya terbiasa menggunakan cara manual sehingga membutuhkan pendampingan untuk beradaptasi dengan sistem digital. Dugaan ini didukung oleh ucapan Budi, "Saya sendiri belum pernah buat formulir begitu, karyawan juga belum."
+Namun, Budi sebenarnya memiliki kemampuan mengelola pesanan secara manual dan memahami alur pekerjaannya dengan baik. Ia juga mampu menentukan pembagian tugas, waktu pemeriksaan, serta indikator keberhasilan uji coba.
+Hal yang masih belum pasti adalah apakah Budi dan karyawannya mampu menggunakan sistem digital secara mandiri setelah pelatihan, terutama ketika toko sedang ramai atau terjadi gangguan.
+Kesimpulan
+Dari simulasi ini, saya menyadari bahwa keraguan Budi bukan berarti ia menolak teknologi. Ia hanya ingin memastikan bahwa solusi yang ditawarkan benar-benar membantu, tidak menambah biaya dan pekerjaan, serta tidak mengganggu pelayanan pelanggan. Saya juga belajar bahwa menawarkan solusi TI tidak cukup hanya menjelaskan manfaatnya, tetapi harus memahami kebiasaan pengguna, membagi tanggung jawab dengan jelas, dan memberikan ruang bagi pengguna untuk mencoba sebelum mengambil keputusan.
+
+## Tahap E: Uji ulang
+
+**AI016**
+
+**[Tahap D: Evaluasi sementara] · AI016**
+
+Evaluasi Anda tersimpan apa adanya, termasuk hal yang masih belum pasti: kelanjutan setelah uji coba, pemahaman praktik Google Forms dan Sheets, serta kemandirian saat ramai atau terganggu. Profil Budi saya buka setelah uji ulang.
+
+***
+
+**[Tahap E: Uji ulang] · AI016 (lanjutan)**
+
+Kesepakatan dan kepercayaan yang sudah terbangun tetap berlaku. Jawab langsung kepada Budi, sekitar 3–5 giliran.
+
+*Situasi (simulasi): karyawan setuju, pelatihan sudah dilakukan, dan uji coba masuk **hari ketiga**. Pukul 12.15 toko sedang ramai. Budi menelepon Anda.*
+
+***
+
+**Budi:** "Maaf, saya tidak bisa lama. Formulirnya dari tadi tidak mau terkirim, hanya berputar. Karyawan sudah memberi tanda di dua pesanan, tapi satu pesanan lagi saya tidak yakin sudah masuk daftar atau belum. Pelanggannya mau ambil jam satu, dan di depan ada antrean. Sekarang bagaimana?"
+
+**U017**
+
+"Baik, Pak. Jangan habiskan waktu memperbaiki formulir sekarang. Prioritaskan pelayanan pelanggan dulu.
+Untuk pesanan yang mau diambil jam satu, kita pastikan statusnya melalui WhatsApp dan buku pesanan. Kalau belum jelas apakah sudah masuk daftar digital, anggap saja belum tercatat. Periksa pesan aslinya, lalu catat di buku agar pesanan tetap tertangani. Jangan memasukkannya berulang kali sebelum kita pastikan statusnya.
+Untuk sementara, hentikan pengiriman formulir sampai antrean selesai. Dua pesanan yang sudah diberi tanda juga perlu diperiksa kembali nanti.
+Pak, apakah pesanan yang akan diambil jam satu sudah ditemukan di WhatsApp dan bisa dipastikan detailnya melalui catatan yang ada?"
+
+**AI017**
+
+**[Tahap E: Uji ulang] · AI017**
+
+*Terdengar suara pembeli. Budi membuka ponselnya sambil tetap menelepon.*
+
+**Budi:** "Sudah ketemu. Pesannya jelas, barang dan jumlahnya ada, tadi belum diberi tanda. Sekarang saya tulis di buku, karyawan siapkan barangnya. Untung bukunya masih dipakai.
+
+Tapi begini. Kalau formulirnya nanti bisa lagi, pesanan selama macet ini dimasukkan semua? Saya khawatir ada yang terkirim dua kali, karena tadi saya pencet kirim beberapa kali. Dan pemeriksaan jam satu bertabrakan dengan antrean ini. Kalau begini terus, saya cenderung berhenti saja."
+
+**U018**
+
+"Keputusan Bapak mencatat pesanan di buku tadi sudah tepat. Untuk sementara, jangan tekan tombol kirim lagi dan jangan masukkan ulang pesanan yang statusnya belum jelas.
+Setelah antrean selesai, kita cocokkan satu per satu pesanan selama gangguan dengan pesan WhatsApp dan buku. Kita gunakan kode atau nomor urut pesanan agar tidak tercatat dua kali. Hanya pesanan yang belum ada di daftar digital yang akan dimasukkan kembali. Kalau statusnya masih meragukan, kita pertahankan catatan di buku sampai bisa dipastikan.
+Soal pemeriksaan pukul satu, saya setuju jadwal itu perlu disesuaikan. Jangan sampai pemeriksaan justru mengganggu pelayanan. Kita bisa menggesernya sampai antrean reda, sedangkan pukul empat tetap menjadi pemeriksaan berikutnya.
+Saya juga tidak ingin memaksakan sistem ini, Pak. Untuk sekarang, kita hentikan sementara penggunaan formulir sampai masalahnya diperiksa. Setelah toko lebih sepi, kita evaluasi apakah gangguan ini bisa diperbaiki tanpa menambah beban kerja.
+Apakah Bapak setuju jika hari ini kita prioritaskan pelayanan dan pencatatan buku, lalu baru memeriksa formulir setelah toko sepi?"
+
+**AI018**
+
+**[Tahap E: Uji ulang] · AI018**
+
+*Antrean mulai berkurang. Budi terdengar lebih tenang, meski masih singkat.*
+
+**Budi:** "Setuju. Hari ini buku dulu, pemeriksaan jam satu saya geser sampai sepi. Jam empat tetap.
+
+Tapi besok toko buka lagi, dan saya perlu tahu malam ini: besok pakai formulir atau tidak? Kalau pakai, lalu macet lagi, karyawan harus langsung berbuat apa tanpa menunggu saya atau menelepon Bapak? Dan pesanan yang tadi belum diberi tanda itu juga bikin saya berpikir. Waktu ramai, tandanya saja bisa kelewat."
+
+**U019**
+
+"Baik, Pak. Menurut saya, besok jangan gunakan formulir dulu sebelum masalah pengiriman hari ini diperiksa dan diuji kembali. Kita tidak perlu mengambil risiko yang sama saat toko ramai.
+Saya usulkan prosedur yang bisa langsung dilakukan karyawan tanpa menunggu Bapak atau menelepon saya:
+
+1. Jika formulir macet: hentikan percobaan mengirim berulang kali dan langsung gunakan buku pesanan sebagai catatan utama.
+2. Jika ada pesanan WhatsApp baru: karyawan langsung mencatatnya di buku saat memungkinkan, termasuk barang dan jumlahnya.
+3. Jika lupa memberi tanda: jangan mengandalkan tanda saja. Saat antrean reda, cocokkan pesan WhatsApp dengan buku dan daftar digital.
+4. Setelah toko sepi: periksa pesanan yang belum jelas statusnya sebelum memasukkannya ke formulir lagi agar tidak terjadi pencatatan ganda.
+
+Untuk masalah tanda yang terlewat, kita perlu mengakui bahwa prosedur sebelumnya belum cukup aman. Jadi, tanda hanya menjadi pengingat tambahan, bukan bukti bahwa pesanan sudah tercatat.
+Malam ini saya akan membantu mengevaluasi penyebab formulir macet dan menyiapkan pengujian menggunakan data contoh. Besok formulir baru digunakan kembali jika sudah berhasil diuji dan Bapak menyetujuinya. Kalau belum, kita tetap memakai buku.
+Apakah prosedur ini cukup jelas untuk dijalankan karyawan secara mandiri?"
+
+## Tahap F: Hasil dan refleksi
+
+**AI019**
+
+**[Tahap E: Uji ulang] · AI019**
+
+*Budi meneruskan pesan Anda ke karyawannya setelah antrean selesai.*
+
+**Budi:** "Cukup jelas. Macet, langsung buku, tidak usah coba-coba kirim. Dia bisa. Besok saya pakai buku dulu. Malam ini kita uji pakai contoh. Kalau berhasil, baru saya pertimbangkan dipakai lagi. Saya belum janji. Yang membuat saya masih mau lanjut, Bapak tidak menutupi bahwa cara tandanya kurang aman."
+
+***
+
+**[Tahap F: Hasil dan refleksi] · AI019 (lanjutan)**
+
+Uji ulang selesai setelah tiga jawaban Anda. Berikut **profil simulasi Budi**, rancangan tokoh fiktif yang terpisah dari evaluasi Anda.
+
+| Aspek | Profil rancangan |
+|---|---|
+| Sikap | Hati-hati, mengutamakan kepastian; takut biaya dan gangguan prosedur |
+| Pemahaman | Menguasai prosedur lama, belum memahami alternatif; butuh asumsi biaya dan alur pembanding |
+| Kemampuan | Operasional baik; adaptasi perlu panduan, pilot dan prosedur cadangan |
+| SWOT subjektif awal | Kekuatan: operasional baik. Kelemahan: perlu pilot dengan cadangan. Peluang: kebutuhan usaha bisa terpenuhi. Ancaman: biaya, gangguan prosedur, perubahan itu sendiri |
+| Gaya (preferensi fiktif) | ISTJ: detail, bukti dan urutan prosedur. Ini bukan diagnosis |
+
+Sekarang refleksi, satu pertanyaan per giliran:
+
+**Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?**
+
+**U020**
+
+Pesan yang paling membantu membangun rasa percaya Budi adalah ketika saya tidak memaksakan penggunaan teknologi dan tetap mengutamakan kebutuhan operasionalnya.
+Contohnya, ketika formulir mengalami gangguan, saya mengatakan, "Jangan habiskan waktu memperbaiki formulir sekarang. Prioritaskan pelayanan pelanggan dulu." Pesan ini menunjukkan bahwa saya lebih mengutamakan pesanan dan pelanggan daripada keberhasilan penggunaan sistem digital.
+Selain itu, saya juga mengakui kekurangan solusi yang sebelumnya saya tawarkan, terutama ketika prosedur pemberian tanda ternyata masih bisa terlewat. Saya tidak berusaha membela solusi tersebut, tetapi menawarkan perbaikan dan prosedur cadangan.
+Bukti bahwa pesan tersebut membantu terlihat dari respons Budi: "Yang membuat saya masih mau lanjut, Bapak tidak menutupi bahwa cara tandanya kurang aman." Artinya, keterbukaan terhadap kesalahan membuat Budi tetap bersedia mempertimbangkan solusi tersebut.
+Sebaliknya, hal yang sempat menghambat kepercayaan adalah ketika saya menggunakan istilah yang masih terlalu umum, seperti pemeriksaan berkala dan pembagian tugas yang belum jelas. Budi beberapa kali meminta penjelasan lebih konkret mengenai siapa yang bertanggung jawab, kapan pemeriksaan dilakukan, dan bagaimana mencegah pesanan terlewat.
+Dari pengalaman ini, saya belajar bahwa membangun kepercayaan bukan hanya tentang menawarkan solusi yang terlihat bagus, tetapi juga tentang bersikap jujur, mendengarkan kekhawatiran pengguna, memberikan penjelasan yang jelas, dan bersedia memperbaiki kesalahan.
+
+**AI020**
+
+**[Tahap F: Hasil dan refleksi] · AI020**
+
+Refleksi Anda tercatat. Sebagai batas bukti, bantuan evaluasi dan pengujian formulir malam ini masih berupa **komitmen**, belum diperagakan. Di laporan akan saya tulis demikian.
+
+**Apa kesimpulan SWOT subjektif Anda tentang Budi dalam menghadapi perubahan ini?** Sebutkan kekuatan, kelemahan, peluang dan ancamannya, beserta bukti singkat dari percakapan.
+
+**U021**
+
+Menurut saya, SWOT subjektif Budi dalam menghadapi perubahan ini adalah sebagai berikut.
+1. Strengths (Kekuatan)
+Budi memiliki pengalaman operasional yang baik dan memahami alur pemesanan usahanya. Ia juga terbuka untuk berdiskusi dan mampu memberikan masukan terhadap solusi yang ditawarkan. Buktinya, Budi bersedia mencoba sistem digital selama dua minggu dan ikut menentukan pembagian tugas serta indikator keberhasilan.
+2. Weaknesses (Kelemahan)
+Budi belum terbiasa menggunakan teknologi pencatatan digital sehingga membutuhkan pelatihan dan pendampingan. Ia juga masih bergantung pada pencatatan manual. Buktinya, Budi mengatakan bahwa dirinya dan karyawannya belum pernah membuat atau menggunakan formulir digital sebelumnya.
+3. Opportunities (Peluang)
+Ada peluang untuk memperbaiki proses pencatatan pesanan, terutama pesanan yang masuk melalui WhatsApp agar lebih mudah dilacak dan tidak terlewat. Buktinya, Budi mengakui bahwa pernah ada pesanan WhatsApp yang belum sempat disalin ke buku dan bersedia mempertimbangkan penggunaan formulir digital.
+4. Threats (Ancaman)
+Ancaman utamanya adalah gangguan sistem, biaya tambahan, dan risiko perubahan justru menghambat pelayanan. Buktinya, ketika formulir tidak bisa dikirim pada hari ketiga, Budi khawatir pesanan tercatat dua kali dan mulai mempertimbangkan untuk menghentikan uji coba.
+Kesimpulan:
+Menurut saya, Budi sebenarnya memiliki kesiapan untuk menghadapi perubahan, tetapi membutuhkan bukti nyata bahwa teknologi tersebut dapat membantu pekerjaannya. Pendekatan yang paling sesuai adalah perubahan secara bertahap melalui uji coba, pelatihan, pembagian tanggung jawab yang jelas, serta prosedur cadangan. Keputusan untuk melanjutkan tetap perlu didasarkan pada hasil uji coba, bukan sekadar janji manfaat teknologi.
+
+**AI021**
+
+**[Tahap F: Hasil dan refleksi] · AI021**
+
+SWOT subjektif Anda tercatat: kekuatan pada pengalaman operasional dan keterbukaan memberi masukan, kelemahan pada belum terbiasanya dengan pencatatan digital, peluang pada pelacakan pesanan WhatsApp, dan ancaman pada gangguan sistem, biaya serta terhambatnya pelayanan.
+
+Tujuan awal Anda adalah memahami masalah dan keterbatasan Budi, menawarkan solusi yang sesuai tanpa memaksakan AI, lalu menyepakati uji coba dengan cakupan, waktu dan indikator keberhasilan yang dipahaminya.
+
+**Sejauh mana tujuan itu tercapai, dan apa tindak lanjut Anda?** Sebutkan yang sudah tercapai, yang belum, dan langkah berikutnya, termasuk perubahan sikap, pemahaman atau kemampuan Budi sampai akhir uji ulang.
+
+**U022**
+
+Menurut saya, tujuan awal saya sebagian besar sudah tercapai, meskipun belum sepenuhnya karena solusi yang ditawarkan masih dalam tahap uji coba dan belum terbukti berhasil dalam penggunaan sebenarnya.
+1. Hal yang sudah tercapai
+Saya berhasil memahami masalah utama Budi, yaitu pesanan WhatsApp yang terkadang belum sempat disalin ke buku dan pertanyaan pelanggan yang berulang. Saya juga memahami keterbatasannya, seperti jumlah karyawan yang sedikit, waktu pelayanan yang padat, kekhawatiran terhadap biaya, dan belum terbiasanya menggunakan teknologi digital.
+Saya berhasil menawarkan solusi yang sesuai, yaitu Google Forms dan Google Sheets sebagai pendamping buku pesanan, tanpa memaksakan penggunaan AI. Kami juga sudah menyepakati rancangan uji coba selama dua minggu, pembagian tugas, jadwal pemeriksaan, serta indikator keberhasilan.
+2. Hal yang belum tercapai
+Solusi tersebut belum terbukti berhasil karena formulir mengalami gangguan pada hari ketiga. Masih ada risiko pesanan tidak tercatat atau tercatat dua kali. Selain itu, kemampuan Budi dan karyawannya dalam menggunakan sistem secara mandiri belum dapat dipastikan.
+Uji coba juga belum selesai sehingga belum ada data yang cukup untuk menentukan apakah sistem benar-benar mengurangi pesanan terlewat dan menghemat waktu.
+3. Perubahan kondisi Budi sampai akhir uji ulang
+
+* Sikap: Budi awalnya sangat berhati-hati dan khawatir terhadap perubahan. Namun, ia mulai bersedia mencoba setelah mengetahui bahwa buku tetap digunakan sebagai cadangan. Pada akhir simulasi, ia tetap terbuka untuk melanjutkan, tetapi tidak ingin dipaksa.
+* Pemahaman: Budi mulai memahami alur pencatatan digital, pembagian tanggung jawab, indikator keberhasilan, dan prosedur ketika sistem mengalami gangguan.
+* Kemampuan: Budi dan karyawannya sudah mengikuti pelatihan dalam skenario simulasi, tetapi kemampuan mereka menggunakan sistem secara mandiri masih perlu diuji. Budi sudah menunjukkan kemampuan mengidentifikasi masalah dan menentukan tindakan cadangan.
+
+4. Tindak lanjut
+Langkah berikutnya adalah menguji kembali formulir menggunakan data contoh untuk memastikan proses pengiriman dan pencatatan berjalan dengan baik. Jika berhasil, saya akan menjelaskan hasil pengujian kepada Budi dan meminta persetujuannya sebelum sistem digunakan kembali.
+Jika sistem kembali bermasalah, pencatatan manual tetap menjadi pilihan utama. Setelah uji coba dua minggu selesai, saya akan membantu mengevaluasi jumlah pesanan yang terlewat, waktu pencatatan, dan dampaknya terhadap pelayanan.
+Kesimpulan:
+Dari pengalaman ini, saya belajar bahwa keberhasilan menawarkan solusi TI bukan hanya diukur dari apakah pengguna bersedia mencoba teknologi, tetapi juga apakah solusi tersebut benar-benar sesuai dengan kebutuhan dan kemampuan pengguna. Saya juga belajar bahwa membangun kepercayaan membutuhkan komunikasi yang jelas, keterbukaan terhadap kekurangan, dan kesiapan menyediakan alternatif ketika solusi tidak berjalan sesuai rencana.
+
+## Tahap G: Konfirmasi
+
+**AI022**
+
+**[Tahap G: Konfirmasi] · AI022**
+
+Periksa ringkasan ini sebelum laporan dibuat.
+
+**Identitas**
+Mouristio R. A. K. L. Praing, NIM 18225119, KIPP - K01, 16 Desember 2026, teks. Sesi 3a, Kasus 3, komunikan Budi (K3-02).
+
+**Tujuan**
+Memahami masalah dan keterbatasan Budi, menawarkan solusi yang sesuai tanpa memaksakan AI, dan menyepakati uji coba dengan cakupan, waktu serta indikator.
+
+**Hasil: sebagian besar tercapai**
+
+- **Tercapai dalam simulasi:** masalah dan keterbatasan tergali. Disepakati uji coba Google Forms dan Sheets dua minggu untuk pesanan WhatsApp, dengan buku tetap utama.
+- **Belum:** manfaat belum terbukti, formulir macet di hari ketiga, dan kemandirian pengguna belum pasti.
+- **Masih komitmen:** pengujian ulang dengan data contoh malam ini.
+
+**Perubahan pada Budi (simulasi)**
+
+- **Sikap:** dari sangat hati-hati menjadi bersedia mencoba, tanpa janji memakai seterusnya.
+- **Pemahaman:** alur, tugas, indikator dan prosedur cadangan lebih jelas.
+- **Kemampuan:** sudah dilatih dalam skenario, penggunaan mandiri masih perlu diuji.
+
+**SWOT subjektif**
+
+- **Kekuatan:** pengalaman operasional dan terbuka memberi masukan.
+- **Kelemahan:** belum terbiasa digital.
+- **Peluang:** pesanan WhatsApp lebih mudah dilacak.
+- **Ancaman:** gangguan sistem, biaya, pelayanan terhambat.
+
+**Refleksi**
+
+- **Membantu:** tidak memaksa, mengutamakan pelayanan, mengakui kekurangan.
+- **Menghambat:** istilah dan pembagian tugas yang masih umum.
+- **Tindak lanjut:** uji formulir, minta persetujuan sebelum dipakai lagi, buku sebagai cadangan, evaluasi setelah dua minggu.
+
+**Catatan saya:** pertanyaan pelanggan yang berulang teridentifikasi, tetapi belum mendapat solusi dalam kesepakatan. Di laporan, ini akan saya catat sebagai bagian tujuan yang belum tercapai.
+
+**Apakah ringkasan ini sudah benar, atau ada yang ingin dikoreksi?** Jika benar, balas "konfirmasi" dan saya akan membuat `hasil_3a_18225119.qmd` dengan kepala laporan berformat sama seperti template Anda di sesi 2b.
+
+**U023**
+
+konfirmasi
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-**Hasil tujuan: sebagian besar tercapai pada tingkat percakapan simulasi.** Mahasiswa berhasil bergerak dari menjelaskan manfaat umum TI/AI ke menggali masalah operasional yang lebih prioritas bagi Budi. Namun, belum ada implementasi nyata, data bisnis terverifikasi, atau pengukuran hasil di luar simulasi.
+**Status tujuan: sebagian besar tercapai.** Masalah dan keterbatasan tergali dan rancangan uji coba diterima (AI014, AI015). Manfaat solusi belum terbukti, formulir macet pada hari ketiga, dan pertanyaan pelanggan berulang belum mendapat solusi.
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Dugaan awal: hambatan utama adalah adaptasi tim; customer nyaman dengan cara lama | Dalam simulasi, ditemukan kebutuhan lebih prioritas berupa keterlambatan pasokan, stok minimum yang belum baku, dan keterbatasan pencatatan | U002, U012–U018 | Dugaan awal dibandingkan dengan informasi yang muncul dalam peran; profil tokoh fiktif |
-| Attitude | Ingin menjaga hubungan dan memberi solusi efisien | Lebih sadar pentingnya mendengar kebutuhan sebelum mengarahkan solusi; menghormati kendali customer | U002, U009, U011, U018 | Laporan diri dan demonstrasi percakapan teks |
-| Knowledge | Menyebut penghematan waktu dan pengurangan human error sebagai manfaat umum | Menjelaskan kriteria uji coba, pengamanan data, evaluasi, dan prinsip dasar *reorder point* | U003, U005, U008–U010, U017 | Penjelasan dalam simulasi; belum diuji melalui implementasi |
-| Skill | Pada awalnya cepat menawarkan solusi teknis | Pada uji ulang mengajukan pertanyaan terbuka, menemukan prioritas baru, dan mengusulkan perbaikan sederhana yang relevan | U012–U017 | Demonstrasi percakapan teks; bukan bukti kinerja lapangan |
+| Kesimpulan SWOT | Belum dirumuskan | S: pengalaman operasional, terbuka. W: belum terbiasa digital. O: pelacakan pesanan. T: gangguan, biaya, pelayanan | U021 | Laporan diri mahasiswa |
+| Attitude | Diduga ragu pada AI | Mau mencoba, belum berjanji memakai seterusnya | AI006, AI014, AI019 | Simulasi |
+| Knowledge | Diduga belum tahu pilihan teknologi | Memahami alur, tugas, indikator, cadangan | AI008, AI011, AI019 | Simulasi |
+| Skill | Diduga butuh pendampingan | Menjalankan pencatatan buku saat gangguan | AI017, AI019 | Status tokoh; penggunaan sistem digital mandiri belum teramati |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| Simulasi awal U003–U004 | Budi masih khawatir tentang gangguan kerja | Menjelaskan manfaat dan adaptasi ringan melalui uji coba | Budi meminta penjelasan lebih konkret tentang proses adaptasi | K: manfaat umum belum menjawab seluruh kekhawatiran | Mahasiswa menjelaskan uji coba kecil, sistem lama tetap berjalan, dan evaluasi bersama |
-| U005–U006 | Budi masih memerlukan prosedur yang menjaga operasional | Menawarkan kriteria keberhasilan dan *shadowing* serta pendampingan individual | Budi mempertimbangkan pendekatan, lalu bertanya tentang keamanan data | A tampak lebih terbuka dalam simulasi, sedangkan K/S masih memerlukan detail | Mahasiswa menanggapi kekhawatiran data dengan kebijakan akses dan prosedur |
-| U007–U010 | Budi menginginkan kepastian data dan biaya | Menyebut kepemilikan data, pembatasan akses, persetujuan, penanganan insiden, dan metrik uji coba | Budi bertanya lanjut soal keamanan, keputusan lanjut/henti, lalu biaya | Ada keterbukaan bertahap; hambatan biaya tetap perlu diperiksa | Mahasiswa menawarkan evaluasi, tetapi klaim “tidak ada biaya” terlalu pasti tanpa verifikasi biaya aktual |
-| U011–U013 | Mahasiswa menyadari pendekatan awal terlalu cepat ke solusi | Pada uji ulang, menggali dampak masalah pencatatan dan menanyakan prioritas bisnis lain | Budi mengungkap pasokan bahan baku lebih mengganggu | Perubahan cara bertanya membuka informasi kebutuhan yang sebelumnya tidak diketahui | Pergeseran fokus dari fitur TI/AI ke masalah operasional customer |
-| U014–U017 | Budi menjelaskan proses manual, frekuensi kehabisan stok perkiraan 2–3 kali/bulan, dan keterbatasan pencatatan | Mahasiswa menggali proses, lalu mengusulkan batas stok minimum, data pemakaian dan *lead time*, serta evaluasi dua minggu | Budi menyatakan pendekatan rasional dan meminta kesepakatan pengumpulan data serta evaluasi | K membaik pada tingkat simulasi; kesiapan tindakan meningkat tetapi belum berarti sistem diterapkan | Langkah sederhana, tidak memaksakan AI, mengakui ketidakpastian dan mengajak kolaborasi |
+| U006/AI006 | Menolak berubah (AI005) | "ingin memahami dulu" | "saya bisa cerita" | A mulai terbuka; hambatan muncul | Lanjut menggali |
+| U007/AI007 | Khawatir biaya dan macet | Buku tetap utama | "masih bisa saya pertimbangkan" | Rasa aman naik | Menanyakan saluran pesanan |
+| U009/AI009 | Butuh rincian biaya | Alat tanpa biaya langganan | "saya belum bisa bilang ya" | K naik; celah jam ramai ditemukan | Perlu revisi |
+| U010–U011 | Ragu pada prosedur longgar | Mengakui celah, menetapkan tugas dan jam | "Nah, ini lebih jelas." | Kesiapan naik | Perbaikan nyata |
+| U012–U013 | Khawatir pelatihan dan ukuran sukses | Jadwal pelatihan dan tiga indikator | "Tiga ukuran itu masuk akal" | K naik | Menghargai biaya waktu karyawan |
+| U017–U019 | Cenderung berhenti (AI017) | Prioritas pelayanan, buku sebagai cadangan | "Cukup jelas." | Kepercayaan bertahan | Formulir ditunda sampai diuji |
 
-### Perbandingan dugaan awal dengan profil simulasi
-
-Dugaan awal mahasiswa adalah bahwa Budi terutama khawatir tim kesulitan beradaptasi (U002). Profil simulasi internal K3-02 menggambarkan customer yang mengutamakan kepastian, prosedur teratur, bukti dan komitmen; hambatan utamanya meliputi kekhawatiran biaya/gangguan prosedur, kebutuhan memahami biaya dan alur pembanding, serta kebutuhan pilot dengan prosedur cadangan. Perilaku Budi dalam percakapan konsisten dengan kebutuhan akan urutan, bukti, kontrol risiko dan langkah kecil.
-
-| Dimensi profil target (simulasi) | Ringkasan dan bukti percakapan | Catatan |
-|---|---|---|
-| SWOT subjektif | Budi nyaman dengan prosedur lama, khawatir gangguan, biaya, dan stok habis; ia melihat pendekatan sederhana sebagai sesuatu yang bisa dijajaki | Fakta karakter fiktif dikombinasikan dengan dialog simulasi; bukan profil customer nyata |
-| Attitude (A) | Awalnya hati-hati; menjadi lebih terbuka setelah pilihan, evaluasi, dan keputusan akhir tetap berada padanya | Perubahan status relasional dalam simulasi, bukan ukuran psikologis |
-| Knowledge (K) | Menguasai proses manual; belum memiliki batas stok minimum baku atau data frekuensi yang pasti | Terungkap melalui AI014 |
-| Skill/dukungan (S) | Membutuhkan pencatatan yang sederhana dan prosedur cadangan; meminta kejelasan siapa mengumpulkan data dan kapan evaluasi | Kesiapan tindakan masih memerlukan perencanaan bersama |
-| Preferensi dan kultur/ko-kultur | Profil fiktif menyebut ISTJ sebagai parameter karakter, dengan kecenderungan menghargai detail, bukti dan urutan prosedur | Bukan diagnosis; tidak disimpulkan dari mahasiswa |
+**Perbandingan dugaan dan profil.** Dugaan awal (U004) tentang biaya, beban tambahan, dan kebutuhan pendampingan sejalan dengan profil. Profil menekankan hal yang belum diduga secara jelas: tuntutan urutan prosedur, bukti, dan prosedur cadangan. Ketiganya muncul dalam simulasi.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
+Kategori rendah/sedang/tinggi adalah catatan simulator, bukan skala psikometri.
+
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U005–U006 | Menawarkan pendampingan penuh dan menjaga operasional melalui *shadowing* | Budi mengakui pendekatan masuk akal, lalu bertanya lebih lanjut tentang keamanan data | Keterbukaan dalam simulasi meningkat dari keberatan umum ke pertanyaan risiko yang lebih spesifik | Bantuan konkret dan perhatian pada beban kerja relevan; belum membuktikan perubahan relasi di dunia nyata |
-| U007–U009 | Mengakui pentingnya privasi, menjelaskan pembatasan akses, persetujuan data, prosedur insiden, serta hak customer menghentikan uji coba | Budi menyatakan lebih yakin dan meminta kejelasan keputusan lanjut/henti | Kepercayaan simulatif tampak sedang menuju lebih tinggi; keterbukaan terlihat dari pertanyaan rinci | Transparansi membantu, tetapi klaim kepemilikan/biaya dan praktik keamanan tetap harus diwujudkan dalam kesepakatan tertulis jika nyata |
-| U017 | Mengakui bahwa metode tidak menjamin stok tidak pernah habis, dan mengusulkan evaluasi bersama | Budi menerima formulasi dasar dan meminta kejelasan peran serta waktu evaluasi | Respons kooperatif tanpa menyerahkan kendali keputusan | Menghargai risiko dan pilihan mendukung relasi profesional; belum ada tindakan di luar percakapan |
-
-Secara keseluruhan, kepedulian dalam konteks profesional tampak melalui pengurangan beban tim, transparansi tentang risiko, pendampingan, dan penghormatan terhadap keputusan Budi. Respons chatbot hanya menunjukkan dinamika karakter dalam simulasi; motif batin, kepercayaan customer nyata, dan ketulusan tidak dapat dipastikan dari teks.
+| U006 | "tidak bermaksud langsung mengubah cara Bapak bekerja" | "saya bisa cerita" | Rendah → sedang | Bersedia bercerita, belum setuju |
+| U010 | "Saya perlu memperbaiki usulan tadi." | "itu saya hargai" | Sedang | Mau membahas prosedur |
+| U013 | Tidak meminta karyawan tinggal tanpa kompensasi | "itu betul" | Sedang → tinggi | Menawarkan waktu pelatihan |
+| U017 | "Prioritaskan pelayanan pelanggan dulu." | Menemukan pesanan (AI017) | Sedang | Masih cenderung berhenti |
+| U019 | "prosedur sebelumnya belum cukup aman" | "Bapak tidak menutupi" | Sedang → tinggi | Belum berjanji memakai lagi |
 
 ## Uji ulang dan pembelajaran
 
-Uji ulang menunjukkan perubahan yang paling jelas. Pada simulasi awal, mahasiswa cepat menyebut manfaat TI/AI, *shadowing*, kontrol keamanan dan metrik sebelum cukup memahami alur bisnis. Mahasiswa kemudian menyadari kelemahan itu (U011). Dalam uji ulang, mahasiswa menggunakan pertanyaan terbuka tentang dampak pencatatan dan tantangan yang lebih penting (U012–U015). Hal tersebut membuka informasi bahwa keterlambatan pasokan merupakan masalah yang lebih prioritas. Solusi yang ditawarkan pun berubah menjadi penentuan batas minimum stok dengan data pemakaian dan waktu pengiriman, bukan langsung AI kompleks (U016–U017).
+**Stimulus baru:** formulir tidak terkirim saat ramai, status satu pesanan tidak jelas, risiko ganda. Mahasiswa mengutamakan pelayanan (U017), mencegah pencatatan ganda dan menggeser pemeriksaan (U018), lalu membuat prosedur yang bisa dijalankan karyawan sendiri (U019).
 
-Keterbatasan yang masih tampak: mahasiswa belum mengumpulkan angka operasional aktual, dan rumus *reorder point* baru berupa usulan konseptual. Untuk menentukan angka yang tepat dibutuhkan data pemakaian harian, distribusi/variasi *lead time*, tingkat layanan yang diinginkan, kapasitas penyimpanan, dan biaya kehabisan stok. Cadangan sebaiknya disepakati berdasar risiko, bukan semata-mata menggunakan waktu pengiriman terlama sebagai aturan otomatis. Uji coba dua minggu adalah usulan simulasi, bukan tindakan yang sudah dijalankan.
+**Keterbatasan:** pesan cukup panjang untuk situasi antrean. Pengujian ulang formulir belum diperagakan. Penyebab gangguan belum diketahui. Privasi data pelanggan pada formulir daring belum dibahas. Kesediaan karyawan hanya diasumsikan oleh situasi uji ulang.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
-|---|---:|---|---|
-| Tujuan dan konteks | 3 | U002 menetapkan tujuan menjaga hubungan dan cara kerja efektif; U012–U015 menggali kebutuhan dan menemukan prioritas pasokan | Tujuan awal jelas dan konteks akhirnya tergali, tetapi penggalian kebutuhan terlambat dimulai pada simulasi awal |
-| Persepsi dan validasi profil/status | 3 | U006–U008 menanggapi kekhawatiran operasional/privasi; U012–U015 menanyakan dampak dan proses | Kekhawatiran dihormati dan pertanyaan terbuka dipakai pada uji ulang; validasi dampak dapat dilakukan lebih awal |
-| Pemilihan dan urutan repertoar | 3 | U003–U010 langsung menawarkan manfaat dan beberapa rancangan; U012–U017 kemudian menggali sebelum menawarkan opsi sederhana | Ada repertoar relevan dan adaptasi yang baik, tetapi urutan pada simulasi awal terlalu cepat ke solusi |
-| Eksekusi jelas, peduli dan konsisten | 3 | U005–U009 menawarkan pendampingan, *shadowing*, keamanan dan evaluasi; U017 menyebut keterbatasan metode | Pesan terstruktur dan memperhatikan customer; klaim “tidak ada biaya sama sekali” di U010 terlalu pasti sebelum biaya diverifikasi |
-| Evaluasi dan adaptasi | 4 | U011: “terlalu cepat ke solusi teknis”; U012–U017 menunjukkan perubahan nyata pada cara bertanya dan solusi | Refleksi diterapkan langsung dalam uji ulang dan mengubah fokus sesuai kebutuhan yang ditemukan |
-| Refleksi dan lesson learned | 4 | U018 menjelaskan pergeseran fokus, pentingnya memahami operasional, serta kebutuhan menggali data kuantitatif | Refleksi spesifik, mengakui kelemahan, dan menetapkan perbaikan yang relevan |
+|---|---|---|---|
+| Tujuan dan konteks | 3 | U003: "tanpa memaksakan penggunaan AI" | Tujuan jelas; pertanyaan berulang tidak ditindaklanjuti |
+| Persepsi dan validasi profil/status | 3 | U007: "Saya mengerti, Pak. Berarti ..." | Parafrase akurat; status Budi jarang dicek ulang |
+| Pemilihan dan urutan repertoar | 3 | U006: "memahami dulu" | Gali lalu tawarkan; solusi diajukan sebelum volume dan tenaga diketahui |
+| Eksekusi jelas, peduli dan konsisten | 3 | U013: "biaya waktu karyawan" | Peduli dan konsisten; beberapa pesan panjang dan awalnya longgar |
+| Evaluasi dan adaptasi | 4 | U010: "Saya perlu memperbaiki usulan tadi." | Mengakui celah dan merevisi prosedur, termasuk pada uji ulang |
+| Refleksi dan lesson learned | 4 | U020: "istilah yang masih terlalu umum" | Berbasis bukti dan mengakui kekurangan |
 
-**Total usulan AI: 20/24 = 83,3/100.** Skor ini bersifat sementara dan perlu moderasi dosen. Penilaian proses komunikasi terpisah dari hasil tujuan; tidak ada bukti bahwa usaha nyata telah mengadopsi solusi atau mencapai efisiensi.
+**Nilai usulan AI: 20/24 × 100 = 83,33.** Memerlukan moderasi dosen. Hasil tujuan terpisah dari nilai proses.
 
 ## Refleksi dan lesson learned mahasiswa
 
-Mahasiswa menyatakan bahwa perbedaan paling mendasar antara simulasi awal dan simulasi ulang adalah pergeseran dari cepat menyodorkan solusi teknis/AI ke mendengarkan aktif melalui pertanyaan terbuka hingga menemukan prioritas masalah yang sebenarnya, yaitu keterlambatan pasokan. Mahasiswa belajar bahwa teknologi adalah alat pembantu, sehingga alur operasional, anggaran dan preferensi pengguna perlu dipahami sebelum menerapkan teknologi. Jika mengulang percakapan, mahasiswa ingin lebih proaktif menggali data kuantitatif seperti durasi pengiriman dan perkiraan kerugian finansial saat stok habis.
+Dirapikan dari U016 dan U020–U022, dikonfirmasi pada U023.
 
-Interpretasi AI: refleksi tersebut sesuai dengan perilaku yang terlihat pada uji ulang. Perbaikan berikutnya adalah membedakan data yang benar-benar tercatat dari perkiraan, menghindari janji biaya nol sebelum pemeriksaan, dan memastikan solusi sederhana diuji terhadap indikator yang disepakati customer.
+- **Dugaan yang dikoreksi:** keraguan Budi bukan penolakan terhadap teknologi; ia ingin memastikan manfaat, biaya, dan kelancaran pelayanan.
+- **Membantu:** tidak memaksa, mengutamakan operasional, mengakui kekurangan, menyediakan cadangan.
+- **Menghambat:** istilah umum dan pembagian tugas yang belum jelas.
+- **Pelajaran:** solusi harus sesuai kebutuhan dan kemampuan pengguna; kepercayaan dibangun lewat kejelasan, kejujuran, dan alternatif.
+
+Perubahan ASK pada diri mahasiswa serta pengaruh preferensi atau budaya pribadi tidak digali secara khusus.
 
 ## Tindak lanjut dan batas bukti
 
-1. Bersama customer, identifikasi beberapa bahan baku utama dan sepakati sumber data yang sudah tersedia.
-2. Catat pemakaian harian serta tanggal pemesanan dan kedatangan untuk mendapatkan gambaran *lead time* dan variasinya.
-3. Sepakati batas minimum awal dan cadangan berdasarkan data serta toleransi risiko customer; jangan mengklaim bahwa risiko kehabisan stok akan hilang sepenuhnya.
-4. Tentukan penanggung jawab, cara pencatatan paling ringan, dan prosedur cadangan bila pasokan terlambat.
-5. Jika uji coba benar-benar dijalankan, evaluasi metrik yang disepakati—misalnya kejadian kehabisan stok, waktu yang dipakai untuk mencatat, dan kebutuhan modal—lalu putuskan bersama apakah dilanjutkan, disesuaikan, atau dihentikan.
+| Langkah | Waktu dalam skenario | Dukungan | Indikator |
+|---|---|---|---|
+| Cari penyebab gangguan dan uji formulir dengan data contoh | Malam hari ketiga | Mahasiswa | Kiriman masuk dengan benar |
+| Gunakan buku sebagai catatan utama | Hari keempat | Karyawan dan Budi | Tidak ada pesanan hilang |
+| Minta persetujuan sebelum formulir dipakai lagi | Setelah uji berhasil | Mahasiswa | Persetujuan Budi |
+| Evaluasi uji coba | Setelah dua minggu | Bersama | Pesanan terlacak, maksimal dua menit per pesanan, pelayanan tidak terganggu |
 
-Batas bukti: laporan bersumber dari simulasi teks. Tidak ada data operasional usaha yang diverifikasi, tidak ada sistem yang dibangun, dan tidak ada hasil uji coba dua minggu yang benar-benar diukur. Profil Budi adalah tokoh fiktif. Teks tidak menyediakan bukti prosodi atau bahasa tubuh. Usulan skor AI bukan nilai resmi dosen.
+Bukti terbatas pada teks. Perilaku Budi adalah simulasi AI, sistem tidak benar-benar dibangun, dan perubahan jangka panjang belum dibuktikan.
 
 ## Bobot dan nilai akhir UTS
 
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
-| Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
-| Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
-| Sesi 3a | 18% | Usulan AI 20/24 = 83,3/100; menunggu moderasi dosen |
+| Makalah pra-UTS (`paper.qmd`) | 10% | Belum tersedia |
+| Sesi 1 | 18% | Belum tersedia |
+| Sesi 2a | 18% | Belum tersedia |
+| Sesi 2b | 18% | 83,33 (usulan AI) |
+| Sesi 3a | 18% | 83,33 (usulan AI) |
 | Sesi 3b | 18% | Belum tersedia |
 | **Total** | **100%** | **Belum dihitung** |
 
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
-
-Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
-
-Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
-
-Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.
+Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b). Nilai akhir baru dihitung setelah nilai makalah dan kelima sesi tersedia.
